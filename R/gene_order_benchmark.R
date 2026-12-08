@@ -169,3 +169,35 @@ evaluate_two_axis <- function(mouse_group_median, normal_median, human_median,
     meets_fixed_20_20 = (dtn >= min_diff - tol) & (prox >= min_proximity - tol)
   )
 }
+
+
+#' Map a mouse gene-symbol expression matrix (genes x samples) to human 1:1 orthologue symbols
+#' using bundled R/panel_mouse_human_orthologues.csv (averaging duplicate rows).
+#' Matrices already indexed by human symbols pass through unchanged.
+map_mouse_to_human_symbols <- function(expr, orth_file = NULL) {
+  stopifnot(is.matrix(expr), !is.null(rownames(expr)))
+  if (is.null(orth_file)) {
+    cand <- c("R/panel_mouse_human_orthologues.csv", "../R/panel_mouse_human_orthologues.csv")
+    hit <- cand[file.exists(cand)]
+    if (!length(hit)) stop("Provide path to panel_mouse_human_orthologues.csv in orth_file.")
+    orth_file <- hit[1L]
+  }
+  mp <- data.table::fread(orth_file)
+  rn <- trimws(rownames(expr))
+  upper_rn <- toupper(rn)
+  human_set <- unique(mp$human_symbol)
+  mouse_lut <- setNames(mp$human_symbol, tolower(mp$mouse_symbol))
+  mapped <- ifelse(rn %chin% human_set, rn,
+            ifelse(upper_rn %chin% human_set, upper_rn, unname(mouse_lut[tolower(rn)])))
+  keep <- !is.na(mapped) & nzchar(mapped)
+  if (!any(keep)) stop("No row names matched human or mouse panel orthologues.")
+  sub_mat <- expr[keep, , drop = FALSE]
+  syms <- mapped[keep]
+  if (anyDuplicated(syms)) {
+    summed <- rowsum(sub_mat, syms, na.rm = FALSE)
+    counts <- as.numeric(table(syms)[rownames(summed)])
+    return(summed / counts)
+  }
+  rownames(sub_mat) <- syms
+  sub_mat
+}

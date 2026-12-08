@@ -2,9 +2,11 @@
 
 Locked gene-order diagnostic panels, cross-species scoring software, source CSV tables and standalone interactive offline atlas for **"A pan-cancer dual-reference framework and interactive atlas for matching mouse tumour models to human molecular subtypes across six cancers"**.
 
-## Quick start
+## Live web app & quick start
 
-Open `offline_atlas/PanCancer_MouseSubtype_Atlas.html` in any browser to explore the six-cancer model finder, dual-reference calibration plots and uncertainty intervals offline. Run the commands below from this folder to verify scoring, test the model finder and redraw Figure 1:
+- **Online interactive atlas & zero-install browser scorer:** https://jianh-huang.github.io/PanCancer_MouseSubtype_Benchmark/
+  - Browse all 129 core mouse groups across six cancers and 19 molecular subtypes, inspect matched normal-tissue baselines, or open **Tab 5 (`Score New Data`)** to upload/paste any mouse expression matrix (`CSV`/`TSV`, Mouse or Human gene symbols) and compute subtype scores, pair-coverage QC and dual-reference calibration locally in your browser.
+- **Offline use:** Open `offline_atlas/PanCancer_MouseSubtype_Atlas.html` directly in any browser (no internet connection or server required) to explore the six-cancer model finder, dual-reference calibration plots and uncertainty intervals offline. Run the commands below from this folder to verify scoring, test the model finder and redraw Figure 1:
 
 ```bash
 Rscript tests/test_end_to_end_scoring.R

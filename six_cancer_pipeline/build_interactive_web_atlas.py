@@ -333,6 +333,64 @@ apc_p, apc_k, apc_n = drv("CRC", "CMS2", "APC")
 pten_ic1 = path5.loc["PTEN alone", "iC1"]
 assert pten_ic1.startswith("0/") and g271_d["basal_med"] - pbl["primary_normal_score"] >= 20 and g271_d["basal_med"] - pbl["human_median"] >= -20   # claims made in the text below
 
+
+# ---- Locked panels, orthologue dictionary & bundled demo for Tab 5 Web Scorer ----
+lp_dir = nc / "locked_panels"
+panel_specs = [
+    ("HCC", "HCC — TCGA iClusters (iC1, iC2, iC3)", "HCC", "HCC_learned_gene_pairs.csv", "core"),
+    ("CRC", "CRC — Consensus Molecular Subtypes (CMS1–4)", "CRC", "CRC_learned_gene_pairs.csv", "core"),
+    ("BRCA", "BRCA — PAM50 (Basal, Her2, LumA, LumB)", "BRCA", "BRCA_learned_gene_pairs.csv", "core"),
+    ("PAAD", "PAAD — Moffitt (Basal-like, Classical)", "PAAD", "PAAD_learned_gene_pairs.csv", "core"),
+    ("LUAD", "LUAD — Expression Subtypes (TRU, Prox_Prolif, Prox_Inflam)", "LUAD", "LUAD_learned_gene_pairs.csv", "core"),
+    ("PRAD", "PRAD — TCGA mRNA Subtypes (mRNA1, mRNA2, mRNA3)", "PRAD", "PRAD_learned_gene_pairs.csv", "core"),
+    ("HCC_HuMo", "HCC — HuMo Cross-Species Classes (HuMo1–4)", "HCC", "HCC_HuMo_learned_gene_pairs.csv", "Hoshida/HuMo/Lee/Woo:HuMo"),
+    ("HCC_Hoshida", "HCC — Hoshida Subclasses (S1, S2, S3)", "HCC", "HCC_Hoshida_learned_gene_pairs.csv", "Hoshida/HuMo/Lee/Woo:Hoshida"),
+    ("HCC_LeeSurvival", "HCC — Lee Survival Subclasses (A, B)", "HCC", "HCC_LeeSurvival_learned_gene_pairs.csv", "Hoshida/HuMo/Lee/Woo:Lee"),
+    ("HCC_WooCCLike", "HCC — Woo Cholangiocarcinoma-like (CC_like, HCC_like)", "HCC", "HCC_WooCCLike_learned_gene_pairs.csv", "Hoshida/HuMo/Lee/Woo:Woo"),
+]
+sd11 = pd.read_csv(sd / "Supplementary_Data_11_HCC_MultiTaxonomy_Summary.csv")
+web_panels = {}
+for pid, plabel, pcancer, pfile, pmode in panel_specs:
+    pdf = pd.read_csv(lp_dir / pfile)
+    pairs = pdf[["class_a", "class_b", "gene_a", "gene_b"]].to_dict(orient="records")
+    classes = sorted(set(pdf["class_a"]).union(set(pdf["class_b"])))
+    refs = {}
+    if pmode == "core":
+        for cl in classes:
+            r_ta = two_axis[(two_axis["cancer"] == pcancer) & (two_axis["subtype"] == cl)].iloc[0]
+            refs[cl] = {
+                "human_median": round(float(r_ta["human_median"]), 2),
+                "human_q25": round(float(r_ta["human_q25"]), 2),
+                "atlas_normal": round(float(r_ta["pooled_ref_normal_score"]), 2),
+                "human_delta_TN": round(float(r_ta["human_delta_TN"]), 2),
+            }
+    else:
+        tax_key = pmode.split(":")[1]
+        sub11 = sd11[sd11["taxonomy"].str.contains(tax_key, case=False, na=False)]
+        for cl in classes:
+            # match subtype name flexibly (e.g. CC_like vs CCL, Surv_A vs A)
+            m11 = sub11[sub11["subtype"] == cl]
+            if len(m11) == 0:
+                m11 = sub11[sub11["subtype"].str.replace("_", "").str.lower() == cl.replace("_", "").lower()]
+            if len(m11) == 1:
+                rr = m11.iloc[0]
+                refs[cl] = {
+                    "human_median": round(float(rr["human_T_median"]), 2),
+                    "human_q25": None,
+                    "atlas_normal": round(float(rr["mouse_N_median"]), 2),
+                    "human_delta_TN": round(float(rr["human_delta_TN"]), 2),
+                }
+            else:
+                refs[cl] = {"human_median": None, "human_q25": None, "atlas_normal": None, "human_delta_TN": None}
+    web_panels[pid] = {"label": plabel, "cancer": pcancer, "classes": classes, "pairs": pairs, "refs": refs}
+
+orth_df = pd.read_csv(nc / "R/panel_mouse_human_orthologues.csv")
+orth_lut = {str(r["mouse_symbol"]).strip().lower(): str(r["human_symbol"]).strip() for _, r in orth_df.iterrows()}
+for hs in orth_df["human_symbol"].unique():
+    orth_lut[str(hs).strip().lower()] = str(hs).strip()
+
+demo_luad_csv = (nc / "examples/example_luad_gse84447_expr.csv").read_text(encoding="utf-8")
+
 payload = {
     "meta": {"core_profiles": n_core_profiles, "core_groups": n_core_groups, "core_cohorts": n_core_cohorts, "hcc_groups": n_hcc_groups},
     "overview": overview.round(3).to_dict(orient="records"),
@@ -347,6 +405,9 @@ payload = {
     "therapy": therapy_rows,
     "ic23_auc": ic23_auc,
     "tme_names": tme_names,
+    "web_panels": web_panels,
+    "orth_lut": orth_lut,
+    "demo_luad_csv": demo_luad_csv,
     "paradoxes": [
         {"cancer": "HCC", "subtype": "iC1 / iC2 / iC3",
          "human_driver": f"CTNNB1 mutated in {pct('HCC','iC1','CTNNB1')} of iC1, {pct('HCC','iC2','CTNNB1')} of iC2 and {pct('HCC','iC3','CTNNB1')} of iC3 patients with mutation data (n={int(drv_totals['HCC'])}; iC2 vs iC3, Fisher P={float(get_ann('Fig4a', 'ctnnb1_ic2_vs_ic3')['nominal_p']):.2f})",
@@ -452,6 +513,7 @@ html = f"""<!DOCTYPE html>
   <button onclick="showTab('tab-finder', this)">2. Model Finder ({n_core_groups} Groups)</button>
   <button onclick="showTab('tab-paradox', this)">3. Drivers &amp; External PDAC Cohorts</button>
   <button onclick="showTab('tab-tme', this)">4. Bulk Programmes (Incl./Excl. FACS) &amp; GSE304115</button>
+  <button onclick="showTab('tab-scorer', this)" style="color:#0f766e;">5. Score New Data (Web Tool)</button>
 </nav>
 <main>
   <section id="tab-twoaxis" class="tab active">
@@ -567,6 +629,60 @@ html = f"""<!DOCTYPE html>
       </div>
     </div>
   </section>
+
+  <section id="tab-scorer" class="tab">
+    <div class="card" style="border-left:4px solid #0d9488;">
+      <h2>Zero-Install Gene-Order Subtype Scorer &amp; Dual-Reference Calibrator</h2>
+      <p class="sub"><strong>100% browser-local execution:</strong> your expression matrix is scored in memory and never uploaded to any server. Accepts raw RNA-seq counts, TPM, FPKM, log2-CPM or microarray intensities (genes &times; samples CSV or TSV, first column = gene symbol) with either <strong>Mouse gene symbols</strong> (e.g. <em>Kras</em>, <em>Glul</em>, <em>Mki67</em>; mapped via bundled 1:1 Ensembl orthologues) or <strong>Human symbols</strong>. Implements the exact tie-consistent half-vote rule of <code>score_gene_order_panel()</code>.</p>
+      <div class="controls">
+        <label style="font-size:12.5px;font-weight:600;">1. Select locked panel:</label>
+        <select id="sc-panel" onchange="runWebScorer()"></select>
+        <label class="btn" style="background:#0f766e;border-color:#0f766e;">
+          2. Upload CSV / TSV Matrix
+          <input type="file" id="sc-file" accept=".csv,.tsv,.txt" style="display:none" onchange="handleScorerFile(event)">
+        </label>
+        <button class="btn" style="background:#1e40af;border-color:#1e40af;" onclick="loadBundledDemo()">Load GSE84447 LUAD Demo (10 Tumours + 2 Normals)</button>
+        <button class="btn" style="background:#fff;color:#0f172a;" onclick="downloadTemplateCSV()">Download Template CSV</button>
+        <button class="btn" id="sc-export-btn" style="display:none;" onclick="exportScoredCSV()">Export Scored Samples (.csv)</button>
+      </div>
+      <details style="margin-bottom:12px;">
+        <summary style="font-size:12.5px;font-weight:600;color:#334155;cursor:pointer;">Or paste CSV / TSV expression matrix directly</summary>
+        <textarea id="sc-paste" rows="6" style="width:100%;margin-top:8px;font-family:monospace;font-size:11.5px;padding:8px;border:1px solid #cbd5e1;border-radius:8px;" placeholder="gene,Normal_1,Normal_2,Tumour_1,Tumour_2,Tumour_3&#10;Mki67,1.2,1.5,24.8,31.0,28.4&#10;..."></textarea>
+        <div style="margin-top:6px;"><button class="btn" onclick="scoreFromTextarea()">Score Pasted Matrix</button></div>
+      </details>
+      <div id="sc-sample-roles" style="display:none;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:10px 12px;margin-bottom:12px;">
+        <div style="font-size:12.2px;font-weight:600;color:#334155;margin-bottom:6px;">3. Assign Same-Study Normal Control Samples <span style="font-weight:400;color:#64748b;">(check any non-tumour tissue columns to compute within-study [W] gain; leave unchecked to use the built-in atlas organ normal reference [X]):</span></div>
+        <div id="sc-role-boxes" style="display:flex;flex-wrap:wrap;gap:8px;max-height:110px;overflow:auto;"></div>
+      </div>
+      <div id="sc-status" style="font-size:12.5px;color:#475569;">Click <strong>Load GSE84447 LUAD Demo</strong> or upload a CSV/TSV expression matrix to compute subtype scores, pair-coverage QC and dual-reference calibration.</div>
+    </div>
+
+    <div id="sc-results-wrap" style="display:none;">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Your Cohort on the Two-Axis Calibration Map</h2>
+          <p class="sub">Gold stars (&#9733;) mark your uploaded tumour group median for each subtype in the selected panel alongside the 19 six-cancer atlas benchmark leaders. Shaded green zone marks &Delta;(T&minus;N) &ge; +20 and distance to patient median &ge; &minus;20.</p>
+          <svg id="svg-scorer-quad" class="chart" viewBox="0 0 600 390"></svg>
+        </div>
+        <div class="card">
+          <h2>Group Dual-Reference Calibration Summary</h2>
+          <p class="sub" id="sc-group-sub"></p>
+          <div class="table-wrap">
+            <table id="tbl-scorer-group">
+              <thead><tr><th>Subtype</th><th>Tumour Med. (n)</th><th>Normal Ref.</th><th>&Delta;(T&minus;N)</th><th>Patient Med.</th><th>Vs. Patient Med.</th><th>Patient Q25</th><th>Dual-Reference Verdict</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Per-Sample Subtype Scores &amp; Pair-Coverage Quality Control</h2>
+        <p class="sub">Matches <code>score_gene_order_panel()</code> in <code>R/gene_order_benchmark.R</code>: a gene pair is usable only if both orthologues are non-missing; if any pairwise contrast has zero usable pairs, affected scores return <code>NA</code> (<code>missing_contrast</code>) rather than averaging over incomplete contrasts.</p>
+        <div class="table-wrap"><table id="tbl-scorer-samples"></table></div>
+      </div>
+    </div>
+  </section>
+
 </main>
 <div id="tooltip" class="tooltip"></div>
 <script>
@@ -753,7 +869,302 @@ function renderTherapy() {{
   }});
 }}
 
-renderTwoAxis(); renderSwaps(); renderPdacExt(); populateCancers(); renderModelTable(); renderParadoxes(); renderDrivers(); renderTME(); renderTherapy();
+
+let scorerMatrix = null; // {{samples:[], expr:{{HUMAN_SYM: Float64Array}}}}
+let lastScoredRows = [];
+
+function populateScorerPanels() {{
+  const sel = document.getElementById("sc-panel");
+  sel.innerHTML = Object.entries(DATA.web_panels).map(([k, v]) => `<option value="${{k}}" ${{k==="LUAD"?"selected":""}}>${{v.label}}</option>`).join("");
+}}
+
+function medianOf(arr) {{
+  const v = arr.filter(x => x !== null && !Number.isNaN(x)).slice().sort((a,b)=>a-b);
+  if (!v.length) return null;
+  const m = Math.floor(v.length / 2);
+  return v.length % 2 ? v[m] : 0.5 * (v[m - 1] + v[m]);
+}}
+
+function parseDelimitedMatrix(text) {{
+  const lines = text.replace(/\\r\\n/g, "\\n").replace(/\\r/g, "\\n").split("\\n").filter(l => l.trim().length > 0 && !l.trim().startsWith("#"));
+  if (lines.length < 2) throw new Error("Matrix needs a header row and at least one gene row.");
+  const delim = (lines[0].split("\\t").length > lines[0].split(",").length) ? "\\t" : ",";
+  const splitLine = line => {{
+    const out = []; let cur = "", inQ = false;
+    for (let i = 0; i < line.length; i++) {{
+      const ch = line[i];
+      if (ch === '"') {{ inQ = !inQ; continue; }}
+      if (ch === delim && !inQ) {{ out.push(cur.trim()); cur = ""; }} else cur += ch;
+    }}
+    out.push(cur.trim());
+    return out;
+  }};
+  let hdr = splitLine(lines[0]);
+  const firstRow = splitLine(lines[1]);
+  if (hdr.length === firstRow.length - 1) hdr = ["gene"].concat(hdr); // R write.table style header
+  const samples = hdr.slice(1);
+  if (!samples.length) throw new Error("No sample columns detected.");
+  const sums = {{}}, counts = {{}};
+  let rawMatched = 0;
+  for (let r = 1; r < lines.length; r++) {{
+    const cols = splitLine(lines[r]);
+    if (cols.length < samples.length + 1) continue;
+    const rawSym = cols[0].trim();
+    if (!rawSym) continue;
+    const hsym = DATA.orth_lut[rawSym.toLowerCase()];
+    if (!hsym) continue;
+    rawMatched++;
+    if (!sums[hsym]) {{
+      sums[hsym] = new Array(samples.length).fill(0);
+      counts[hsym] = new Array(samples.length).fill(0);
+    }}
+    for (let j = 0; j < samples.length; j++) {{
+      const val = cols[j + 1] === "" || cols[j + 1] === "NA" ? NaN : Number(cols[j + 1]);
+      if (!Number.isNaN(val)) {{
+        sums[hsym][j] += val;
+        counts[hsym][j] += 1;
+      }}
+    }}
+  }}
+  const expr = {{}};
+  Object.keys(sums).forEach(h => {{
+    expr[h] = sums[h].map((s, j) => counts[h][j] > 0 ? s / counts[h][j] : NaN);
+  }});
+  return {{ samples, expr, mappedGenes: Object.keys(expr).length, rawMatched }};
+}}
+
+function buildRoleCheckboxes(samples) {{
+  const boxWrap = document.getElementById("sc-role-boxes");
+  const normRe = /(normal|ctrl|control|non[_-]?tumou?r|wt|healthy|paratumou?r|peritumou?r|adjacent)/i;
+  boxWrap.innerHTML = samples.map((s, i) => {{
+    const chk = normRe.test(s) ? "checked" : "";
+    return `<label style="font-size:11.6px;background:#fff;border:1px solid #cbd5e1;border-radius:6px;padding:3px 8px;cursor:pointer;"><input type="checkbox" class="sc-norm-cb" data-idx="${{i}}" ${{chk}} onchange="runWebScorer()"> ${{s}}</label>`;
+  }}).join("");
+  document.getElementById("sc-sample-roles").style.display = "block";
+}}
+
+function loadMatrixText(text, sourceLabel) {{
+  try {{
+    scorerMatrix = parseDelimitedMatrix(text);
+    buildRoleCheckboxes(scorerMatrix.samples);
+    document.getElementById("sc-status").innerHTML = `<span class="badge b-good">Loaded</span> <strong>${{sourceLabel}}</strong>: ${{scorerMatrix.samples.length}} samples, ${{scorerMatrix.mappedGenes}} mapped panel orthologues.`;
+    runWebScorer();
+  }} catch (err) {{
+    document.getElementById("sc-status").innerHTML = `<span class="badge b-bad">Error</span> ${{err.message}}`;
+  }}
+}}
+
+function handleScorerFile(ev) {{
+  const file = ev.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => loadMatrixText(e.target.result, file.name);
+  reader.readAsText(file);
+}}
+
+function scoreFromTextarea() {{
+  const txt = document.getElementById("sc-paste").value;
+  if (!txt.trim()) return;
+  loadMatrixText(txt, "Pasted matrix");
+}}
+
+function loadBundledDemo() {{
+  document.getElementById("sc-panel").value = "LUAD";
+  loadMatrixText(DATA.demo_luad_csv, "Bundled GSE84447 LUAD example (10 Kras;Trp53 tumours + 2 normal lungs)");
+}}
+
+function downloadTemplateCSV() {{
+  const pid = document.getElementById("sc-panel").value;
+  const p = DATA.web_panels[pid];
+  const genes = [...new Set(p.pairs.flatMap(x => [x.gene_a, x.gene_b]))];
+  const lines = ["gene,Normal_Control_1,Normal_Control_2,Mouse_Tumour_1,Mouse_Tumour_2,Mouse_Tumour_3"]
+    .concat(genes.map((g, i) => `${{g}},${{(10 + (i%7)*3)}},${{(11 + (i%7)*3)}},${{(15 + ((i*5)%19)*4)}},${{(14 + ((i*5)%19)*4)}},${{(16 + ((i*5)%19)*4)}}`));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\\n")], {{type:"text/csv"}}));
+  a.download = `template_${{pid}}_expression.csv`;
+  a.click();
+}}
+
+function runWebScorer() {{
+  if (!scorerMatrix) return;
+  const pid = document.getElementById("sc-panel").value;
+  const panel = DATA.web_panels[pid];
+  const classes = panel.classes;
+  const contrasts = [];
+  const seenC = new Set();
+  panel.pairs.forEach(pr => {{
+    const key = pr.class_a + "||" + pr.class_b;
+    if (!seenC.has(key)) {{ seenC.add(key); contrasts.push([pr.class_a, pr.class_b]); }}
+  }});
+
+  const normIdx = new Set([...document.querySelectorAll(".sc-norm-cb:checked")].map(cb => +cb.dataset.idx));
+  const nSamp = scorerMatrix.samples.length;
+  lastScoredRows = [];
+
+  for (let j = 0; j < nSamp; j++) {{
+    const votes = Object.fromEntries(classes.map(c => [c, 0]));
+    const denom = Object.fromEntries(classes.map(c => [c, 0]));
+    let totalUsable = 0, minUsable = Infinity, missingContrast = false;
+
+    contrasts.forEach(([c1, c2]) => {{
+      const sub = panel.pairs.filter(pr => pr.class_a === c1 && pr.class_b === c2);
+      let u = 0, vSum = 0;
+      sub.forEach(pr => {{
+        const va = scorerMatrix.expr[pr.gene_a]?.[j];
+        const vb = scorerMatrix.expr[pr.gene_b]?.[j];
+        if (va !== undefined && vb !== undefined && !Number.isNaN(va) && !Number.isNaN(vb)) {{
+          u++;
+          vSum += (va > vb ? 1 : (va === vb ? 0.5 : 0));
+        }}
+      }});
+      totalUsable += u;
+      if (u < minUsable) minUsable = u;
+      if (u < 1) {{
+        missingContrast = true;
+      }} else {{
+        const prop = vSum / u;
+        votes[c1] += prop; denom[c1] += 1;
+        votes[c2] += (1 - prop); denom[c2] += 1;
+      }}
+    }});
+
+    const scores = {{}};
+    let best = -Infinity;
+    classes.forEach(c => {{
+      scores[c] = missingContrast ? null : Number((100 * votes[c] / denom[c]).toFixed(2));
+      if (scores[c] !== null && scores[c] > best) best = scores[c];
+    }});
+    const tops = missingContrast ? [] : classes.filter(c => Math.abs(scores[c] - best) < 1e-6);
+    const covStatus = missingContrast ? "missing_contrast" : (totalUsable < panel.pairs.length ? "partial" : "complete");
+
+    lastScoredRows.push({{
+      sample: scorerMatrix.samples[j],
+      role: normIdx.has(j) ? "Normal_Control" : "Tumour",
+      scores,
+      top_score: missingContrast ? null : best,
+      n_top: missingContrast ? null : tops.length,
+      preferred: missingContrast ? "NA" : (tops.length === 1 ? tops[0] : "Tie"),
+      pairs_evaluated: totalUsable,
+      pairs_in_panel: panel.pairs.length,
+      min_pairs_per_contrast: minUsable === Infinity ? 0 : minUsable,
+      coverage_status: covStatus
+    }});
+  }}
+
+  document.getElementById("sc-results-wrap").style.display = "block";
+  document.getElementById("sc-export-btn").style.display = "inline-block";
+
+  // Group summary
+  const tumRows = lastScoredRows.filter(r => r.role === "Tumour" && r.coverage_status !== "missing_contrast");
+  const nrmRows = lastScoredRows.filter(r => r.role === "Normal_Control" && r.coverage_status !== "missing_contrast");
+  const useWithin = nrmRows.length > 0;
+  document.getElementById("sc-group-sub").innerHTML =
+    `Panel: <strong>${{panel.label}}</strong> | Tumour profiles scored: <strong>${{tumRows.length}}</strong> | ` +
+    (useWithin ? `Normal reference: <span class="badge b-good">[W] Same-study uploaded controls (n=${{nrmRows.length}})</span>`
+               : `Normal reference: <span class="badge b-alt">[X] Built-in atlas pooled organ normal</span>`);
+
+  const userOverlayPoints = [];
+  document.querySelector("#tbl-scorer-group tbody").innerHTML = classes.map(cl => {{
+    const tMed = medianOf(tumRows.map(r => r.scores[cl]));
+    const refInfo = panel.refs[cl] || {{}};
+    const nMed = useWithin ? medianOf(nrmRows.map(r => r.scores[cl])) : (refInfo.atlas_normal ?? null);
+    const dTN = (tMed !== null && nMed !== null) ? Number((tMed - nMed).toFixed(2)) : null;
+    const hMed = refInfo.human_median ?? null;
+    const dHum = (tMed !== null && hMed !== null) ? Number((tMed - hMed).toFixed(2)) : null;
+    const hQ25 = refInfo.human_q25 ?? null;
+    const reachQ25 = (tMed !== null && hQ25 !== null) ? (tMed >= hQ25 - 1e-9) : null;
+
+    let verdict = "<span class='badge'>Insufficient data</span>";
+    if (dTN !== null && dHum !== null) {{
+      userOverlayPoints.push({{ subtype: cl, cancer: panel.cancer, dTN, dHum, tMed }});
+      if (dTN >= 20 - 1e-9 && dHum >= -20 - 1e-9) {{
+        verdict = "<span class='badge b-good'>Meets both (+20 / &minus;20)</span>";
+      }} else if ((reachQ25 || dHum >= -20) && dTN <= 0) {{
+        verdict = "<span class='badge b-bad'>Organ-mimicry warning (&Delta;T&minus;N &le; 0)</span>";
+      }} else if (dTN >= 20 - 1e-9) {{
+        verdict = "<span class='badge b-alt'>Above normal (+20), below patient (&minus;20)</span>";
+      }} else {{
+        verdict = "<span class='badge b-warn'>Below +20 normal-gain threshold</span>";
+      }}
+    }}
+    const fmt = v => v === null ? "&ndash;" : v.toFixed(2);
+    const sgn = v => v === null ? "&ndash;" : ((v > 0 ? "+" : "") + v.toFixed(2));
+    return `<tr>
+      <td><strong>${{cl}}</strong></td>
+      <td><strong>${{fmt(tMed)}}</strong> (${{tumRows.length}})</td>
+      <td>${{fmt(nMed)}} ${{useWithin ? "<span class='badge b-good'>W</span>" : "<span class='badge b-alt'>X</span>"}}</td>
+      <td><strong>${{sgn(dTN)}}</strong></td>
+      <td>${{fmt(hMed)}}</td>
+      <td><strong>${{sgn(dHum)}}</strong></td>
+      <td>${{hQ25 === null ? "&ndash;" : `${{hQ25.toFixed(1)}} (${{reachQ25 ? "Yes" : "No"}})`}}</td>
+      <td>${{verdict}}</td>
+    </tr>`;
+  }}).join("");
+
+  renderScorerQuadrant(userOverlayPoints);
+
+  // Per-sample table
+  let sh = `<thead><tr><th>Sample</th><th>Role</th>${{classes.map(c => `<th>${{c}}</th>`).join("")}}<th>Preferred</th><th>Pairs</th><th>Min/Contrast</th><th>Coverage QC</th></tr></thead><tbody>`;
+  sh += lastScoredRows.map(r => {{
+    const covBadge = r.coverage_status === "complete" ? "<span class='badge b-good'>complete</span>"
+      : (r.coverage_status === "partial" ? "<span class='badge b-warn'>partial</span>" : "<span class='badge b-bad'>missing_contrast</span>");
+    const roleBadge = r.role === "Normal_Control" ? "<span class='badge b-alt'>Normal [W]</span>" : "<span class='badge'>Tumour</span>";
+    return `<tr><td><strong>${{r.sample}}</strong></td><td>${{roleBadge}}</td>` +
+      classes.map(c => `<td>${{r.scores[c] === null ? "NA" : r.scores[c].toFixed(2)}}</td>`).join("") +
+      `<td><strong>${{r.preferred}}</strong></td><td>${{r.pairs_evaluated}}/${{r.pairs_in_panel}}</td><td>${{r.min_pairs_per_contrast}}</td><td>${{covBadge}}</td></tr>`;
+  }}).join("");
+  document.getElementById("tbl-scorer-samples").innerHTML = sh + "</tbody>";
+}}
+
+function renderScorerQuadrant(userPts) {{
+  const svg = document.getElementById("svg-scorer-quad");
+  const W=600, H=390, ml=56, mr=22, mt=18, mb=46, xMin=-48, xMax=48, yMin=-72, yMax=12;
+  const sx = x => ml + (Math.max(xMin, Math.min(xMax, x)) - xMin)/(xMax - xMin)*(W - ml - mr);
+  const sy = y => H - mb - (Math.max(yMin, Math.min(yMax, y)) - yMin)/(yMax - yMin)*(H - mt - mb);
+  let s = `<rect x="${{sx(20)}}" y="${{sy(12)}}" width="${{sx(48)-sx(20)}}" height="${{sy(-20)-sy(12)}}" fill="#dcfce7" opacity="0.75"/>`;
+  [-40,-20,0,20,40].forEach(x => {{
+    s += `<line x1="${{sx(x)}}" y1="${{mt}}" x2="${{sx(x)}}" y2="${{H-mb}}" stroke="${{x===20?'#15803d':'#e2e8f0'}}" stroke-dasharray="${{x===20?'5,3':(x===0?'2,2':'')}}"/>`;
+    s += `<text x="${{sx(x)}}" y="${{H-mb+16}}" text-anchor="middle" font-size="11" fill="#475569">${{x}}</text>`;
+  }});
+  [-60,-40,-20,0].forEach(y => {{
+    s += `<line x1="${{ml}}" y1="${{sy(y)}}" x2="${{W-mr}}" y2="${{sy(y)}}" stroke="${{y===-20?'#334155':'#e2e8f0'}}" stroke-dasharray="${{y===-20?'5,3':(y===0?'2,2':'')}}"/>`;
+    s += `<text x="${{ml-8}}" y="${{sy(y)+4}}" text-anchor="end" font-size="11" fill="#475569">${{y}}</text>`;
+  }});
+  s += `<line x1="${{ml}}" y1="${{H-mb}}" x2="${{W-mr}}" y2="${{H-mb}}" stroke="#334155" stroke-width="1.3"/><line x1="${{ml}}" y1="${{mt}}" x2="${{ml}}" y2="${{H-mb}}" stroke="#334155" stroke-width="1.3"/>`;
+  s += `<text x="${{(ml+W-mr)/2}}" y="${{H-10}}" text-anchor="middle" font-size="11.8" font-weight="600">Tumour &minus; normal reference (&Delta;T&minus;N, points)</text>`;
+  s += `<text transform="rotate(-90 15 ${{(mt+H-mb)/2}})" x="15" y="${{(mt+H-mb)/2}}" text-anchor="middle" font-size="11.8" font-weight="600">Tumour &minus; held-out patient median (points)</text>`;
+
+  // Background 19 atlas benchmark points
+  DATA.two_axis.forEach(r => {{
+    const cx = sx(r.primary_specificity), cy = sy(r.proximity), col = PAL[r.cancer] || "#64748b";
+    s += `<circle cx="${{cx}}" cy="${{cy}}" r="4.5" fill="${{col}}" opacity="0.32" stroke="#334155" stroke-width="0.6"/>`;
+  }});
+
+  // Foreground user cohort points (gold stars / bold labels)
+  userPts.forEach(u => {{
+    const cx = sx(u.dTN), cy = sy(u.dHum);
+    s += `<circle cx="${{cx}}" cy="${{cy}}" r="8.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1.8"/>`;
+    s += `<text x="${{cx+11}}" y="${{cy+4}}" font-size="11.5" font-weight="700" fill="#0f172a">${{u.subtype}} (${{u.tMed.toFixed(1)}})</text>`;
+  }});
+  svg.innerHTML = s;
+}}
+
+function exportScoredCSV() {{
+  if (!lastScoredRows.length) return;
+  const pid = document.getElementById("sc-panel").value;
+  const classes = DATA.web_panels[pid].classes;
+  const hdr = ["sample","role", ...classes, "top_score","n_top","preferred","pairs_evaluated","pairs_in_panel","min_pairs_per_contrast","coverage_status"];
+  const lines = [hdr.join(",")].concat(lastScoredRows.map(r => {{
+    const vals = [r.sample, r.role, ...classes.map(c => r.scores[c] ?? "NA"), r.top_score ?? "NA", r.n_top ?? "NA", r.preferred, r.pairs_evaluated, r.pairs_in_panel, r.min_pairs_per_contrast, r.coverage_status];
+    return vals.map(v => `"${{String(v).replace(/"/g,'""')}}"`).join(",");
+  }}));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\\n")], {{type:"text/csv"}}));
+  a.download = `scored_${{pid}}_results.csv`;
+  a.click();
+}}
+
+populateScorerPanels(); renderTwoAxis(); renderSwaps(); renderPdacExt(); populateCancers(); renderModelTable(); renderParadoxes(); renderDrivers(); renderTME(); renderTherapy();
 </script>
 </body>
 </html>
