@@ -1,0 +1,21 @@
+cancer,subtype,labelled_patients,with_mutation_data,with_copy_number_data,with_both,data_source
+BRCA,Basal,192,189,,,TCGA-BRCA PanCancer Atlas (cBioPortal API)
+BRCA,Her2,82,82,,,TCGA-BRCA PanCancer Atlas (cBioPortal API)
+BRCA,LumA,562,541,,,TCGA-BRCA PanCancer Atlas (cBioPortal API)
+BRCA,LumB,209,201,,,TCGA-BRCA PanCancer Atlas (cBioPortal API)
+BRCA,Normal,40,39,,,TCGA-BRCA PanCancer Atlas (cBioPortal API)
+CRC,CMS1,60,58,,,"TCGA colorectal PanCancer Atlas mutations; CMScaller labels, FDR < 0.05"
+CRC,CMS2,105,98,,,"TCGA colorectal PanCancer Atlas mutations; CMScaller labels, FDR < 0.05"
+CRC,CMS3,57,55,,,"TCGA colorectal PanCancer Atlas mutations; CMScaller labels, FDR < 0.05"
+CRC,CMS4,137,128,,,"TCGA colorectal PanCancer Atlas mutations; CMScaller labels, FDR < 0.05"
+HCC,iC1,65,64,65,64,TCGA-LIHC PanCancer Atlas (cBioPortal study file)
+HCC,iC2,55,52,55,52,TCGA-LIHC PanCancer Atlas (cBioPortal study file)
+HCC,iC3,63,62,63,62,TCGA-LIHC PanCancer Atlas (cBioPortal study file)
+LUAD,Prox_Inflam,78,78,78,78,TCGA-LUAD 2014 (cBioPortal study file)
+LUAD,Prox_Prolif,63,63,63,63,TCGA-LUAD 2014 (cBioPortal study file)
+LUAD,TRU,89,89,89,89,TCGA-LUAD 2014 (cBioPortal study file)
+PAAD,Basal-like,28,28,,,TCGA-PAAD PanCancer Atlas (cBioPortal API); high-purity ductal adenocarcinomas
+PAAD,Classical,41,41,,,TCGA-PAAD PanCancer Atlas (cBioPortal API); high-purity ductal adenocarcinomas
+PRAD,mRNA1,112,112,112,112,TCGA-PRAD 2015 (cBioPortal study file; ERG status from the published table)
+PRAD,mRNA2,105,105,105,105,TCGA-PRAD 2015 (cBioPortal study file; ERG status from the published table)
+PRAD,mRNA3,116,116,116,116,TCGA-PRAD 2015 (cBioPortal study file; ERG status from the published table)

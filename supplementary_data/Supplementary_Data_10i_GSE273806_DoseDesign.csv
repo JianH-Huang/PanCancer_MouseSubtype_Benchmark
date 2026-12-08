@@ -1,0 +1,7 @@
+Ctnnb1,MYC,Pten,aav_cre_dose,genotypes,tumours,mean_of_genotype_median_iC1,min_genotype_median_iC1,max_genotype_median_iC1,genotype_names
+TRUE,TRUE,TRUE,Ultra-low,3,27,61.666667,55,68.75,Ctnnb1_MYC_Cdkn2a_Pten; Ctnnb1_MYC_p53_Cdkn2a_Pten; Ctnnb1_MYC_p53R172H_Cdkn2a_Pten
+TRUE,TRUE,FALSE,Low,9,68,42.916667,40,45,Ctnnb1_MYC; Ctnnb1_MYC_Cdkn1a; Ctnnb1_MYC_Cdkn2a; Ctnnb1_MYC_Notch1; Ctnnb1_MYC_p53_Cdkn2a; Ctnnb1_MYC_p53flHET; Ctnnb1_MYC_p53flHOM; Ctnnb1_MYC_p53R172H; Ctnnb1_MYC_p53R172H_Cdkn2a
+TRUE,FALSE,TRUE,Low,4,27,73.125,71.25,75,Ctnnb1_Cdkn2a_Pten; Ctnnb1_p53_Cdkn2a_Pten; Ctnnb1_p53R172H_Cdkn2a_Pten; Ctnnb1_p53R172H_Pten
+TRUE,FALSE,FALSE,Low,1,7,46.25,46.25,46.25,Ctnnb1_Notch1
+FALSE,TRUE,TRUE,Low,2,12,46.875,46.25,47.5,MYC_Cdkn2a_Pten; MYC_p53R172H_Pten
+FALSE,TRUE,FALSE,Low,2,12,45,43.75,46.25,Axin1_MYC; MYC_KRASG12D

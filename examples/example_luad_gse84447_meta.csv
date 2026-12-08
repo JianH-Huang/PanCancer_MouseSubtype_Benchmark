@@ -1,0 +1,13 @@
+sample,cohort,model,site,model_type
+GSE84447_normallung1,GSE84447,Normal_Lung,Normal lung tissue,Tissue control
+GSE84447_normallung2,GSE84447,Normal_Lung,Normal lung tissue,Tissue control
+GSE84447_CC0374T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC0299T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC0302T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC0349T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC0543T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC0545T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC0560T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC0772T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC0802T8,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM
+GSE84447_CC1032T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM

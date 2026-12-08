@@ -1,0 +1,127 @@
+sample,GSM,geo_title,cohort,liver_group,in_compiled_control,iC1,iC2,iC3
+GSM3746661,GSM3746661,"12M_B6-HepR, liver_rep1",GSE130668,"HBsAg-negative, 12 months",TRUE,40,60,50
+GSM3746662,GSM3746662,"12M_B6-HepR, liver_rep2",GSE130668,"HBsAg-negative, 12 months",TRUE,42.5,60,47.5
+GSM3746663,GSM3746663,"12M_B6-HepR, liver_rep3",GSE130668,"HBsAg-negative, 12 months",TRUE,35,65,50
+GSM3746652,GSM3746652,"6M_B6-HepR, liver_rep1",GSE130668,"HBsAg-negative, 6 months",TRUE,35,62.5,52.5
+GSM3746653,GSM3746653,"6M_B6-HepR, liver_rep2",GSE130668,"HBsAg-negative, 6 months",TRUE,35,60,55
+GSM3746654,GSM3746654,"6M_B6-HepR, liver_rep3",GSE130668,"HBsAg-negative, 6 months",TRUE,32.5,62.5,55
+GSM3746655,GSM3746655,"6M_B6-HepR, liver_rep4",GSE130668,"HBsAg-negative, 6 months",TRUE,32.5,62.5,55
+GSM3746664,GSM3746664,"12M_HBs-HepR, liver_rep1",GSE130668,"HBsAg-positive, 12 months",TRUE,47.5,62.5,40
+GSM3746665,GSM3746665,"12M_HBs-HepR, liver_rep2",GSE130668,"HBsAg-positive, 12 months",TRUE,55,52.5,42.5
+GSM3746666,GSM3746666,"12M_HBs-HepR, liver_rep3",GSE130668,"HBsAg-positive, 12 months",TRUE,55,50,45
+GSM3746656,GSM3746656,"6M_HBs-HepR, liver_rep1",GSE130668,"HBsAg-positive, 6 months",TRUE,40,55,55
+GSM3746657,GSM3746657,"6M_HBs-HepR, liver_rep2",GSE130668,"HBsAg-positive, 6 months",TRUE,42.5,52.5,55
+GSM3746658,GSM3746658,"6M_HBs-HepR, liver_rep3",GSE130668,"HBsAg-positive, 6 months",TRUE,35,60,55
+GSM3746659,GSM3746659,"6M_HBs-HepR, liver_rep4",GSE130668,"HBsAg-positive, 6 months",TRUE,32.5,62.5,55
+GSM3746660,GSM3746660,"6M_HBs-HepR, liver_rep5",GSE130668,"HBsAg-positive, 6 months",TRUE,35,60,55
+GSM4078645,GSM4078645,,GSE137407,"Control-diet liver, 48 weeks",TRUE,32.5,65,52.5
+GSM4078646,GSM4078646,,GSE137407,"Control-diet liver, 48 weeks",TRUE,27.5,67.5,55
+GSM4078647,GSM4078647,,GSE137407,"Control-diet liver, 48 weeks",TRUE,31.25,65,53.75
+GSM4078648,GSM4078648,,GSE137407,"Control-diet liver, 48 weeks",TRUE,26.25,67.5,56.25
+GSM4078649,GSM4078649,,GSE137407,"Control-diet liver, 48 weeks",TRUE,32.5,65,52.5
+GSM4078650,GSM4078650,,GSE137407,"Control-diet liver, 48 weeks",TRUE,32.5,62.5,55
+GSM4078651,GSM4078651,,GSE137407,"Control-diet liver, 48 weeks",TRUE,30,66.25,53.75
+GSM4078652,GSM4078652,,GSE137407,"Control-diet liver, 48 weeks",TRUE,32.5,65,52.5
+GSM4078653,GSM4078653,,GSE137407,"Control-diet liver, 48 weeks",TRUE,32.5,67.5,50
+GSM4078654,GSM4078654,,GSE137407,"Control-diet liver, 48 weeks",TRUE,30,65,55
+GSM4078655,GSM4078655,,GSE137407,"Control-diet liver, 48 weeks",TRUE,28.75,66.25,55
+GSM4078656,GSM4078656,,GSE137407,"Control-diet liver, 48 weeks",TRUE,31.25,65,53.75
+BH.wt1_S13,GSM5283624,BH-WT1,GSE173968,Tamoxifen liver,TRUE,35,61.25,53.75
+BH.wt2_S14,GSM5283625,BH-WT2,GSE173968,Tamoxifen liver,TRUE,42.5,57.5,50
+BH.wt3_S15,GSM5283626,BH-WT3,GSE173968,Tamoxifen liver,TRUE,35,61.25,53.75
+H.wt1_S7,GSM5283630,H-WT1,GSE173968,Tamoxifen liver,TRUE,35,63.75,51.25
+H.wt2_S8,GSM5283631,H-WT2,GSE173968,Tamoxifen liver,TRUE,35,62.5,52.5
+H.wt3_S9,GSM5283632,H-WT3,GSE173968,Tamoxifen liver,TRUE,35,63.75,51.25
+BH.HF.WT1_S19,GSM5283618,BH-HF-WT1,GSE173968,"Tamoxifen, high-fat-diet liver",TRUE,35,61.25,53.75
+BH.HF.WT2_S20,GSM5283619,BH-HF-WT2,GSE173968,"Tamoxifen, high-fat-diet liver",TRUE,36.25,58.75,55
+BH.HF.WT3_S21,GSM5283620,BH-HF-WT3,GSE173968,"Tamoxifen, high-fat-diet liver",TRUE,35,60,55
+FVB1,GSM5703122,,GSE189529,Untreated normal liver,TRUE,33.75,62.5,53.75
+FVB2,GSM5703123,,GSE189529,Untreated normal liver,TRUE,30,70,50
+FVB3,GSM5703124,,GSE189529,Untreated normal liver,TRUE,35,65,50
+GSM6205563,GSM6205563,"FVB/N mouse, liver tissue, rep1",GSE205130,FVB/N liver,FALSE,33.75,56.25,60
+GSM6205564,GSM6205564,"FVB/N mouse, liver tissue, rep2",GSE205130,FVB/N liver,FALSE,38.75,53.75,57.5
+GSM6340090,GSM6340090,WT-liver-1,GSE208279,Normal liver (CCl4 exposure not stated),TRUE,45,58.75,46.25
+GSM6340091,GSM6340091,WT-liver-2,GSE208279,Normal liver (CCl4 exposure not stated),TRUE,42.5,58.75,48.75
+GSM6340092,GSM6340092,WT-liver-3,GSE208279,Normal liver (CCl4 exposure not stated),TRUE,45,58.75,46.25
+P0201,GSM6621700,"P0201,HCC Peritumor tissue,Pe_F replicate 4",GSE215098,Paired peritumour liver,FALSE,55,45,50
+P0507,GSM6621702,"P0507,HCC Peritumor tissue,Pe_F replicate 5",GSE215098,Paired peritumour liver,FALSE,62.5,35,52.5
+P0510,GSM6621704,"P0510,HCC Peritumor tissue,Pe_F replicate 6",GSE215098,Paired peritumour liver,FALSE,60,47.5,42.5
+P0608,GSM6621706,"P0608,HCC Peritumor tissue,Pe_F replicate 7",GSE215098,Paired peritumour liver,FALSE,55,45,50
+P0612,GSM6621708,"P0612,HCC Peritumor tissue,Pe_F replicate 8",GSE215098,Paired peritumour liver,FALSE,55,47.5,47.5
+P0618,GSM6621710,"P0618,HCC Peritumor tissue,Pe_F replicate 9",GSE215098,Paired peritumour liver,FALSE,57.5,47.5,45
+P0619,GSM6621712,"P0619,HCC Peritumor tissue,Pe_F replicate 10",GSE215098,Paired peritumour liver,FALSE,57.5,47.5,45
+P0626,GSM6621714,"P0626,HCC Peritumor tissue,Pe_F replicate 11",GSE215098,Paired peritumour liver,FALSE,55,50,45
+X11.2A,GSM6621696,"11-2A,HCC Peritumor tissue,Pe_M replicate 2",GSE215098,Paired peritumour liver,FALSE,57.5,45,47.5
+X12.2A,GSM6621698,"12-2A,HCC Peritumor tissue,Pe_M replicate 3",GSE215098,Paired peritumour liver,FALSE,52.5,45,52.5
+X15.2A,GSM6621688,"15-2A,HCC Peritumor tissue,Pe_F replicate 1",GSE215098,Paired peritumour liver,FALSE,50,42.5,57.5
+X19.2A,GSM6621694,"19-2A,HCC Peritumor tissue,Pe_F replicate 3",GSE215098,Paired peritumour liver,FALSE,55,45,50
+X21.2A,GSM6621690,"21-2A,HCC Peritumor tissue,Pe_M replicate 1",GSE215098,Paired peritumour liver,FALSE,55,42.5,52.5
+X5.2A,GSM6621692,"5-2A,HCC Peritumor tissue,Pe_F replicate 2",GSE215098,Paired peritumour liver,FALSE,52.5,45,52.5
+HL_1,GSM6638211,HL_1,GSE215753,Untreated healthy liver,FALSE,30,67.5,52.5
+HL_2,GSM6638212,HL_2,GSE215753,Untreated healthy liver,FALSE,31.25,65,53.75
+HL_3,GSM6638213,HL_3,GSE215753,Untreated healthy liver,FALSE,32.5,65,52.5
+A_10_2,GSM6671198,A_10_2,GSE216375,Control-diet liver,TRUE,36.25,62.5,51.25
+A_10_3,GSM6671199,A_10_3,GSE216375,Control-diet liver,TRUE,42.5,60,47.5
+A_10_5,GSM6671200,A_10_5,GSE216375,Control-diet liver,TRUE,37.5,62.5,50
+A_5_1,GSM6671182,A_5_1,GSE216375,Control-diet liver,TRUE,40,62.5,47.5
+A_5_2,GSM6671183,A_5_2,GSE216375,Control-diet liver,TRUE,38.75,60,51.25
+A_5_3,GSM6671184,A_5_3,GSE216375,Control-diet liver,TRUE,38.75,62.5,48.75
+A_5_4,GSM6671185,A_5_4,GSE216375,Control-diet liver,TRUE,37.5,60,52.5
+GSM6807003,GSM6807003,"Liver, RD, 2812",GSE220575,Regular-diet liver,TRUE,37.5,62.5,50
+GSM6807008,GSM6807008,"Liver, RD, 2892",GSE220575,Regular-diet liver,TRUE,37.5,62.5,50
+GSM6807009,GSM6807009,"Liver, RD, 2879",GSE220575,Regular-diet liver,TRUE,42.5,60,47.5
+GSM6807012,GSM6807012,"Liver, RD, 2819",GSE220575,Regular-diet liver,TRUE,40,62.5,47.5
+GSM6807017,GSM6807017,"Liver, RD 2845",GSE220575,Regular-diet liver,TRUE,37.5,62.5,50
+GSM6807005,GSM6807005,"Liver, FL, 2841",GSE220575,Western-diet non-tumour liver,FALSE,42.5,60,47.5
+GSM6807006,GSM6807006,"Liver, FL, 2893",GSE220575,Western-diet non-tumour liver,FALSE,45,57.5,47.5
+GSM6807011,GSM6807011,"Liver, FL, 2882",GSE220575,Western-diet non-tumour liver,FALSE,42.5,60,47.5
+GSM6807014,GSM6807014,"Liver, FL, 2889",GSE220575,Western-diet non-tumour liver,FALSE,42.5,60,47.5
+GSM6807016,GSM6807016,"Liver, FL, 2896",GSE220575,Western-diet non-tumour liver,FALSE,40,62.5,47.5
+GSM6807018,GSM6807018,"Liver, FL, 2894",GSE220575,Western-diet non-tumour liver,FALSE,42.5,60,47.5
+GSM6807019,GSM6807019,"Liver, FL, 2991",GSE220575,Western-diet non-tumour liver,FALSE,42.5,60,47.5
+F1,GSM7177485,,GSE229764,Wild-type liver,TRUE,37.5,62.5,50
+F2,GSM7177486,,GSE229764,Wild-type liver,TRUE,38.75,62.5,48.75
+F3,GSM7177487,,GSE229764,Wild-type liver,TRUE,33.75,67.5,48.75
+HD1146,GSM7776003,"Liver, Non treated,04",GSE242953,Untreated healthy liver,FALSE,37.5,62.5,50
+HD1147,GSM7776004,"Liver, Non treated,05",GSE242953,Untreated healthy liver,FALSE,33.75,67.5,48.75
+HD901,GSM7776000,"Liver, Non treated,01",GSE242953,Untreated healthy liver,FALSE,37.5,60,52.5
+HD902,GSM7776001,"Liver, Non treated,02",GSE242953,Untreated healthy liver,FALSE,37.5,62.5,50
+HD903,GSM7776002,"Liver, Non treated,03",GSE242953,Untreated healthy liver,FALSE,37.5,62.5,50
+X11685,GSM7802655,"Liver, Chow, Rep 1",GSE243976,Chow liver,TRUE,35,62.5,52.5
+X11687,GSM7802656,"Liver, Chow, Rep 2",GSE243976,Chow liver,TRUE,38.75,62.5,48.75
+X11689,GSM7802657,"Liver, Chow, Rep 3",GSE243976,Chow liver,TRUE,35,62.5,52.5
+X11691,GSM7802658,"Liver, Chow, Rep 4",GSE243976,Chow liver,TRUE,37.5,60,52.5
+X11693,GSM7802659,"Liver, Chow, Rep 5",GSE243976,Chow liver,TRUE,33.75,65,51.25
+X19157,GSM7802661,"Liver, Parenchyme, Rep 2",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,40,65,45
+X19159,GSM7802663,"Liver, Parenchyme, Rep 3",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,45,60,45
+X19161,GSM7802665,"Liver, Parenchyme, Rep 4",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,43.75,57.5,48.75
+X19163,GSM7802667,"Liver, Parenchyme, Rep 5",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,42.5,60,47.5
+X19165,GSM7802669,"Liver, Parenchyme, Rep 6",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,42.5,60,47.5
+X19167,GSM7802671,"Liver, Parenchyme, Rep 7",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,42.5,62.5,45
+X19169,GSM7802673,"Liver, Parenchyme, Rep 8",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,45,57.5,47.5
+X19171,GSM7802675,"Liver, Parenchyme, Rep 9",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,42.5,60,47.5
+X19173,GSM7802677,"Liver, Parenchyme, Rep 10",GSE243976,DIO-NASH non-tumour parenchyma,FALSE,43.75,58.75,47.5
+GSM8140423,GSM8140423,"G1: Wild-type FVB liver, JY-101",GSE261316,Wild-type FVB liver,TRUE,40,70,40
+GSM8140424,GSM8140424,"G1: Wild-type FVB liver, JY-103",GSE261316,Wild-type FVB liver,TRUE,37.5,67.5,45
+GSM8140425,GSM8140425,"G1: Wild-type FVB liver, JY-113",GSE261316,Wild-type FVB liver,TRUE,37.5,66.25,46.25
+GSM8490778,GSM8490778,"Mouse Liver Ctnnb1-tmtMmt, MYC, Control High AAV 01",GSE276089,"Non-tumour liver, high AAV-Cre dose",FALSE,47.5,50,52.5
+GSM8490779,GSM8490779,"Mouse Liver Ctnnb1-tmtMmt, MYC, Control High AAV 02",GSE276089,"Non-tumour liver, high AAV-Cre dose",FALSE,51.25,42.5,56.25
+GSM8490780,GSM8490780,"Mouse Liver Ctnnb1-tmtMmt, MYC, Control High AAV 03",GSE276089,"Non-tumour liver, high AAV-Cre dose",FALSE,48.75,42.5,58.75
+GSM8490775,GSM8490775,"Mouse Liver Ctnnb1-tmtMmt, MYC, Control 01",GSE276089,"Non-tumour liver, same AAV-Cre dose",FALSE,40,63.75,46.25
+GSM8490776,GSM8490776,"Mouse Liver Ctnnb1-tmtMmt, MYC, Control 02",GSE276089,"Non-tumour liver, same AAV-Cre dose",FALSE,47.5,57.5,45
+GSM8490777,GSM8490777,"Mouse Liver Ctnnb1-tmtMmt, MYC, Control 03",GSE276089,"Non-tumour liver, same AAV-Cre dose",FALSE,43.75,58.75,47.5
+WT_BR1,GSM1656142,WT RNAseq_replicate 1,GSE67790,"Untreated wild-type liver, 8.5 months",FALSE,40,56.25,53.75
+WT_BR2,GSM1656143,WT RNAseq_replicate 2,GSE67790,"Untreated wild-type liver, 8.5 months",FALSE,37.5,57.5,55
+WT_BR3,GSM1656144,WT RNAseq_replicate 3,GSE67790,"Untreated wild-type liver, 8.5 months",FALSE,40,58.75,51.25
+A_1,A_1,,This study,AKT-only liver,TRUE,35,62.5,52.5
+A_2,A_2,,This study,AKT-only liver,TRUE,35,57.5,57.5
+A_3,A_3,,This study,AKT-only liver,TRUE,33.75,62.5,53.75
+Alb1,Alb1,,This study,Alb-Cre liver,TRUE,35,62.5,52.5
+Alb2,Alb2,,This study,Alb-Cre liver,TRUE,32.5,62.5,55
+Alb3,Alb3,,This study,Alb-Cre liver,TRUE,36.25,62.5,51.25
+Alb4,Alb4,,This study,Alb-Cre liver,TRUE,35,62.5,52.5
+Alb5,Alb5,,This study,Alb-Cre liver,TRUE,35,62.5,52.5
+P1,P1,,This study,Wild-type liver,TRUE,33.75,65,51.25
+P2,P2,,This study,Wild-type liver,TRUE,36.25,62.5,51.25
+P3,P3,,This study,Wild-type liver,TRUE,33.75,65,51.25
+P4,P4,,This study,Wild-type liver,TRUE,35,65,50

@@ -1,0 +1,12 @@
+Site,GeneOrder,MmCMS,N
+Colon,CMS1,CMS1,1
+Small Intestine,CMS1,CMS1,1
+Colon,CMS1,CMS2,3
+Small Intestine,CMS3,CMS2,1
+Small Intestine,CMS4,CMS2,1
+Small Intestine,CMS1,CMS3,3
+Small Intestine,CMS3,CMS3,8
+Small Intestine,Tie,CMS3,3
+Small Intestine,CMS1,CMS4,3
+Colon,CMS4,CMS4,1
+Small Intestine,CMS4,CMS4,9

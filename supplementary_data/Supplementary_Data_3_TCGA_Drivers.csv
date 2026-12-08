@@ -1,0 +1,147 @@
+cancer,subtype,n_patients,gene,n_altered,alt_pct,alt_definition,n_patients_narrow,n_altered_narrow,narrow_pct,narrow_definition
+HCC,iC1,64,CTNNB1,5,7.8125,mutation,64,5,7.8125,mutation
+HCC,iC1,64,TP53,16,25,mutation,64,16,25,mutation
+HCC,iC1,64,AXIN1,2,3.125,mutation,64,2,3.125,mutation
+HCC,iC1,64,PTEN,0,0,mutation,64,0,0,mutation
+HCC,iC1,64,CDKN2A,1,1.5625,mutation,64,1,1.5625,mutation
+HCC,iC1,64,ARID1A,6,9.375,mutation,64,6,9.375,mutation
+HCC,iC2,52,CTNNB1,17,32.692308,mutation,52,17,32.692308,mutation
+HCC,iC2,52,TP53,13,25,mutation,52,13,25,mutation
+HCC,iC2,52,AXIN1,3,5.769231,mutation,52,3,5.769231,mutation
+HCC,iC2,52,PTEN,1,1.923077,mutation,52,1,1.923077,mutation
+HCC,iC2,52,CDKN2A,0,0,mutation,52,0,0,mutation
+HCC,iC2,52,ARID1A,6,11.538462,mutation,52,6,11.538462,mutation
+HCC,iC3,62,CTNNB1,23,37.096774,mutation,62,23,37.096774,mutation
+HCC,iC3,62,TP53,24,38.709677,mutation,62,24,38.709677,mutation
+HCC,iC3,62,AXIN1,1,1.612903,mutation,62,1,1.612903,mutation
+HCC,iC3,62,PTEN,2,3.225806,mutation,62,2,3.225806,mutation
+HCC,iC3,62,CDKN2A,0,0,mutation,62,0,0,mutation
+HCC,iC3,62,ARID1A,5,8.064516,mutation,62,5,8.064516,mutation
+BRCA,Basal,189,TP53,157,83.068783,mutation,189,157,83.068783,mutation
+BRCA,Basal,189,PIK3CA,12,6.349206,mutation,189,12,6.349206,mutation
+BRCA,Basal,189,GATA3,0,0,mutation,189,0,0,mutation
+BRCA,Basal,189,MAP3K1,5,2.645503,mutation,189,5,2.645503,mutation
+BRCA,Basal,189,CDH1,1,0.529101,mutation,189,1,0.529101,mutation
+BRCA,Basal,189,PTEN,9,4.761905,mutation,189,9,4.761905,mutation
+BRCA,Basal,189,RB1,9,4.761905,mutation,189,9,4.761905,mutation
+BRCA,Basal,189,ERBB2,1,0.529101,mutation,189,1,0.529101,mutation
+BRCA,Her2,82,TP53,55,67.073171,mutation,82,55,67.073171,mutation
+BRCA,Her2,82,PIK3CA,26,31.707317,mutation,82,26,31.707317,mutation
+BRCA,Her2,82,GATA3,3,3.658537,mutation,82,3,3.658537,mutation
+BRCA,Her2,82,MAP3K1,3,3.658537,mutation,82,3,3.658537,mutation
+BRCA,Her2,82,CDH1,4,4.878049,mutation,82,4,4.878049,mutation
+BRCA,Her2,82,PTEN,5,6.097561,mutation,82,5,6.097561,mutation
+BRCA,Her2,82,RB1,2,2.439024,mutation,82,2,2.439024,mutation
+BRCA,Her2,82,ERBB2,5,6.097561,mutation,82,5,6.097561,mutation
+BRCA,LumA,541,TP53,53,9.796673,mutation,541,53,9.796673,mutation
+BRCA,LumA,541,PIK3CA,239,44.177449,mutation,541,239,44.177449,mutation
+BRCA,LumA,541,GATA3,79,14.602588,mutation,541,79,14.602588,mutation
+BRCA,LumA,541,MAP3K1,72,13.308688,mutation,541,72,13.308688,mutation
+BRCA,LumA,541,CDH1,110,20.332717,mutation,541,110,20.332717,mutation
+BRCA,LumA,541,PTEN,30,5.545287,mutation,541,30,5.545287,mutation
+BRCA,LumA,541,RB1,5,0.924214,mutation,541,5,0.924214,mutation
+BRCA,LumA,541,ERBB2,18,3.327172,mutation,541,18,3.327172,mutation
+BRCA,LumB,201,TP53,71,35.323383,mutation,201,71,35.323383,mutation
+BRCA,LumB,201,PIK3CA,59,29.353234,mutation,201,59,29.353234,mutation
+BRCA,LumB,201,GATA3,40,19.900498,mutation,201,40,19.900498,mutation
+BRCA,LumB,201,MAP3K1,7,3.482587,mutation,201,7,3.482587,mutation
+BRCA,LumB,201,CDH1,9,4.477612,mutation,201,9,4.477612,mutation
+BRCA,LumB,201,PTEN,12,5.970149,mutation,201,12,5.970149,mutation
+BRCA,LumB,201,RB1,8,3.9801,mutation,201,8,3.9801,mutation
+BRCA,LumB,201,ERBB2,2,0.995025,mutation,201,2,0.995025,mutation
+BRCA,Normal,39,TP53,11,28.205128,mutation,39,11,28.205128,mutation
+BRCA,Normal,39,PIK3CA,8,20.512821,mutation,39,8,20.512821,mutation
+BRCA,Normal,39,GATA3,1,2.564103,mutation,39,1,2.564103,mutation
+BRCA,Normal,39,MAP3K1,1,2.564103,mutation,39,1,2.564103,mutation
+BRCA,Normal,39,CDH1,6,15.384615,mutation,39,6,15.384615,mutation
+BRCA,Normal,39,PTEN,2,5.128205,mutation,39,2,5.128205,mutation
+BRCA,Normal,39,RB1,0,0,mutation,39,0,0,mutation
+BRCA,Normal,39,ERBB2,3,7.692308,mutation,39,3,7.692308,mutation
+PAAD,Basal-like,28,KRAS,26,92.857143,mutation,28,26,92.857143,mutation
+PAAD,Basal-like,28,TP53,25,89.285714,mutation,28,25,89.285714,mutation
+PAAD,Basal-like,28,CDKN2A,12,42.857143,mutation,28,12,42.857143,mutation
+PAAD,Basal-like,28,SMAD4,5,17.857143,mutation,28,5,17.857143,mutation
+PAAD,Basal-like,28,RNF43,3,10.714286,mutation,28,3,10.714286,mutation
+PAAD,Basal-like,28,ARID1A,0,0,mutation,28,0,0,mutation
+PAAD,Classical,41,KRAS,35,85.365854,mutation,41,35,85.365854,mutation
+PAAD,Classical,41,TP53,26,63.414634,mutation,41,26,63.414634,mutation
+PAAD,Classical,41,CDKN2A,10,24.390244,mutation,41,10,24.390244,mutation
+PAAD,Classical,41,SMAD4,15,36.585366,mutation,41,15,36.585366,mutation
+PAAD,Classical,41,RNF43,4,9.756098,mutation,41,4,9.756098,mutation
+PAAD,Classical,41,ARID1A,3,7.317073,mutation,41,3,7.317073,mutation
+LUAD,Prox_Inflam,78,EGFR,12,15.384615,mutation,78,12,15.384615,mutation
+LUAD,Prox_Inflam,78,KRAS,18,23.076923,mutation,78,18,23.076923,mutation
+LUAD,Prox_Inflam,78,TP53,53,67.948718,mutation,78,53,67.948718,mutation
+LUAD,Prox_Inflam,78,STK11,7,8.974359,mutation or deep deletion,78,5,6.410256,mutation
+LUAD,Prox_Inflam,78,KEAP1,10,12.820513,mutation or deep deletion,78,8,10.25641,mutation
+LUAD,Prox_Inflam,78,NF1,15,19.230769,mutation,78,15,19.230769,mutation
+LUAD,Prox_Inflam,78,BRAF,10,12.820513,mutation,78,10,12.820513,mutation
+LUAD,Prox_Inflam,78,RB1,6,7.692308,mutation or deep deletion,78,6,7.692308,mutation
+LUAD,Prox_Inflam,78,CDKN2A,20,25.641026,mutation or deep deletion,78,3,3.846154,mutation
+LUAD,Prox_Prolif,63,EGFR,2,3.174603,mutation,63,2,3.174603,mutation
+LUAD,Prox_Prolif,63,KRAS,27,42.857143,mutation,63,27,42.857143,mutation
+LUAD,Prox_Prolif,63,TP53,23,36.507937,mutation,63,23,36.507937,mutation
+LUAD,Prox_Prolif,63,STK11,27,42.857143,mutation or deep deletion,63,26,41.269841,mutation
+LUAD,Prox_Prolif,63,KEAP1,27,42.857143,mutation or deep deletion,63,25,39.68254,mutation
+LUAD,Prox_Prolif,63,NF1,6,9.52381,mutation,63,6,9.52381,mutation
+LUAD,Prox_Prolif,63,BRAF,3,4.761905,mutation,63,3,4.761905,mutation
+LUAD,Prox_Prolif,63,RB1,6,9.52381,mutation or deep deletion,63,2,3.174603,mutation
+LUAD,Prox_Prolif,63,CDKN2A,16,25.396825,mutation or deep deletion,63,3,4.761905,mutation
+LUAD,TRU,89,EGFR,19,21.348315,mutation,89,19,21.348315,mutation
+LUAD,TRU,89,KRAS,30,33.707865,mutation,89,30,33.707865,mutation
+LUAD,TRU,89,TP53,31,34.831461,mutation,89,31,34.831461,mutation
+LUAD,TRU,89,STK11,9,10.11236,mutation or deep deletion,89,9,10.11236,mutation
+LUAD,TRU,89,KEAP1,7,7.865169,mutation or deep deletion,89,7,7.865169,mutation
+LUAD,TRU,89,NF1,6,6.741573,mutation,89,6,6.741573,mutation
+LUAD,TRU,89,BRAF,9,10.11236,mutation,89,9,10.11236,mutation
+LUAD,TRU,89,RB1,3,3.370787,mutation or deep deletion,89,2,2.247191,mutation
+LUAD,TRU,89,CDKN2A,18,20.224719,mutation or deep deletion,89,4,4.494382,mutation
+PRAD,mRNA1,112,ERG_fusion,4,3.571429,fusion,112,4,3.571429,fusion
+PRAD,mRNA1,112,SPOP,29,25.892857,mutation,112,29,25.892857,mutation
+PRAD,mRNA1,112,FOXA1,9,8.035714,mutation,112,9,8.035714,mutation
+PRAD,mRNA1,112,PTEN_loss,15,13.392857,"mutation, deep deletion or single-copy loss",112,9,8.035714,mutation or deep deletion
+PRAD,mRNA1,112,TP53,5,4.464286,mutation or deep deletion,112,5,4.464286,mutation
+PRAD,mRNA1,112,RB1_loss,38,33.928571,"mutation, deep deletion or single-copy loss",112,0,0,mutation or deep deletion
+PRAD,mRNA1,112,MYC_gain,42,37.5,amplification or low-level gain,112,10,8.928571,amplification
+PRAD,mRNA2,105,ERG_fusion,88,83.809524,fusion,105,88,83.809524,fusion
+PRAD,mRNA2,105,SPOP,0,0,mutation,105,0,0,mutation
+PRAD,mRNA2,105,FOXA1,0,0,mutation,105,0,0,mutation
+PRAD,mRNA2,105,PTEN_loss,55,52.380952,"mutation, deep deletion or single-copy loss",105,38,36.190476,mutation or deep deletion
+PRAD,mRNA2,105,TP53,15,14.285714,mutation or deep deletion,105,13,12.380952,mutation
+PRAD,mRNA2,105,RB1_loss,38,36.190476,"mutation, deep deletion or single-copy loss",105,2,1.904762,mutation or deep deletion
+PRAD,mRNA2,105,MYC_gain,35,33.333333,amplification or low-level gain,105,9,8.571429,amplification
+PRAD,mRNA3,116,ERG_fusion,60,51.724138,fusion,116,60,51.724138,fusion
+PRAD,mRNA3,116,SPOP,8,6.896552,mutation,116,8,6.896552,mutation
+PRAD,mRNA3,116,FOXA1,4,3.448276,mutation,116,4,3.448276,mutation
+PRAD,mRNA3,116,PTEN_loss,25,21.551724,"mutation, deep deletion or single-copy loss",116,11,9.482759,mutation or deep deletion
+PRAD,mRNA3,116,TP53,5,4.310345,mutation or deep deletion,116,5,4.310345,mutation
+PRAD,mRNA3,116,RB1_loss,16,13.793103,"mutation, deep deletion or single-copy loss",116,1,0.862069,mutation or deep deletion
+PRAD,mRNA3,116,MYC_gain,18,15.517241,amplification or low-level gain,116,5,4.310345,amplification
+CRC,CMS1,58,APC,24,41.37931,mutation,58,24,41.37931,mutation
+CRC,CMS1,58,KRAS,22,37.931034,mutation,58,22,37.931034,mutation
+CRC,CMS1,58,TP53,25,43.103448,mutation,58,25,43.103448,mutation
+CRC,CMS1,58,BRAF,31,53.448276,mutation,58,31,53.448276,mutation
+CRC,CMS1,58,PIK3CA,22,37.931034,mutation,58,22,37.931034,mutation
+CRC,CMS1,58,SMAD4,10,17.241379,mutation,58,10,17.241379,mutation
+CRC,CMS1,58,FBXW7,20,34.482759,mutation,58,20,34.482759,mutation
+CRC,CMS2,98,APC,91,92.857143,mutation,98,91,92.857143,mutation
+CRC,CMS2,98,KRAS,37,37.755102,mutation,98,37,37.755102,mutation
+CRC,CMS2,98,TP53,70,71.428571,mutation,98,70,71.428571,mutation
+CRC,CMS2,98,BRAF,2,2.040816,mutation,98,2,2.040816,mutation
+CRC,CMS2,98,PIK3CA,24,24.489796,mutation,98,24,24.489796,mutation
+CRC,CMS2,98,SMAD4,3,3.061224,mutation,98,3,3.061224,mutation
+CRC,CMS2,98,FBXW7,10,10.204082,mutation,98,10,10.204082,mutation
+CRC,CMS3,55,APC,43,78.181818,mutation,55,43,78.181818,mutation
+CRC,CMS3,55,KRAS,38,69.090909,mutation,55,38,69.090909,mutation
+CRC,CMS3,55,TP53,25,45.454545,mutation,55,25,45.454545,mutation
+CRC,CMS3,55,BRAF,5,9.090909,mutation,55,5,9.090909,mutation
+CRC,CMS3,55,PIK3CA,15,27.272727,mutation,55,15,27.272727,mutation
+CRC,CMS3,55,SMAD4,14,25.454545,mutation,55,14,25.454545,mutation
+CRC,CMS3,55,FBXW7,9,16.363636,mutation,55,9,16.363636,mutation
+CRC,CMS4,128,APC,100,78.125,mutation,128,100,78.125,mutation
+CRC,CMS4,128,KRAS,49,38.28125,mutation,128,49,38.28125,mutation
+CRC,CMS4,128,TP53,97,75.78125,mutation,128,97,75.78125,mutation
+CRC,CMS4,128,BRAF,9,7.03125,mutation,128,9,7.03125,mutation
+CRC,CMS4,128,PIK3CA,30,23.4375,mutation,128,30,23.4375,mutation
+CRC,CMS4,128,SMAD4,17,13.28125,mutation,128,17,13.28125,mutation
+CRC,CMS4,128,FBXW7,14,10.9375,mutation,128,14,10.9375,mutation

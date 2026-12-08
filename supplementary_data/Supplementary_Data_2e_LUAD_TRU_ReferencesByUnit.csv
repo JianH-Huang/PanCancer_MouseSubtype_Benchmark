@@ -1,0 +1,11 @@
+units,reference_cohort,n_tumour,n_normal,tumour_median,normal_median,difference,ci_low,ci_high
+Deposited,GSE84447,10,2,66.25,58.75,7.5,2.5,12.5
+Deposited,GSE193895,10,6,66.25,80,-13.75,-15,-10
+Length_all,GSE84447,10,2,66.25,58.75,7.5,2.5,12.5
+Length_all,GSE193895,10,6,66.25,67.5,-1.25,-5,1.25
+Length_coding,GSE84447,10,2,66.25,58.75,7.5,2.5,12.5
+Length_coding,GSE193895,10,6,66.25,70,-3.75,-6.25,-1.25
+Count_proxy_all,GSE84447,10,2,70,65,5,-2.5,8.75
+Count_proxy_all,GSE193895,10,6,70,80,-10,-15,-6.25
+Count_proxy_coding,GSE84447,10,2,65,65,0,-5,5
+Count_proxy_coding,GSE193895,10,6,65,80,-15,-17.5,-10

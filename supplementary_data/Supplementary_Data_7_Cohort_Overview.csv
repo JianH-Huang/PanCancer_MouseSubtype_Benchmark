@@ -1,0 +1,7 @@
+cancer,core_mouse_samples,excluded_uncertain_samples,core_mouse_cohorts,core_groups_5tuple,human_holdout_n,human_holdout_acc,human_median_auc,atlas_samples,atlas_groups
+HCC,315,0,19,55,56,66.07,0.9075,315,55
+CRC,55,0,2,12,104,94.23,0.9922,55,12
+BRCA,82,0,1,13,315,84.76,0.9827,82,13
+PAAD,27,5,3,6,43,76.74,0.9232,27,6
+LUAD,147,0,4,22,70,84.29,0.9706,147,22
+PRAD,111,0,5,21,101,81.19,0.9601,111,21

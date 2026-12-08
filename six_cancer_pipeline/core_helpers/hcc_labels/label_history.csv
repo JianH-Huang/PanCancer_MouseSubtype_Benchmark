@@ -1,0 +1,41 @@
+sample,GSM,cohort,field,original_value,value_used,basis
+GSM4078684,GSM4078684,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet
+GSM4078685,GSM4078685,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet
+GSM4078686,GSM4078686,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet
+GSM4078687,GSM4078687,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet
+GSM4078688,GSM4078688,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet
+GSM4078684,GSM4078684,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet
+GSM4078685,GSM4078685,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet
+GSM4078686,GSM4078686,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet
+GSM4078687,GSM4078687,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet
+GSM4078688,GSM4078688,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet
+GSM4078684,GSM4078684,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet
+GSM4078685,GSM4078685,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet
+GSM4078686,GSM4078686,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet
+GSM4078687,GSM4078687,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet
+GSM4078688,GSM4078688,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet
+GSK.rep1,GSM4672368,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN"
+GSK.rep2,GSM4672369,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN"
+GSK.rep3,GSM4672370,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN"
+vehicle.rep1,GSM4672365,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN"
+vehicle.rep2,GSM4672366,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN"
+vehicle.rep3,GSM4672367,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN"
+GSK.rep1,GSM4672368,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN"
+GSK.rep2,GSM4672369,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN"
+GSK.rep3,GSM4672370,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN"
+vehicle.rep1,GSM4672365,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN"
+vehicle.rep2,GSM4672366,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN"
+vehicle.rep3,GSM4672367,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN"
+NA.CTRL.7.10,GSM5504148,GSE181515,Model,GEMM_TOX,GEMM,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4"
+NA.CTRL.7.15,GSM5504149,GSE181515,Model,GEMM_TOX,GEMM,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4"
+NA.CTRL.7.3,GSM5504150,GSE181515,Model,GEMM_TOX,GEMM,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4"
+NA.CTRL.7.10,GSM5504148,GSE181515,Toxin,DEN/CCL4,None,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4"
+NA.CTRL.7.15,GSM5504149,GSE181515,Toxin,DEN/CCL4,None,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4"
+NA.CTRL.7.3,GSM5504150,GSE181515,Toxin,DEN/CCL4,None,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4"
+DP113,GSM8437357,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)"
+DP114,GSM8437358,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)"
+DP115,GSM8437359,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)"
+DP116,GSM8437360,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)"
+DP117,GSM8437361,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)"
+DP118,GSM8437362,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)"
+DP119,GSM8437363,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)"

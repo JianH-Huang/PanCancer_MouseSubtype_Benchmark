@@ -1,0 +1,7 @@
+alteration,iC1,iC2,iC3,iC1_pct,iC2_pct,iC3_pct,fisher_p,mutation_iC1,mutation_iC2,mutation_iC3,deep_deletion_iC1,deep_deletion_iC2,deep_deletion_iC3
+"Wnt pathway (CTNNB1, AXIN1, APC, ZNRF3, RNF43)",7/64,26/52,28/62,11,50,45,1.66688e-06,7/64,26/52,26/62,0/65,2/55,2/63
+PTEN alone,0/64,1/52,8/62,0,2,13,0.000800385,0/64,1/52,2/62,0/65,0/55,6/63
+PI3K / AKT / mTOR pathway,8/64,10/52,21/62,13,19,34,0.015621,8/64,9/52,11/62,2/65,1/55,10/63
+CDKN2A or CDKN2B or RB1,13/64,5/52,9/62,20,10,15,0.284476,9/64,2/52,3/62,4/65,4/55,6/63
+TP53 (mutation or deep deletion),19/64,13/52,24/62,30,25,39,0.287954,16/64,13/52,24/62,3/65,0/55,1/63
+CDKN2A (mutation or deep deletion),3/64,2/52,2/62,5,4,3,1,1/64,0/52,0/62,2/65,3/55,2/63

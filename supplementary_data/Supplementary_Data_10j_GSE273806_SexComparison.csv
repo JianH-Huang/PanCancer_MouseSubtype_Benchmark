@@ -1,0 +1,7 @@
+genotype,aav_cre_dose,subtype,n_male,n_female,median_all,median_male,median_female,male_minus_female,exact_rank_sum_p,note
+Ctnnb1_MYC,Low,iC1,7,7,42.5,42.5,42.5,0,0.490093,"Post hoc, unadjusted; sex and cohort cannot be separated"
+Ctnnb1_MYC,Low,iC2,7,7,46.25,46.25,47.5,-1.25,0.821678,"Post hoc, unadjusted; sex and cohort cannot be separated"
+Ctnnb1_MYC,Low,iC3,7,7,61.875,60,62.5,-2.5,0.404429,"Post hoc, unadjusted; sex and cohort cannot be separated"
+Ctnnb1_MYC_p53R172H_Cdkn2a_Pten,Ultra-low,iC1,7,7,68.75,72.5,43.75,28.75,0.002914,"Post hoc, unadjusted; sex and cohort cannot be separated"
+Ctnnb1_MYC_p53R172H_Cdkn2a_Pten,Ultra-low,iC2,7,7,33.125,30,45,-15,0.01049,"Post hoc, unadjusted; sex and cohort cannot be separated"
+Ctnnb1_MYC_p53R172H_Cdkn2a_Pten,Ultra-low,iC3,7,7,53.75,48.75,58.75,-10,0.001748,"Post hoc, unadjusted; sex and cohort cannot be separated"

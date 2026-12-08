@@ -1,0 +1,7 @@
+cancer,n_holdout,n_classes,n_pairs,gene_order_acc,gene_order_auc,all_orth_centroid_acc,all_orth_centroid_auc,panel_centroid_acc,panel_centroid_auc,neg_ctrl_rand_pairs_acc_med,neg_ctrl_rand_pairs_auc_med,neg_ctrl_perm_labels_acc_med,neg_ctrl_perm_labels_auc_med
+HCC,56,3,60,66.07,0.9075,58.93,0.7391,62.5,0.8592,32.1,0.491,32.1,0.505
+CRC,104,4,120,94.23,0.9922,86.54,0.8417,92.31,0.9847,21.2,0.509,27.9,0.494
+BRCA,315,4,120,84.76,0.9827,81.27,0.8283,86.35,0.9736,20,0.507,33.3,0.501
+PAAD,43,2,20,76.74,0.9232,74.42,0.5768,81.4,0.875,44.2,0.498,53.5,0.503
+LUAD,70,3,60,84.29,0.9706,88.57,0.7509,87.14,0.9773,30,0.503,32.9,0.508
+PRAD,101,3,60,81.19,0.9601,87.13,0.7269,85.15,0.9173,30.7,0.505,32.7,0.5

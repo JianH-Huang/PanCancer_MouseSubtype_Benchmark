@@ -1,0 +1,13 @@
+gsm,sample_id,cohort,geo_verified_age,geo_verified_diet,geo_verified_tissue,iC1_score,iC2_score,iC3_score,geo_source
+GSM4078645,GSM4078645,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),32.5,65,52.5,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078646,GSM4078646,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),27.5,67.5,55,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078647,GSM4078647,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),31.25,65,53.75,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078648,GSM4078648,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),26.25,67.5,56.25,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078649,GSM4078649,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),32.5,65,52.5,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078650,GSM4078650,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),32.5,62.5,55,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078651,GSM4078651,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),30,66.25,53.75,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078652,GSM4078652,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),32.5,65,52.5,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078653,GSM4078653,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),32.5,67.5,50,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078654,GSM4078654,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),30,65,55,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078655,GSM4078655,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),28.75,66.25,55,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz
+GSM4078656,GSM4078656,GSE137407,48 weeks,Control diet (normal chow),Non-tumor liver (NT1-NT12),31.25,65,53.75,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137407/matrix/GSE137407_series_matrix.txt.gz

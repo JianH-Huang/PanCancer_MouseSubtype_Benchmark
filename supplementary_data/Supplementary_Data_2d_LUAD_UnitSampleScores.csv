@@ -1,0 +1,883 @@
+sample,cohort,model,site,model_type,units,Prox_Inflam,Prox_Prolif,TRU
+GSE193895_norm_1_A_F_run2,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Deposited,42.5,30,77.5
+GSE193895_norm_2_A_F_run3,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Deposited,40,30,80
+GSE193895_norm_3_A_F_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Deposited,37.5,37.5,75
+GSE193895_norm_4_A_M_run4,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Deposited,40,30,80
+GSE193895_norm_5_A_M_run5,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Deposited,42.5,27.5,80
+GSE193895_norm_6_A_M_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Deposited,40,30,80
+GSE193895_KK_1_A_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,42.5,42.5,65
+GSE193895_KK_1_B_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,40,45,65
+GSE193895_KK_2_A_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,45,40,65
+GSE193895_KK_2_B_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,45,42.5,62.5
+GSE193895_KK_3_A_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,42.5,42.5,65
+GSE193895_KK_3_B_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,42.5,42.5,65
+GSE193895_KK_4_A_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,37.5,47.5,65
+GSE193895_KK_4_B_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,42.5,40,67.5
+GSE193895_KK_5_A_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,42.5,42.5,65
+GSE193895_KK_5_B_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Deposited,40,45,65
+GSE193895_KL_1_A_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,55,40,55
+GSE193895_KL_1_B_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,52.5,47.5,50
+GSE193895_KL_2_A_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,42.5,40,67.5
+GSE193895_KL_2_B_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,57.5,65,27.5
+GSE193895_KL_3_A_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,47.5,32.5,70
+GSE193895_KL_3_B_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,42.5,30,77.5
+GSE193895_KL_4_A_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,52.5,35,62.5
+GSE193895_KL_4_B_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,42.5,45,62.5
+GSE193895_KL_5_A_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,52.5,40,57.5
+GSE193895_KL_5_B_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,50,45,55
+GSE193895_KKL_1_A_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,42.5,42.5,65
+GSE193895_KKL_1_B_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,42.5,42.5,65
+GSE193895_KKL_2_A_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,45,37.5,67.5
+GSE193895_KKL_2_B_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,47.5,40,62.5
+GSE193895_KKL_3_A_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,45,37.5,67.5
+GSE193895_KKL_3_B_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,52.5,45,52.5
+GSE193895_KKL_4_A_M_run5,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,50,47.5,52.5
+GSE193895_KKL_5_A_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,41.25,38.75,70
+GSE193895_KKL_5_B_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Deposited,42.5,35,72.5
+GSE164758_Kras493_LJE19,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,42.5,40,67.5
+GSE164758_Kras494_LJE20,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,35,52.5,62.5
+GSE164758_Kras496_LJE21,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,35,50,65
+GSE164758_Kras500_LJE22,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,40,50,60
+GSE164758_Kras502_LJE23,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,22.5,50,77.5
+GSE164758_Kras504_LJE24,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,27.5,50,72.5
+GSE164758_Kras511_LJE26,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,32.5,55,62.5
+GSE164758_Kras513_LJE28,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,37.5,47.5,65
+GSE164758_Kras514_LJE29,GSE164758,Kras,Primary lung tumor,GEMM,Deposited,37.5,50,62.5
+GSE164758_KP109_LJE3,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Deposited,40,57.5,52.5
+GSE164758_KP115_LJE4,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Deposited,42.5,60,47.5
+GSE164758_KP116_LJE5,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Deposited,45,60,45
+GSE164758_KP119_LJE6,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Deposited,47.5,60,42.5
+GSE164758_KP137_LJE7,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Deposited,47.5,60,42.5
+GSE164758_KP138_LJE8,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Deposited,47.5,60,42.5
+GSE164758_KP96_LJE1,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Deposited,45,47.5,57.5
+GSE164758_KP97_LJE2,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Deposited,45,57.5,47.5
+GSE164758_KL25,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,50,42.5,57.5
+GSE164758_KL26,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,50,45,55
+GSE164758_KL27,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,52.5,42.5,55
+GSE164758_KL28,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,52.5,45,52.5
+GSE164758_KL29,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,42.5,47.5,60
+GSE164758_KL30,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,50,45,55
+GSE164758_KL32,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,50,45,55
+GSE164758_KL34,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,47.5,45,57.5
+GSE164758_KL35,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Deposited,52.5,42.5,55
+GSE164758_KPL6,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,58.75,35,56.25
+GSE164758_KPL7,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,47.5,42.5,60
+GSE164758_KPL12,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,55,52.5,42.5
+GSE164758_KPL37,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,52.5,42.5,55
+GSE164758_KPL38,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,51.25,43.75,55
+GSE164758_KPL42,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,42.5,42.5,65
+GSE164758_KPL43,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,51.25,46.25,52.5
+GSE164758_KPL44,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,62.5,40,47.5
+GSE164758_KPL1,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,52.5,45,52.5
+GSE164758_KPL2,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,60,60,30
+GSE164758_KPL5,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,50,47.5,52.5
+GSE164758_KPL8,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,55,55,40
+GSE164758_KPL9,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,52.5,41.25,56.25
+GSE164758_KPL39,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,60,55,35
+GSE164758_KPL41,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Deposited,57.5,50,42.5
+GSE84447_normallung1,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Deposited,55,32.5,62.5
+GSE84447_normallung2,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Deposited,52.5,42.5,55
+GSE84447_CC1324KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Deposited,40,45,65
+GSE84447_CC1331KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Deposited,30,55,65
+GSE84447_CC1334KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Deposited,30,50,70
+GSE84447_DC0179KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Deposited,32.5,47.5,70
+GSE84447_DC0182KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Deposited,32.5,52.5,65
+GSE84447_DC0185KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Deposited,35,45,70
+GSE84447_CC0299T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,35,50,65
+GSE84447_CC0374T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,35,50,65
+GSE84447_CC0374T7,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,40,47.5,62.5
+GSE84447_CC0299T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,32.5,47.5,70
+GSE84447_CC0302T2,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,32.5,47.5,70
+GSE84447_CC0302T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,30,50,70
+GSE84447_CC0349T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,35,50,65
+GSE84447_CC0349T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,35,50,65
+GSE84447_CC0543T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,47.5,47.5,55
+GSE84447_CC0543T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,32.5,50,67.5
+GSE84447_CC0545T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,37.5,55,57.5
+GSE84447_CC0545T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,35,50,65
+GSE84447_CC0560T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,35,55,60
+GSE84447_CC0772T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,35,47.5,67.5
+GSE84447_CC0802T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,42.5,52.5,55
+GSE84447_CC0802T8,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,42.5,42.5,65
+GSE84447_CC1032T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,50,52.5,47.5
+GSE84447_CC1032T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Deposited,32.5,50,67.5
+GSE84447_CC0355T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Deposited,60,62.5,27.5
+GSE84447_CC0374DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Deposited,60,65,25
+GSE84447_CC0355DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Deposited,65,62.5,22.5
+GSE84447_CC0772DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Deposited,72.5,67.5,10
+GSE84447_CC0299LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,57.5,62.5,30
+GSE84447_CC0349LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,47.5,65,37.5
+GSE84447_CC0133LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,65,60,25
+GSE84447_CC0545LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,62.5,47.5,40
+GSE84447_CC0355LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,57.5,62.5,30
+GSE84447_CC0374LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,47.5,60,42.5
+GSE84447_CC1032LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,67.5,52.5,30
+GSE84447_CC0802LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,80,57.5,12.5
+GSE84447_CC0772LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Deposited,77.5,62.5,10
+GSE84447_CC0299PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Deposited,55,60,35
+GSE84447_CC0133PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Deposited,75,55,20
+GSE84447_CC0349PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Deposited,47.5,60,42.5
+GSE84447_CC0545PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Deposited,62.5,50,37.5
+GSE84447_CC0545ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Deposited,50,55,45
+GSE84447_CC0560ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Deposited,67.5,55,27.5
+GSE84447_CC0543ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Deposited,75,57.5,17.5
+GSE84447_CC0802ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Deposited,62.5,62.5,25
+GSE84447_CC1032ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Deposited,67.5,47.5,35
+GSE84447_CC1032ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Deposited,67.5,40,42.5
+GSE84447_CC0299ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Deposited,55,57.5,37.5
+GSE84447_CC0802ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Deposited,75,55,20
+GSE84447_CC0302LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Deposited,75,55,20
+GSE84447_CC0543LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Deposited,77.5,55,17.5
+GSE84447_CC0772LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Deposited,77.5,60,12.5
+GSE293599_CDP_1520_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Deposited,62.5,52.5,35
+GSE293599_CDP_1525_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Deposited,56.25,61.25,32.5
+GSE293599_CDP_1533_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Deposited,42.5,55,52.5
+GSE293599_CDN_1535,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,67.5,77.5,5
+GSE293599_CDN_1543_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,70,70,10
+GSE293599_CDN_1543_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,65,75,10
+GSE293599_CDN_1547_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,66.25,72.5,11.25
+GSE293599_CDN_1547_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,62.5,75,12.5
+GSE293599_CDN_1547_3,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,67.5,72.5,10
+GSE293599_CDN_1595,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,80,52.5,17.5
+GSE293599_CDN_1597_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,55,60,35
+GSE293599_CDN_1596_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,60,67.5,22.5
+GSE293599_EDP_1601_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Deposited,43.75,43.75,62.5
+GSE293599_EDP_1601_3,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Deposited,72.5,57.5,20
+GSE293599_EDN_1602_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,67.5,52.5,30
+GSE293599_EDN_1562_2,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,67.5,57.5,25
+GSE293599_EDN_1615,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Deposited,60,45,45
+GSE193895_norm_1_A_F_run2,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_all,45,37.5,67.5
+GSE193895_norm_2_A_F_run3,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_all,45,35,70
+GSE193895_norm_3_A_F_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_all,47.5,37.5,65
+GSE193895_norm_4_A_M_run4,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_all,47.5,35,67.5
+GSE193895_norm_5_A_M_run5,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_all,47.5,35,67.5
+GSE193895_norm_6_A_M_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_all,45,35,70
+GSE193895_KK_1_A_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,50,42.5,57.5
+GSE193895_KK_1_B_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,50,42.5,57.5
+GSE193895_KK_2_A_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,47.5,42.5,60
+GSE193895_KK_2_B_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,45,45,60
+GSE193895_KK_3_A_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,45,45,60
+GSE193895_KK_3_B_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,45,45,60
+GSE193895_KK_4_A_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,42.5,45,62.5
+GSE193895_KK_4_B_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,47.5,42.5,60
+GSE193895_KK_5_A_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,45,45,60
+GSE193895_KK_5_B_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_all,45,45,60
+GSE193895_KL_1_A_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,52.5,40,57.5
+GSE193895_KL_1_B_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,52.5,50,47.5
+GSE193895_KL_2_A_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,45,42.5,62.5
+GSE193895_KL_2_B_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,60,62.5,27.5
+GSE193895_KL_3_A_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,55,35,60
+GSE193895_KL_3_B_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,50,35,65
+GSE193895_KL_4_A_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,52.5,37.5,60
+GSE193895_KL_4_B_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,52.5,42.5,55
+GSE193895_KL_5_A_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,55,50,45
+GSE193895_KL_5_B_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,50,47.5,52.5
+GSE193895_KKL_1_A_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,52.5,45,52.5
+GSE193895_KKL_1_B_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,50,45,55
+GSE193895_KKL_2_A_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,50,42.5,57.5
+GSE193895_KKL_2_B_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,55,42.5,52.5
+GSE193895_KKL_3_A_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,50,45,55
+GSE193895_KKL_3_B_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,55,45,50
+GSE193895_KKL_4_A_M_run5,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,55,50,45
+GSE193895_KKL_5_A_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,47.5,42.5,60
+GSE193895_KKL_5_B_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_all,47.5,45,57.5
+GSE164758_Kras493_LJE19,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,42.5,40,67.5
+GSE164758_Kras494_LJE20,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,35,52.5,62.5
+GSE164758_Kras496_LJE21,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,35,50,65
+GSE164758_Kras500_LJE22,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,40,50,60
+GSE164758_Kras502_LJE23,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,22.5,50,77.5
+GSE164758_Kras504_LJE24,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,27.5,50,72.5
+GSE164758_Kras511_LJE26,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,32.5,55,62.5
+GSE164758_Kras513_LJE28,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,37.5,47.5,65
+GSE164758_Kras514_LJE29,GSE164758,Kras,Primary lung tumor,GEMM,Length_all,37.5,50,62.5
+GSE164758_KP109_LJE3,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_all,40,57.5,52.5
+GSE164758_KP115_LJE4,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_all,42.5,60,47.5
+GSE164758_KP116_LJE5,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_all,45,60,45
+GSE164758_KP119_LJE6,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_all,47.5,60,42.5
+GSE164758_KP137_LJE7,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_all,47.5,60,42.5
+GSE164758_KP138_LJE8,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_all,47.5,60,42.5
+GSE164758_KP96_LJE1,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_all,45,47.5,57.5
+GSE164758_KP97_LJE2,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_all,45,57.5,47.5
+GSE164758_KL25,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,50,42.5,57.5
+GSE164758_KL26,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,50,45,55
+GSE164758_KL27,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,52.5,42.5,55
+GSE164758_KL28,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,52.5,45,52.5
+GSE164758_KL29,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,42.5,47.5,60
+GSE164758_KL30,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,50,45,55
+GSE164758_KL32,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,50,45,55
+GSE164758_KL34,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,47.5,45,57.5
+GSE164758_KL35,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_all,52.5,42.5,55
+GSE164758_KPL6,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,58.75,35,56.25
+GSE164758_KPL7,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,47.5,42.5,60
+GSE164758_KPL12,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,55,52.5,42.5
+GSE164758_KPL37,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,52.5,42.5,55
+GSE164758_KPL38,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,51.25,43.75,55
+GSE164758_KPL42,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,42.5,42.5,65
+GSE164758_KPL43,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,51.25,46.25,52.5
+GSE164758_KPL44,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,62.5,40,47.5
+GSE164758_KPL1,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,52.5,45,52.5
+GSE164758_KPL2,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,60,60,30
+GSE164758_KPL5,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,50,47.5,52.5
+GSE164758_KPL8,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,55,55,40
+GSE164758_KPL9,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,52.5,41.25,56.25
+GSE164758_KPL39,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,60,55,35
+GSE164758_KPL41,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_all,57.5,50,42.5
+GSE84447_normallung1,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Length_all,55,32.5,62.5
+GSE84447_normallung2,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Length_all,52.5,42.5,55
+GSE84447_CC1324KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Length_all,40,45,65
+GSE84447_CC1331KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Length_all,30,55,65
+GSE84447_CC1334KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Length_all,30,50,70
+GSE84447_DC0179KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Length_all,32.5,47.5,70
+GSE84447_DC0182KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Length_all,32.5,52.5,65
+GSE84447_DC0185KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Length_all,35,45,70
+GSE84447_CC0299T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,35,50,65
+GSE84447_CC0374T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,35,50,65
+GSE84447_CC0374T7,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,40,47.5,62.5
+GSE84447_CC0299T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,32.5,47.5,70
+GSE84447_CC0302T2,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,32.5,47.5,70
+GSE84447_CC0302T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,30,50,70
+GSE84447_CC0349T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,35,50,65
+GSE84447_CC0349T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,35,50,65
+GSE84447_CC0543T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,47.5,47.5,55
+GSE84447_CC0543T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,32.5,50,67.5
+GSE84447_CC0545T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,37.5,55,57.5
+GSE84447_CC0545T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,35,50,65
+GSE84447_CC0560T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,35,55,60
+GSE84447_CC0772T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,35,47.5,67.5
+GSE84447_CC0802T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,42.5,52.5,55
+GSE84447_CC0802T8,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,42.5,42.5,65
+GSE84447_CC1032T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,50,52.5,47.5
+GSE84447_CC1032T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_all,32.5,50,67.5
+GSE84447_CC0355T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_all,60,62.5,27.5
+GSE84447_CC0374DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Length_all,60,65,25
+GSE84447_CC0355DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Length_all,65,62.5,22.5
+GSE84447_CC0772DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Length_all,72.5,67.5,10
+GSE84447_CC0299LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,57.5,62.5,30
+GSE84447_CC0349LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,47.5,65,37.5
+GSE84447_CC0133LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,65,60,25
+GSE84447_CC0545LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,62.5,47.5,40
+GSE84447_CC0355LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,57.5,62.5,30
+GSE84447_CC0374LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,47.5,60,42.5
+GSE84447_CC1032LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,67.5,52.5,30
+GSE84447_CC0802LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,80,57.5,12.5
+GSE84447_CC0772LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_all,77.5,62.5,10
+GSE84447_CC0299PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Length_all,55,60,35
+GSE84447_CC0133PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Length_all,75,55,20
+GSE84447_CC0349PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Length_all,47.5,60,42.5
+GSE84447_CC0545PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Length_all,62.5,50,37.5
+GSE84447_CC0545ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_all,50,55,45
+GSE84447_CC0560ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_all,67.5,55,27.5
+GSE84447_CC0543ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_all,75,57.5,17.5
+GSE84447_CC0802ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_all,62.5,62.5,25
+GSE84447_CC1032ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_all,67.5,47.5,35
+GSE84447_CC1032ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_all,67.5,40,42.5
+GSE84447_CC0299ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_all,55,57.5,37.5
+GSE84447_CC0802ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_all,75,55,20
+GSE84447_CC0302LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Length_all,75,55,20
+GSE84447_CC0543LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Length_all,77.5,55,17.5
+GSE84447_CC0772LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Length_all,77.5,60,12.5
+GSE293599_CDP_1520_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_all,55,52.5,42.5
+GSE293599_CDP_1525_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_all,52.5,70,27.5
+GSE293599_CDP_1533_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_all,47.5,47.5,55
+GSE293599_CDN_1535,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,62.5,80,7.5
+GSE293599_CDN_1543_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,70,67.5,12.5
+GSE293599_CDN_1543_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,60,80,10
+GSE293599_CDN_1547_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,61.25,75,13.75
+GSE293599_CDN_1547_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,60,75,15
+GSE293599_CDN_1547_3,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,67.5,70,12.5
+GSE293599_CDN_1595,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,80,47.5,22.5
+GSE293599_CDN_1597_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,60,57.5,32.5
+GSE293599_CDN_1596_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,52.5,70,27.5
+GSE293599_EDP_1601_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_all,46.25,43.75,60
+GSE293599_EDP_1601_3,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_all,67.5,65,17.5
+GSE293599_EDN_1602_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,67.5,47.5,35
+GSE293599_EDN_1562_2,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,65,57.5,27.5
+GSE293599_EDN_1615,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_all,62.5,55,32.5
+GSE193895_norm_1_A_F_run2,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_coding,45,32.5,72.5
+GSE193895_norm_2_A_F_run3,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_coding,42.5,37.5,70
+GSE193895_norm_3_A_F_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_coding,45,35,70
+GSE193895_norm_4_A_M_run4,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_coding,45,35,70
+GSE193895_norm_5_A_M_run5,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_coding,47.5,32.5,70
+GSE193895_norm_6_A_M_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Length_coding,47.5,32.5,70
+GSE193895_KK_1_A_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,47.5,40,62.5
+GSE193895_KK_1_B_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,47.5,40,62.5
+GSE193895_KK_2_A_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,45,45,60
+GSE193895_KK_2_B_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,47.5,42.5,60
+GSE193895_KK_3_A_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,45,42.5,62.5
+GSE193895_KK_3_B_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,42.5,45,62.5
+GSE193895_KK_4_A_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,42.5,42.5,65
+GSE193895_KK_4_B_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,45,40,65
+GSE193895_KK_5_A_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,42.5,47.5,60
+GSE193895_KK_5_B_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Length_coding,45,42.5,62.5
+GSE193895_KL_1_A_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,52.5,42.5,55
+GSE193895_KL_1_B_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,52.5,52.5,45
+GSE193895_KL_2_A_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,45,45,60
+GSE193895_KL_2_B_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,62.5,62.5,25
+GSE193895_KL_3_A_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,55,37.5,57.5
+GSE193895_KL_3_B_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,47.5,37.5,65
+GSE193895_KL_4_A_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,55,37.5,57.5
+GSE193895_KL_4_B_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,52.5,45,52.5
+GSE193895_KL_5_A_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,55,50,45
+GSE193895_KL_5_B_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,52.5,45,52.5
+GSE193895_KKL_1_A_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,45,42.5,62.5
+GSE193895_KKL_1_B_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,47.5,42.5,60
+GSE193895_KKL_2_A_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,40,45,65
+GSE193895_KKL_2_B_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,50,42.5,57.5
+GSE193895_KKL_3_A_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,52.5,45,52.5
+GSE193895_KKL_3_B_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,55,50,45
+GSE193895_KKL_4_A_M_run5,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,57.5,52.5,40
+GSE193895_KKL_5_A_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,42.5,42.5,65
+GSE193895_KKL_5_B_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Length_coding,47.5,40,62.5
+GSE164758_Kras493_LJE19,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,42.5,40,67.5
+GSE164758_Kras494_LJE20,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,35,52.5,62.5
+GSE164758_Kras496_LJE21,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,35,50,65
+GSE164758_Kras500_LJE22,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,40,50,60
+GSE164758_Kras502_LJE23,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,22.5,50,77.5
+GSE164758_Kras504_LJE24,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,27.5,50,72.5
+GSE164758_Kras511_LJE26,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,32.5,55,62.5
+GSE164758_Kras513_LJE28,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,37.5,47.5,65
+GSE164758_Kras514_LJE29,GSE164758,Kras,Primary lung tumor,GEMM,Length_coding,37.5,50,62.5
+GSE164758_KP109_LJE3,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_coding,40,57.5,52.5
+GSE164758_KP115_LJE4,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_coding,42.5,60,47.5
+GSE164758_KP116_LJE5,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_coding,45,60,45
+GSE164758_KP119_LJE6,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_coding,47.5,60,42.5
+GSE164758_KP137_LJE7,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_coding,47.5,60,42.5
+GSE164758_KP138_LJE8,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_coding,47.5,60,42.5
+GSE164758_KP96_LJE1,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_coding,45,47.5,57.5
+GSE164758_KP97_LJE2,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Length_coding,45,57.5,47.5
+GSE164758_KL25,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,50,42.5,57.5
+GSE164758_KL26,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,50,45,55
+GSE164758_KL27,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,52.5,42.5,55
+GSE164758_KL28,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,52.5,45,52.5
+GSE164758_KL29,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,42.5,47.5,60
+GSE164758_KL30,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,50,45,55
+GSE164758_KL32,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,50,45,55
+GSE164758_KL34,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,47.5,45,57.5
+GSE164758_KL35,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Length_coding,52.5,42.5,55
+GSE164758_KPL6,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,58.75,35,56.25
+GSE164758_KPL7,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,47.5,42.5,60
+GSE164758_KPL12,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,55,52.5,42.5
+GSE164758_KPL37,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,52.5,42.5,55
+GSE164758_KPL38,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,51.25,43.75,55
+GSE164758_KPL42,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,42.5,42.5,65
+GSE164758_KPL43,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,51.25,46.25,52.5
+GSE164758_KPL44,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,62.5,40,47.5
+GSE164758_KPL1,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,52.5,45,52.5
+GSE164758_KPL2,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,60,60,30
+GSE164758_KPL5,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,50,47.5,52.5
+GSE164758_KPL8,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,55,55,40
+GSE164758_KPL9,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,52.5,41.25,56.25
+GSE164758_KPL39,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,60,55,35
+GSE164758_KPL41,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Length_coding,57.5,50,42.5
+GSE84447_normallung1,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Length_coding,55,32.5,62.5
+GSE84447_normallung2,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Length_coding,52.5,42.5,55
+GSE84447_CC1324KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Length_coding,40,45,65
+GSE84447_CC1331KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Length_coding,30,55,65
+GSE84447_CC1334KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Length_coding,30,50,70
+GSE84447_DC0179KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Length_coding,32.5,47.5,70
+GSE84447_DC0182KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Length_coding,32.5,52.5,65
+GSE84447_DC0185KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Length_coding,35,45,70
+GSE84447_CC0299T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,35,50,65
+GSE84447_CC0374T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,35,50,65
+GSE84447_CC0374T7,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,40,47.5,62.5
+GSE84447_CC0299T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,32.5,47.5,70
+GSE84447_CC0302T2,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,32.5,47.5,70
+GSE84447_CC0302T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,30,50,70
+GSE84447_CC0349T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,35,50,65
+GSE84447_CC0349T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,35,50,65
+GSE84447_CC0543T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,47.5,47.5,55
+GSE84447_CC0543T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,32.5,50,67.5
+GSE84447_CC0545T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,37.5,55,57.5
+GSE84447_CC0545T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,35,50,65
+GSE84447_CC0560T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,35,55,60
+GSE84447_CC0772T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,35,47.5,67.5
+GSE84447_CC0802T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,42.5,52.5,55
+GSE84447_CC0802T8,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,42.5,42.5,65
+GSE84447_CC1032T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,50,52.5,47.5
+GSE84447_CC1032T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Length_coding,32.5,50,67.5
+GSE84447_CC0355T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Length_coding,60,62.5,27.5
+GSE84447_CC0374DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Length_coding,60,65,25
+GSE84447_CC0355DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Length_coding,65,62.5,22.5
+GSE84447_CC0772DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Length_coding,72.5,67.5,10
+GSE84447_CC0299LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,57.5,62.5,30
+GSE84447_CC0349LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,47.5,65,37.5
+GSE84447_CC0133LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,65,60,25
+GSE84447_CC0545LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,62.5,47.5,40
+GSE84447_CC0355LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,57.5,62.5,30
+GSE84447_CC0374LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,47.5,60,42.5
+GSE84447_CC1032LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,67.5,52.5,30
+GSE84447_CC0802LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,80,57.5,12.5
+GSE84447_CC0772LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Length_coding,77.5,62.5,10
+GSE84447_CC0299PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Length_coding,55,60,35
+GSE84447_CC0133PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Length_coding,75,55,20
+GSE84447_CC0349PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Length_coding,47.5,60,42.5
+GSE84447_CC0545PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Length_coding,62.5,50,37.5
+GSE84447_CC0545ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_coding,50,55,45
+GSE84447_CC0560ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_coding,67.5,55,27.5
+GSE84447_CC0543ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_coding,75,57.5,17.5
+GSE84447_CC0802ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_coding,62.5,62.5,25
+GSE84447_CC1032ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_coding,67.5,47.5,35
+GSE84447_CC1032ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_coding,67.5,40,42.5
+GSE84447_CC0299ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_coding,55,57.5,37.5
+GSE84447_CC0802ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Length_coding,75,55,20
+GSE84447_CC0302LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Length_coding,75,55,20
+GSE84447_CC0543LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Length_coding,77.5,55,17.5
+GSE84447_CC0772LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Length_coding,77.5,60,12.5
+GSE293599_CDP_1520_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_coding,60,50,40
+GSE293599_CDP_1525_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_coding,55,72.5,22.5
+GSE293599_CDP_1533_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_coding,45,47.5,57.5
+GSE293599_CDN_1535,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,65,77.5,7.5
+GSE293599_CDN_1543_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,70,67.5,12.5
+GSE293599_CDN_1543_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,65,72.5,12.5
+GSE293599_CDN_1547_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,63.75,75,11.25
+GSE293599_CDN_1547_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,65,72.5,12.5
+GSE293599_CDN_1547_3,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,75,65,10
+GSE293599_CDN_1595,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,82.5,47.5,20
+GSE293599_CDN_1597_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,57.5,60,32.5
+GSE293599_CDN_1596_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,60,62.5,27.5
+GSE293599_EDP_1601_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_coding,43.75,43.75,62.5
+GSE293599_EDP_1601_3,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Length_coding,77.5,57.5,15
+GSE293599_EDN_1602_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,67.5,50,32.5
+GSE293599_EDN_1562_2,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,70,55,25
+GSE293599_EDN_1615,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Length_coding,70,50,30
+GSE193895_norm_1_A_F_run2,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_all,42.5,30,77.5
+GSE193895_norm_2_A_F_run3,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_all,40,30,80
+GSE193895_norm_3_A_F_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_all,37.5,37.5,75
+GSE193895_norm_4_A_M_run4,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_all,40,30,80
+GSE193895_norm_5_A_M_run5,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_all,42.5,27.5,80
+GSE193895_norm_6_A_M_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_all,40,30,80
+GSE193895_KK_1_A_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,42.5,42.5,65
+GSE193895_KK_1_B_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,40,45,65
+GSE193895_KK_2_A_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,45,40,65
+GSE193895_KK_2_B_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,45,42.5,62.5
+GSE193895_KK_3_A_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,42.5,42.5,65
+GSE193895_KK_3_B_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,42.5,42.5,65
+GSE193895_KK_4_A_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,37.5,47.5,65
+GSE193895_KK_4_B_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,42.5,40,67.5
+GSE193895_KK_5_A_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,42.5,42.5,65
+GSE193895_KK_5_B_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_all,40,45,65
+GSE193895_KL_1_A_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,55,40,55
+GSE193895_KL_1_B_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,52.5,47.5,50
+GSE193895_KL_2_A_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,42.5,40,67.5
+GSE193895_KL_2_B_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,57.5,65,27.5
+GSE193895_KL_3_A_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,47.5,32.5,70
+GSE193895_KL_3_B_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,42.5,30,77.5
+GSE193895_KL_4_A_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,52.5,35,62.5
+GSE193895_KL_4_B_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,42.5,45,62.5
+GSE193895_KL_5_A_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,52.5,40,57.5
+GSE193895_KL_5_B_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,50,45,55
+GSE193895_KKL_1_A_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,42.5,42.5,65
+GSE193895_KKL_1_B_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,42.5,42.5,65
+GSE193895_KKL_2_A_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,45,37.5,67.5
+GSE193895_KKL_2_B_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,47.5,40,62.5
+GSE193895_KKL_3_A_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,45,37.5,67.5
+GSE193895_KKL_3_B_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,52.5,45,52.5
+GSE193895_KKL_4_A_M_run5,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,50,47.5,52.5
+GSE193895_KKL_5_A_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,41.25,38.75,70
+GSE193895_KKL_5_B_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,42.5,35,72.5
+GSE164758_Kras493_LJE19,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,40,40,70
+GSE164758_Kras494_LJE20,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,37.5,47.5,65
+GSE164758_Kras496_LJE21,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,40,42.5,67.5
+GSE164758_Kras500_LJE22,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,40,52.5,57.5
+GSE164758_Kras502_LJE23,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,35,37.5,77.5
+GSE164758_Kras504_LJE24,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,27.5,50,72.5
+GSE164758_Kras511_LJE26,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,42.5,45,62.5
+GSE164758_Kras513_LJE28,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,35,42.5,72.5
+GSE164758_Kras514_LJE29,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_all,45,45,60
+GSE164758_KP109_LJE3,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_all,47.5,52.5,50
+GSE164758_KP115_LJE4,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_all,45,57.5,47.5
+GSE164758_KP116_LJE5,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_all,45,57.5,47.5
+GSE164758_KP119_LJE6,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_all,52.5,55,42.5
+GSE164758_KP137_LJE7,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_all,57.5,57.5,35
+GSE164758_KP138_LJE8,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_all,50,52.5,47.5
+GSE164758_KP96_LJE1,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_all,45,50,55
+GSE164758_KP97_LJE2,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_all,47.5,52.5,50
+GSE164758_KL25,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,50,40,60
+GSE164758_KL26,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,47.5,40,62.5
+GSE164758_KL27,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,47.5,40,62.5
+GSE164758_KL28,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,50,45,55
+GSE164758_KL29,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,40,47.5,62.5
+GSE164758_KL30,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,47.5,42.5,60
+GSE164758_KL32,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,50,42.5,57.5
+GSE164758_KL34,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,45,42.5,62.5
+GSE164758_KL35,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_all,50,42.5,57.5
+GSE164758_KPL6,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,56.25,37.5,56.25
+GSE164758_KPL7,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,45,35,70
+GSE164758_KPL12,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,52.5,45,52.5
+GSE164758_KPL37,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,50,37.5,62.5
+GSE164758_KPL38,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,58.75,43.75,47.5
+GSE164758_KPL42,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,42.5,40,67.5
+GSE164758_KPL43,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,53.75,51.25,45
+GSE164758_KPL44,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,62.5,37.5,50
+GSE164758_KPL1,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,50,42.5,57.5
+GSE164758_KPL2,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,57.5,60,32.5
+GSE164758_KPL5,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,47.5,50,52.5
+GSE164758_KPL8,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,57.5,52.5,40
+GSE164758_KPL9,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,47.5,42.5,60
+GSE164758_KPL39,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,62.5,57.5,30
+GSE164758_KPL41,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_all,55,52.5,42.5
+GSE84447_normallung1,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_all,50,37.5,62.5
+GSE84447_normallung2,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_all,45,37.5,67.5
+GSE84447_CC1324KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_all,40,42.5,67.5
+GSE84447_CC1331KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_all,35,50,65
+GSE84447_CC1334KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_all,37.5,45,67.5
+GSE84447_DC0179KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_all,32.5,52.5,65
+GSE84447_DC0182KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_all,35,52.5,62.5
+GSE84447_DC0185KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_all,37.5,40,72.5
+GSE84447_CC0299T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,40,45,65
+GSE84447_CC0374T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,35,45,70
+GSE84447_CC0374T7,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,40,47.5,62.5
+GSE84447_CC0299T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,37.5,47.5,65
+GSE84447_CC0302T2,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,37.5,47.5,65
+GSE84447_CC0302T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,27.5,47.5,75
+GSE84447_CC0349T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,35,47.5,67.5
+GSE84447_CC0349T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,35,42.5,72.5
+GSE84447_CC0543T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,45,50,55
+GSE84447_CC0543T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,40,47.5,62.5
+GSE84447_CC0545T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,42.5,45,62.5
+GSE84447_CC0545T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,30,45,75
+GSE84447_CC0560T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,37.5,50,62.5
+GSE84447_CC0772T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,32.5,47.5,70
+GSE84447_CC0802T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,47.5,47.5,55
+GSE84447_CC0802T8,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,45,40,65
+GSE84447_CC1032T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,57.5,47.5,45
+GSE84447_CC1032T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_all,32.5,47.5,70
+GSE84447_CC0355T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_all,57.5,62.5,30
+GSE84447_CC0374DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_all,55,65,30
+GSE84447_CC0355DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_all,60,62.5,27.5
+GSE84447_CC0772DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_all,80,55,15
+GSE84447_CC0299LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,62.5,55,32.5
+GSE84447_CC0349LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,50,57.5,42.5
+GSE84447_CC0133LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,65,60,25
+GSE84447_CC0545LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,60,47.5,42.5
+GSE84447_CC0355LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,52.5,55,42.5
+GSE84447_CC0374LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,50,55,45
+GSE84447_CC1032LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,72.5,45,32.5
+GSE84447_CC0802LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,82.5,52.5,15
+GSE84447_CC0772LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_all,77.5,57.5,15
+GSE84447_CC0299PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_all,55,52.5,42.5
+GSE84447_CC0133PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_all,72.5,57.5,20
+GSE84447_CC0349PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_all,52.5,50,47.5
+GSE84447_CC0545PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_all,62.5,50,37.5
+GSE84447_CC0545ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_all,47.5,47.5,55
+GSE84447_CC0560ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_all,70,55,25
+GSE84447_CC0543ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_all,75,52.5,22.5
+GSE84447_CC0802ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_all,65,57.5,27.5
+GSE84447_CC1032ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_all,67.5,40,42.5
+GSE84447_CC1032ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_all,72.5,40,37.5
+GSE84447_CC0299ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_all,55,52.5,42.5
+GSE84447_CC0802ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_all,70,52.5,27.5
+GSE84447_CC0302LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_all,75,50,25
+GSE84447_CC0543LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_all,80,55,15
+GSE84447_CC0772LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_all,80,52.5,17.5
+GSE293599_CDP_1520_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_all,62.5,52.5,35
+GSE293599_CDP_1525_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_all,56.25,61.25,32.5
+GSE293599_CDP_1533_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_all,42.5,55,52.5
+GSE293599_CDN_1535,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,67.5,77.5,5
+GSE293599_CDN_1543_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,70,70,10
+GSE293599_CDN_1543_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,65,75,10
+GSE293599_CDN_1547_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,66.25,72.5,11.25
+GSE293599_CDN_1547_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,62.5,75,12.5
+GSE293599_CDN_1547_3,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,67.5,72.5,10
+GSE293599_CDN_1595,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,80,52.5,17.5
+GSE293599_CDN_1597_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,55,60,35
+GSE293599_CDN_1596_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,60,67.5,22.5
+GSE293599_EDP_1601_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_all,43.75,43.75,62.5
+GSE293599_EDP_1601_3,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_all,72.5,57.5,20
+GSE293599_EDN_1602_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,67.5,52.5,30
+GSE293599_EDN_1562_2,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,67.5,57.5,25
+GSE293599_EDN_1615,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_all,60,45,45
+GSE193895_norm_1_A_F_run2,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_coding,42.5,30,77.5
+GSE193895_norm_2_A_F_run3,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_coding,40,30,80
+GSE193895_norm_3_A_F_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_coding,37.5,37.5,75
+GSE193895_norm_4_A_M_run4,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_coding,40,30,80
+GSE193895_norm_5_A_M_run5,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_coding,42.5,27.5,80
+GSE193895_norm_6_A_M_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_coding,40,30,80
+GSE193895_KK_1_A_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,42.5,65
+GSE193895_KK_1_B_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,40,45,65
+GSE193895_KK_2_A_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,45,40,65
+GSE193895_KK_2_B_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,45,42.5,62.5
+GSE193895_KK_3_A_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,42.5,65
+GSE193895_KK_3_B_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,42.5,65
+GSE193895_KK_4_A_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,37.5,47.5,65
+GSE193895_KK_4_B_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,40,67.5
+GSE193895_KK_5_A_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,42.5,65
+GSE193895_KK_5_B_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_coding,40,45,65
+GSE193895_KL_1_A_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,55,40,55
+GSE193895_KL_1_B_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,52.5,47.5,50
+GSE193895_KL_2_A_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,40,67.5
+GSE193895_KL_2_B_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,57.5,65,27.5
+GSE193895_KL_3_A_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,47.5,32.5,70
+GSE193895_KL_3_B_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,30,77.5
+GSE193895_KL_4_A_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,52.5,35,62.5
+GSE193895_KL_4_B_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,45,62.5
+GSE193895_KL_5_A_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,52.5,40,57.5
+GSE193895_KL_5_B_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,50,45,55
+GSE193895_KKL_1_A_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,42.5,65
+GSE193895_KKL_1_B_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,42.5,65
+GSE193895_KKL_2_A_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,45,37.5,67.5
+GSE193895_KKL_2_B_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,47.5,40,62.5
+GSE193895_KKL_3_A_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,45,37.5,67.5
+GSE193895_KKL_3_B_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,52.5,45,52.5
+GSE193895_KKL_4_A_M_run5,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,50,47.5,52.5
+GSE193895_KKL_5_A_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,41.25,38.75,70
+GSE193895_KKL_5_B_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,35,72.5
+GSE164758_Kras493_LJE19,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,40,42.5,67.5
+GSE164758_Kras494_LJE20,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,35,57.5,57.5
+GSE164758_Kras496_LJE21,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,32.5,52.5,65
+GSE164758_Kras500_LJE22,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,37.5,52.5,60
+GSE164758_Kras502_LJE23,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,30,37.5,82.5
+GSE164758_Kras504_LJE24,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,32.5,47.5,70
+GSE164758_Kras511_LJE26,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,40,47.5,62.5
+GSE164758_Kras513_LJE28,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,32.5,50,67.5
+GSE164758_Kras514_LJE29,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_coding,37.5,50,62.5
+GSE164758_KP109_LJE3,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,37.5,57.5,55
+GSE164758_KP115_LJE4,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,42.5,62.5,45
+GSE164758_KP116_LJE5,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,37.5,62.5,50
+GSE164758_KP119_LJE6,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,42.5,60,47.5
+GSE164758_KP137_LJE7,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,45,60,45
+GSE164758_KP138_LJE8,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,45,57.5,47.5
+GSE164758_KP96_LJE1,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,42.5,52.5,55
+GSE164758_KP97_LJE2,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,45,57.5,47.5
+GSE164758_KL25,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,47.5,37.5,65
+GSE164758_KL26,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,47.5,37.5,65
+GSE164758_KL27,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,47.5,37.5,65
+GSE164758_KL28,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,50,42.5,57.5
+GSE164758_KL29,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,42.5,45,62.5
+GSE164758_KL30,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,50,40,60
+GSE164758_KL32,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,50,42.5,57.5
+GSE164758_KL34,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,50,40,60
+GSE164758_KL35,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_coding,50,42.5,57.5
+GSE164758_KPL6,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,58.75,37.5,53.75
+GSE164758_KPL7,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,50,35,65
+GSE164758_KPL12,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,55,45,50
+GSE164758_KPL37,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,52.5,37.5,60
+GSE164758_KPL38,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,53.75,46.25,50
+GSE164758_KPL42,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,45,40,65
+GSE164758_KPL43,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,56.25,48.75,45
+GSE164758_KPL44,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,65,40,45
+GSE164758_KPL1,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,52.5,45,52.5
+GSE164758_KPL2,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,55,65,30
+GSE164758_KPL5,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,50,52.5,47.5
+GSE164758_KPL8,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,57.5,50,42.5
+GSE164758_KPL9,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,47.5,45,57.5
+GSE164758_KPL39,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,60,60,30
+GSE164758_KPL41,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_coding,57.5,50,42.5
+GSE84447_normallung1,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_coding,52.5,30,67.5
+GSE84447_normallung2,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_coding,45,42.5,62.5
+GSE84447_CC1324KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_coding,42.5,40,67.5
+GSE84447_CC1331KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_coding,40,50,60
+GSE84447_CC1334KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_coding,37.5,45,67.5
+GSE84447_DC0179KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_coding,32.5,50,67.5
+GSE84447_DC0182KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_coding,35,55,60
+GSE84447_DC0185KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_coding,37.5,42.5,70
+GSE84447_CC0299T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,37.5,50,62.5
+GSE84447_CC0374T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,42.5,42.5,65
+GSE84447_CC0374T7,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,45,45,60
+GSE84447_CC0299T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,42.5,45,62.5
+GSE84447_CC0302T2,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,42.5,45,62.5
+GSE84447_CC0302T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,35,42.5,72.5
+GSE84447_CC0349T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,42.5,45,62.5
+GSE84447_CC0349T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,40,42.5,67.5
+GSE84447_CC0543T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,47.5,47.5,55
+GSE84447_CC0543T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,37.5,47.5,65
+GSE84447_CC0545T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,40,47.5,62.5
+GSE84447_CC0545T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,40,47.5,62.5
+GSE84447_CC0560T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,37.5,52.5,60
+GSE84447_CC0772T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,40,42.5,67.5
+GSE84447_CC0802T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,50,47.5,52.5
+GSE84447_CC0802T8,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,47.5,40,62.5
+GSE84447_CC1032T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,55,50,45
+GSE84447_CC1032T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_coding,40,42.5,67.5
+GSE84447_CC0355T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_coding,57.5,57.5,35
+GSE84447_CC0374DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_coding,50,72.5,27.5
+GSE84447_CC0355DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_coding,57.5,65,27.5
+GSE84447_CC0772DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_coding,75,57.5,17.5
+GSE84447_CC0299LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,55,60,35
+GSE84447_CC0349LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,45,60,45
+GSE84447_CC0133LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,70,57.5,22.5
+GSE84447_CC0545LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,57.5,47.5,45
+GSE84447_CC0355LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,55,57.5,37.5
+GSE84447_CC0374LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,47.5,65,37.5
+GSE84447_CC1032LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,65,47.5,37.5
+GSE84447_CC0802LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,75,57.5,17.5
+GSE84447_CC0772LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_coding,75,57.5,17.5
+GSE84447_CC0299PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_coding,60,47.5,42.5
+GSE84447_CC0133PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_coding,72.5,50,27.5
+GSE84447_CC0349PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_coding,50,55,45
+GSE84447_CC0545PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_coding,62.5,47.5,40
+GSE84447_CC0545ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_coding,52.5,45,52.5
+GSE84447_CC0560ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_coding,65,52.5,32.5
+GSE84447_CC0543ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_coding,75,57.5,17.5
+GSE84447_CC0802ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_coding,62.5,57.5,30
+GSE84447_CC1032ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_coding,62.5,40,47.5
+GSE84447_CC1032ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_coding,72.5,40,37.5
+GSE84447_CC0299ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_coding,57.5,52.5,40
+GSE84447_CC0802ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_coding,70,50,30
+GSE84447_CC0302LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_coding,75,52.5,22.5
+GSE84447_CC0543LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_coding,75,55,20
+GSE84447_CC0772LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_coding,80,52.5,17.5
+GSE293599_CDP_1520_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_coding,62.5,52.5,35
+GSE293599_CDP_1525_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_coding,56.25,61.25,32.5
+GSE293599_CDP_1533_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_coding,42.5,55,52.5
+GSE293599_CDN_1535,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,67.5,77.5,5
+GSE293599_CDN_1543_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,70,70,10
+GSE293599_CDN_1543_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,65,75,10
+GSE293599_CDN_1547_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,66.25,72.5,11.25
+GSE293599_CDN_1547_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,62.5,75,12.5
+GSE293599_CDN_1547_3,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,67.5,72.5,10
+GSE293599_CDN_1595,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,80,52.5,17.5
+GSE293599_CDN_1597_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,55,60,35
+GSE293599_CDN_1596_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,60,67.5,22.5
+GSE293599_EDP_1601_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_coding,43.75,43.75,62.5
+GSE293599_EDP_1601_3,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_coding,72.5,57.5,20
+GSE293599_EDN_1602_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,67.5,52.5,30
+GSE293599_EDN_1562_2,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,67.5,57.5,25
+GSE293599_EDN_1615,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_coding,60,45,45
+GSE193895_norm_1_A_F_run2,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_source,42.5,30,77.5
+GSE193895_norm_2_A_F_run3,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_source,40,30,80
+GSE193895_norm_3_A_F_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_source,37.5,37.5,75
+GSE193895_norm_4_A_M_run4,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_source,40,30,80
+GSE193895_norm_5_A_M_run5,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_source,42.5,27.5,80
+GSE193895_norm_6_A_M_run1,GSE193895,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_source,40,30,80
+GSE193895_KK_1_A_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,42.5,42.5,65
+GSE193895_KK_1_B_F_run3,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,40,45,65
+GSE193895_KK_2_A_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,45,40,65
+GSE193895_KK_2_B_F_run1,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,45,42.5,62.5
+GSE193895_KK_3_A_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,42.5,42.5,65
+GSE193895_KK_3_B_M_run5,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,42.5,42.5,65
+GSE193895_KK_4_A_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,37.5,47.5,65
+GSE193895_KK_4_B_M_run2,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,42.5,40,67.5
+GSE193895_KK_5_A_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,42.5,42.5,65
+GSE193895_KK_5_B_M_run4,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,Count_proxy_source,40,45,65
+GSE193895_KL_1_A_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,55,40,55
+GSE193895_KL_1_B_F_run2,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,52.5,47.5,50
+GSE193895_KL_2_A_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,42.5,40,67.5
+GSE193895_KL_2_B_F_run5,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,57.5,65,27.5
+GSE193895_KL_3_A_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,47.5,32.5,70
+GSE193895_KL_3_B_M_run1,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,42.5,30,77.5
+GSE193895_KL_4_A_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,52.5,35,62.5
+GSE193895_KL_4_B_M_run3,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,42.5,45,62.5
+GSE193895_KL_5_A_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,52.5,40,57.5
+GSE193895_KL_5_B_M_run4,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,50,45,55
+GSE193895_KKL_1_A_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,42.5,42.5,65
+GSE193895_KKL_1_B_F_run4,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,42.5,42.5,65
+GSE193895_KKL_2_A_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,45,37.5,67.5
+GSE193895_KKL_2_B_F_run2,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,47.5,40,62.5
+GSE193895_KKL_3_A_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,45,37.5,67.5
+GSE193895_KKL_3_B_M_run3,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,52.5,45,52.5
+GSE193895_KKL_4_A_M_run5,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,50,47.5,52.5
+GSE193895_KKL_5_A_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,41.25,38.75,70
+GSE193895_KKL_5_B_M_run1,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,42.5,35,72.5
+GSE164758_Kras493_LJE19,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,42.5,35,72.5
+GSE164758_Kras494_LJE20,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,35,52.5,62.5
+GSE164758_Kras496_LJE21,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,32.5,47.5,70
+GSE164758_Kras500_LJE22,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,37.5,50,62.5
+GSE164758_Kras502_LJE23,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,30,40,80
+GSE164758_Kras504_LJE24,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,27.5,45,77.5
+GSE164758_Kras511_LJE26,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,40,45,65
+GSE164758_Kras513_LJE28,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,35,42.5,72.5
+GSE164758_Kras514_LJE29,GSE164758,Kras,Primary lung tumor,GEMM,Count_proxy_source,35,50,65
+GSE164758_KP109_LJE3,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_source,40,55,55
+GSE164758_KP115_LJE4,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_source,37.5,65,47.5
+GSE164758_KP116_LJE5,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_source,42.5,62.5,45
+GSE164758_KP119_LJE6,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_source,47.5,60,42.5
+GSE164758_KP137_LJE7,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_source,45,60,45
+GSE164758_KP138_LJE8,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_source,47.5,57.5,45
+GSE164758_KP96_LJE1,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_source,40,47.5,62.5
+GSE164758_KP97_LJE2,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,Count_proxy_source,45,55,50
+GSE164758_KL25,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,45,40,65
+GSE164758_KL26,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,47.5,40,62.5
+GSE164758_KL27,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,45,40,65
+GSE164758_KL28,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,52.5,45,52.5
+GSE164758_KL29,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,40,47.5,62.5
+GSE164758_KL30,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,47.5,42.5,60
+GSE164758_KL32,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,47.5,42.5,60
+GSE164758_KL34,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,47.5,40,62.5
+GSE164758_KL35,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,Count_proxy_source,45,42.5,62.5
+GSE164758_KPL6,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,56.25,37.5,56.25
+GSE164758_KPL7,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,50,32.5,67.5
+GSE164758_KPL12,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,55,47.5,47.5
+GSE164758_KPL37,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,50,35,65
+GSE164758_KPL38,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,48.75,51.25,50
+GSE164758_KPL42,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,42.5,37.5,70
+GSE164758_KPL43,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,58.75,43.75,47.5
+GSE164758_KPL44,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,65,40,45
+GSE164758_KPL1,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,55,45,50
+GSE164758_KPL2,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,60,60,30
+GSE164758_KPL5,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,47.5,50,52.5
+GSE164758_KPL8,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,62.5,47.5,40
+GSE164758_KPL9,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,50,42.5,57.5
+GSE164758_KPL39,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,67.5,57.5,25
+GSE164758_KPL41,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,Count_proxy_source,57.5,55,37.5
+GSE84447_normallung1,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_source,50,37.5,62.5
+GSE84447_normallung2,GSE84447,Normal_Lung,Normal lung tissue,Tissue control,Count_proxy_source,45,37.5,67.5
+GSE84447_CC1324KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_source,40,42.5,67.5
+GSE84447_CC1331KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_source,35,50,65
+GSE84447_CC1334KPT-E,GSE84447,Kras;Trp53_Hyperplasia,Hyperplasia,GEMM,Count_proxy_source,37.5,45,67.5
+GSE84447_DC0179KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_source,32.5,52.5,65
+GSE84447_DC0182KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_source,35,52.5,62.5
+GSE84447_DC0185KT,GSE84447,Kras_Hyperplasia,Hyperplasia,GEMM,Count_proxy_source,37.5,40,72.5
+GSE84447_CC0299T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,40,45,65
+GSE84447_CC0374T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,35,45,70
+GSE84447_CC0374T7,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,40,47.5,62.5
+GSE84447_CC0299T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,37.5,47.5,65
+GSE84447_CC0302T2,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,37.5,47.5,65
+GSE84447_CC0302T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,27.5,47.5,75
+GSE84447_CC0349T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,35,47.5,67.5
+GSE84447_CC0349T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,35,42.5,72.5
+GSE84447_CC0543T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,45,50,55
+GSE84447_CC0543T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,40,47.5,62.5
+GSE84447_CC0545T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,42.5,45,62.5
+GSE84447_CC0545T5,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,30,45,75
+GSE84447_CC0560T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,37.5,50,62.5
+GSE84447_CC0772T6,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,32.5,47.5,70
+GSE84447_CC0802T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,47.5,47.5,55
+GSE84447_CC0802T8,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,45,40,65
+GSE84447_CC1032T1,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,57.5,47.5,45
+GSE84447_CC1032T4,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,Count_proxy_source,32.5,47.5,70
+GSE84447_CC0355T4,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,Count_proxy_source,57.5,62.5,30
+GSE84447_CC0374DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_source,55,65,30
+GSE84447_CC0355DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_source,60,62.5,27.5
+GSE84447_CC0772DTC,GSE84447,Kras;Trp53 (Pleural DTCs),Metastasis,GEMM,Count_proxy_source,80,55,15
+GSE84447_CC0299LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,62.5,55,32.5
+GSE84447_CC0349LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,50,57.5,42.5
+GSE84447_CC0133LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,65,60,25
+GSE84447_CC0545LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,60,47.5,42.5
+GSE84447_CC0355LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,52.5,55,42.5
+GSE84447_CC0374LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,50,55,45
+GSE84447_CC1032LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,72.5,45,32.5
+GSE84447_CC0802LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,82.5,52.5,15
+GSE84447_CC0772LN,GSE84447,Kras;Trp53 (Lymph Node Metastasis),Metastasis,GEMM,Count_proxy_source,77.5,57.5,15
+GSE84447_CC0299PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_source,55,52.5,42.5
+GSE84447_CC0133PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_source,72.5,57.5,20
+GSE84447_CC0349PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_source,52.5,50,47.5
+GSE84447_CC0545PL,GSE84447,Kras;Trp53 (Pleural Metastasis),Metastasis,GEMM,Count_proxy_source,62.5,50,37.5
+GSE84447_CC0545ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_source,47.5,47.5,55
+GSE84447_CC0560ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_source,70,55,25
+GSE84447_CC0543ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_source,75,52.5,22.5
+GSE84447_CC0802ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_source,65,57.5,27.5
+GSE84447_CC1032ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_source,67.5,40,42.5
+GSE84447_CC1032ST1,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_source,72.5,40,37.5
+GSE84447_CC0299ST,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_source,55,52.5,42.5
+GSE84447_CC0802ST2,GSE84447,Kras;Trp53 (Soft Tissue Metastasis),Metastasis,GEMM,Count_proxy_source,70,52.5,27.5
+GSE84447_CC0302LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_source,75,50,25
+GSE84447_CC0543LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_source,80,55,15
+GSE84447_CC0772LIVER,GSE84447,Kras;Trp53 (Liver Metastasis),Metastasis,GEMM,Count_proxy_source,80,52.5,17.5
+GSE293599_CDP_1520_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_source,62.5,52.5,35
+GSE293599_CDP_1525_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_source,56.25,61.25,32.5
+GSE293599_CDP_1533_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_source,42.5,55,52.5
+GSE293599_CDN_1535,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,67.5,77.5,5
+GSE293599_CDN_1543_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,70,70,10
+GSE293599_CDN_1543_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,65,75,10
+GSE293599_CDN_1547_1,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,66.25,72.5,11.25
+GSE293599_CDN_1547_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,62.5,75,12.5
+GSE293599_CDN_1547_3,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,67.5,72.5,10
+GSE293599_CDN_1595,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,80,52.5,17.5
+GSE293599_CDN_1597_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,55,60,35
+GSE293599_CDN_1596_2,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,60,67.5,22.5
+GSE293599_EDP_1601_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_source,43.75,43.75,62.5
+GSE293599_EDP_1601_3,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,Count_proxy_source,72.5,57.5,20
+GSE293599_EDN_1602_1,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,67.5,52.5,30
+GSE293599_EDN_1562_2,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,67.5,57.5,25
+GSE293599_EDN_1615,GSE293599,EGFR_L858R;Eed;Rb1;Trp53 (EGFR_OFF),EGFR-off regressed/transformed tumor,GEMM,Count_proxy_source,60,45,45

@@ -1,0 +1,33 @@
+panel,cohort,contrast,subtype,n_tumour,n_control,tumour,control,estimate
+Not plotted: cohort-level iC2,GSE130668,iC2_tumour_vs_control,iC2,3,15,42.5,60,-17.5
+Not plotted: cohort-level iC2,GSE137407,iC2_tumour_vs_control,iC2,5,12,57.5,65,-7.5
+Not plotted: cohort-level iC2,GSE189529,iC2_tumour_vs_control,iC2,4,3,61.25,65,-3.75
+Not plotted: cohort-level iC2,GSE208279,iC2_tumour_vs_control,iC2,9,3,53.75,58.75,-5
+Not plotted: cohort-level iC2,GSE220575,iC2_tumour_vs_control,iC2,5,5,60,62.5,-2.5
+Not plotted: cohort-level iC2,GSE243976,iC2_tumour_vs_control,iC2,9,5,55,62.5,-7.5
+Not plotted: cohort-level iC2,GSE261316,iC2_tumour_vs_control,iC2,12,3,56.25,67.5,-11.25
+Not plotted: cohort-level iC2,This study,iC2_tumour_vs_control,iC2,24,12,45,62.5,-17.5
+Fig6d_GSE174074_TAA,GSE174074,AKT_cMet|Tumour scores,iC1,,,,,1.041667
+Fig6d_GSE174074_TAA,GSE174074,AKT_cMet|Relative to WT,iC1,,,,,-7.708333
+Fig6d_GSE174074_TAA,GSE174074,AKT_NRas|Tumour scores,iC1,,,,,-3.1875
+Fig6d_GSE174074_TAA,GSE174074,AKT_NRas|Relative to WT,iC1,,,,,-11.9375
+Fig6d_GSE174074_TAA,GSE174074,AKT_cMet|Tumour scores,iC2,,,,,-2.1875
+Fig6d_GSE174074_TAA,GSE174074,AKT_cMet|Relative to WT,iC2,,,,,9.6875
+Fig6d_GSE174074_TAA,GSE174074,AKT_NRas|Tumour scores,iC2,,,,,2.6875
+Fig6d_GSE174074_TAA,GSE174074,AKT_NRas|Relative to WT,iC2,,,,,14.5625
+Fig6d_GSE174074_TAA,GSE174074,AKT_cMet|Tumour scores,iC3,,,,,1.145833
+Fig6d_GSE174074_TAA,GSE174074,AKT_cMet|Relative to WT,iC3,,,,,-1.979167
+Fig6d_GSE174074_TAA,GSE174074,AKT_NRas|Tumour scores,iC3,,,,,0.5
+Fig6d_GSE174074_TAA,GSE174074,AKT_NRas|Relative to WT,iC3,,,,,-2.625
+Fig6e_AlbCreMyc,GSE215098,AlbCreMyc_vs_ref,iC1,14,14,61.25,55,6.25
+Fig6e_AlbCreMyc,GSE215098,AlbCreMyc_vs_ref,iC2,14,14,42.5,45,-2.5
+Fig6e_AlbCreMyc,GSE215098,AlbCreMyc_vs_ref,iC3,14,14,48.75,50,-1.25
+Fig6e_AlbCreMyc,This study,AlbCreMyc_vs_ref,iC1,5,5,57.5,35,22.5
+Fig6e_AlbCreMyc,This study,AlbCreMyc_vs_ref,iC2,5,5,42.5,62.5,-20
+Fig6e_AlbCreMyc,This study,AlbCreMyc_vs_ref,iC3,5,5,52.5,52.5,0
+Fig6f_DEN_ref,GSE137407,DEN_vs_control_diet,iC1,5,12,38.684211,29.539474,9.144737
+Fig6f_DEN_ref,GSE137407,DEN_vs_control_diet,iC2,5,12,58.815789,66.710526,-7.894737
+Fig6f_DEN_ref,GSE137407,DEN_vs_control_diet,iC3,5,12,52.5,53.75,-1.25
+Fig6f_DEN_ref,GSE67790,DEN_vs_control_diet,iC1,3,3,33.552632,33.552632,0
+Fig6f_DEN_ref,GSE67790,DEN_vs_control_diet,iC2,3,3,63.947368,61.447368,2.5
+Fig6f_DEN_ref,GSE67790,DEN_vs_control_diet,iC3,3,3,50,57.5,-7.5

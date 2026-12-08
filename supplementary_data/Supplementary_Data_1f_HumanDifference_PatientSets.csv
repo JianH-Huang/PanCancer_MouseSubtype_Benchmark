@@ -1,0 +1,80 @@
+cancer,subtype,patient_set,role,label_source,training_patients,expression_matrix,pairs_used,n_tumour,n_normal,tumour_median,normal_median,difference,below_20,difference_min_leaving_out_one_normal,difference_max_leaving_out_one_normal,pct_tumours_below_normal_median
+HCC,iC1,All labelled patients,Main analysis,Published TCGA iClusters,Some,TCGA STAR counts,60/60,65,50,87.5,22.5,65,FALSE,65,65,0
+HCC,iC2,All labelled patients,Main analysis,Published TCGA iClusters,Some,TCGA STAR counts,60/60,55,50,87.5,97.5,-10,TRUE,-10,-10,80
+HCC,iC3,All labelled patients,Main analysis,Published TCGA iClusters,Some,TCGA STAR counts,60/60,63,50,80,30,50,FALSE,50,50,0
+HCC,iC1,"All labelled patients, RSEM matrix",Sensitivity,Published TCGA iClusters,Some,TCGA RNASeqV2 RSEM,60/60,65,50,85,27.5,57.5,FALSE,57.5,57.5,0
+HCC,iC2,"All labelled patients, RSEM matrix",Sensitivity,Published TCGA iClusters,Some,TCGA RNASeqV2 RSEM,60/60,55,50,80,95,-15,TRUE,-15,-15,89.090909
+HCC,iC3,"All labelled patients, RSEM matrix",Sensitivity,Published TCGA iClusters,Some,TCGA RNASeqV2 RSEM,60/60,63,50,73.75,27.5,46.25,FALSE,46.25,46.25,0
+HCC,iC1,Held-out patients only,Sensitivity,Published TCGA iClusters,None,TCGA STAR counts,60/60,20,50,80,22.5,57.5,FALSE,57.5,57.5,0
+HCC,iC2,Held-out patients only,Sensitivity,Published TCGA iClusters,None,TCGA STAR counts,60/60,17,50,72.5,97.5,-25,TRUE,-25,-25,100
+HCC,iC3,Held-out patients only,Sensitivity,Published TCGA iClusters,None,TCGA STAR counts,60/60,19,50,62.5,30,32.5,FALSE,32.5,32.5,0
+HCC,iC1,"Held-out patients only, RSEM matrix",Sensitivity,Published TCGA iClusters,None,TCGA RNASeqV2 RSEM,60/60,20,50,77.5,27.5,50,FALSE,50,50,0
+HCC,iC2,"Held-out patients only, RSEM matrix",Sensitivity,Published TCGA iClusters,None,TCGA RNASeqV2 RSEM,60/60,17,50,70,95,-25,TRUE,-25,-25,100
+HCC,iC3,"Held-out patients only, RSEM matrix",Sensitivity,Published TCGA iClusters,None,TCGA RNASeqV2 RSEM,60/60,19,50,62.5,27.5,35,FALSE,35,35,0
+HCC,iC1,Training patients only,Sensitivity,Published TCGA iClusters,All,TCGA STAR counts,60/60,45,50,92.5,22.5,70,FALSE,70,70,0
+HCC,iC2,Training patients only,Sensitivity,Published TCGA iClusters,All,TCGA STAR counts,60/60,38,50,93.75,97.5,-3.75,TRUE,-3.75,-3.75,71.052632
+HCC,iC3,Training patients only,Sensitivity,Published TCGA iClusters,All,TCGA STAR counts,60/60,44,50,87.5,30,57.5,FALSE,57.5,57.5,0
+CRC,CMS1,All CMScaller calls,Main analysis,"CMScaller call, FDR < 0.05",Some,TCGA RNASeqV2 RSEM,120/120,60,51,85.833333,41.666667,44.166667,FALSE,44.166667,44.166667,0
+CRC,CMS2,All CMScaller calls,Main analysis,"CMScaller call, FDR < 0.05",Some,TCGA RNASeqV2 RSEM,120/120,105,51,93.333333,31.666667,61.666667,FALSE,61.666667,62.5,0
+CRC,CMS3,All CMScaller calls,Main analysis,"CMScaller call, FDR < 0.05",Some,TCGA RNASeqV2 RSEM,120/120,57,51,83.333333,66.666667,16.666667,TRUE,16.666667,16.666667,10.526316
+CRC,CMS4,All CMScaller calls,Main analysis,"CMScaller call, FDR < 0.05",Some,TCGA RNASeqV2 RSEM,120/120,137,51,83.333333,60,23.333333,FALSE,22.5,23.333333,19.708029
+CRC,CMS1,62 patients with both labels: CMScaller calls,Sensitivity,"CMScaller call, FDR < 0.05",All,TCGA RNASeqV2 RSEM,120/120,12,51,87.5,41.666667,45.833333,FALSE,45.833333,45.833333,0
+CRC,CMS2,62 patients with both labels: CMScaller calls,Sensitivity,"CMScaller call, FDR < 0.05",All,TCGA RNASeqV2 RSEM,120/120,19,51,95,31.666667,63.333333,FALSE,63.333333,64.166667,0
+CRC,CMS3,62 patients with both labels: CMScaller calls,Sensitivity,"CMScaller call, FDR < 0.05",All,TCGA RNASeqV2 RSEM,120/120,7,51,98.333333,66.666667,31.666667,FALSE,31.666667,31.666667,14.285714
+CRC,CMS4,62 patients with both labels: CMScaller calls,Sensitivity,"CMScaller call, FDR < 0.05",All,TCGA RNASeqV2 RSEM,120/120,24,51,98.333333,60,38.333333,FALSE,37.5,38.333333,16.666667
+CRC,CMS1,62 patients with both labels: published labels,Sensitivity,Published CMS labels supplied with CMScaller,All,TCGA RNASeqV2 RSEM,120/120,8,51,93.333333,41.666667,51.666667,FALSE,51.666667,51.666667,0
+CRC,CMS2,62 patients with both labels: published labels,Sensitivity,Published CMS labels supplied with CMScaller,All,TCGA RNASeqV2 RSEM,120/120,25,51,93.333333,31.666667,61.666667,FALSE,61.666667,62.5,0
+CRC,CMS3,62 patients with both labels: published labels,Sensitivity,Published CMS labels supplied with CMScaller,All,TCGA RNASeqV2 RSEM,120/120,10,51,95.833333,66.666667,29.166667,FALSE,29.166667,29.166667,0
+CRC,CMS4,62 patients with both labels: published labels,Sensitivity,Published CMS labels supplied with CMScaller,All,TCGA RNASeqV2 RSEM,120/120,19,51,98.333333,60,38.333333,FALSE,37.5,38.333333,0
+CRC,CMS1,"CMScaller calls, without the 63 training patients",Sensitivity,"CMScaller call, FDR < 0.05",None,TCGA RNASeqV2 RSEM,120/120,48,51,84.166667,41.666667,42.5,FALSE,42.5,42.5,0
+CRC,CMS2,"CMScaller calls, without the 63 training patients",Sensitivity,"CMScaller call, FDR < 0.05",None,TCGA RNASeqV2 RSEM,120/120,86,51,91.666667,31.666667,60,FALSE,60,60.833333,0
+CRC,CMS3,"CMScaller calls, without the 63 training patients",Sensitivity,"CMScaller call, FDR < 0.05",None,TCGA RNASeqV2 RSEM,120/120,50,51,81.666667,66.666667,15,TRUE,15,15,10
+CRC,CMS4,"CMScaller calls, without the 63 training patients",Sensitivity,"CMScaller call, FDR < 0.05",None,TCGA RNASeqV2 RSEM,120/120,113,51,80,60,20,FALSE,19.166667,20,20.353982
+CRC,CMS1,GSE39582 held-out patients and non-tumour mucosa,Sensitivity,Published CMS labels,None,GSE39582 microarray,120/120,16,19,90,50,40,FALSE,40,40,0
+CRC,CMS2,GSE39582 held-out patients and non-tumour mucosa,Sensitivity,Published CMS labels,None,GSE39582 microarray,120/120,37,19,90,38.333333,51.666667,FALSE,50.833333,51.666667,0
+CRC,CMS3,GSE39582 held-out patients and non-tumour mucosa,Sensitivity,Published CMS labels,None,GSE39582 microarray,120/120,19,19,91.666667,91.666667,0,TRUE,0,0.833333,47.368421
+CRC,CMS4,GSE39582 held-out patients and non-tumour mucosa,Sensitivity,Published CMS labels,None,GSE39582 microarray,120/120,32,19,90.833333,18.333333,72.5,FALSE,72.5,73.333333,0
+CRC,CMS1,Published labels (63 training patients),Sensitivity,Published CMS labels supplied with CMScaller,All,TCGA RNASeqV2 RSEM,120/120,8,51,93.333333,41.666667,51.666667,FALSE,51.666667,51.666667,0
+CRC,CMS2,Published labels (63 training patients),Sensitivity,Published CMS labels supplied with CMScaller,All,TCGA RNASeqV2 RSEM,120/120,26,51,94.166667,31.666667,62.5,FALSE,62.5,63.333333,0
+CRC,CMS3,Published labels (63 training patients),Sensitivity,Published CMS labels supplied with CMScaller,All,TCGA RNASeqV2 RSEM,120/120,10,51,95.833333,66.666667,29.166667,FALSE,29.166667,29.166667,0
+CRC,CMS4,Published labels (63 training patients),Sensitivity,Published CMS labels supplied with CMScaller,All,TCGA RNASeqV2 RSEM,120/120,19,51,98.333333,60,38.333333,FALSE,37.5,38.333333,0
+BRCA,Basal,All labelled patients,Main analysis,Published TCGA PAM50,Some,TCGA RNASeqV2 RSEM,120/120,192,114,98.333333,53.333333,45,FALSE,45,45,0.520833
+BRCA,Her2,All labelled patients,Main analysis,Published TCGA PAM50,Some,TCGA RNASeqV2 RSEM,120/120,82,114,95,28.333333,66.666667,FALSE,66.666667,66.666667,0
+BRCA,LumA,All labelled patients,Main analysis,Published TCGA PAM50,Some,TCGA RNASeqV2 RSEM,120/120,562,114,95,91.666667,3.333333,TRUE,3.333333,3.333333,37.72242
+BRCA,LumB,All labelled patients,Main analysis,Published TCGA PAM50,Some,TCGA RNASeqV2 RSEM,120/120,209,114,93.333333,26.666667,66.666667,FALSE,66.666667,66.666667,0
+BRCA,Basal,Held-out patients only,Sensitivity,Published TCGA PAM50,None,TCGA RNASeqV2 RSEM,120/120,58,114,98.333333,53.333333,45,FALSE,45,45,0
+BRCA,Her2,Held-out patients only,Sensitivity,Published TCGA PAM50,None,TCGA RNASeqV2 RSEM,120/120,25,114,90.833333,28.333333,62.5,FALSE,62.5,62.5,0
+BRCA,LumA,Held-out patients only,Sensitivity,Published TCGA PAM50,None,TCGA RNASeqV2 RSEM,120/120,169,114,93.333333,91.666667,1.666667,TRUE,1.666667,1.666667,39.64497
+BRCA,LumB,Held-out patients only,Sensitivity,Published TCGA PAM50,None,TCGA RNASeqV2 RSEM,120/120,63,114,91.666667,26.666667,65,FALSE,65,65,0
+BRCA,Basal,Training patients only,Sensitivity,Published TCGA PAM50,All,TCGA RNASeqV2 RSEM,120/120,134,114,98.333333,53.333333,45,FALSE,45,45,0.746269
+BRCA,Her2,Training patients only,Sensitivity,Published TCGA PAM50,All,TCGA RNASeqV2 RSEM,120/120,57,114,98.333333,28.333333,70,FALSE,70,70,0
+BRCA,LumA,Training patients only,Sensitivity,Published TCGA PAM50,All,TCGA RNASeqV2 RSEM,120/120,393,114,95,91.666667,3.333333,TRUE,3.333333,3.333333,36.895674
+BRCA,LumB,Training patients only,Sensitivity,Published TCGA PAM50,All,TCGA RNASeqV2 RSEM,120/120,146,114,93.333333,26.666667,66.666667,FALSE,66.666667,66.666667,0
+PAAD,Basal-like,All 142 ductal adenocarcinomas,Main analysis,Published Moffitt clusters (all 150 samples),Some,TCGA RNASeqV2 RSEM,20/20,62,4,85,68.75,16.25,TRUE,15,17.5,24.193548
+PAAD,Classical,All 142 ductal adenocarcinomas,Main analysis,Published Moffitt clusters (all 150 samples),Some,TCGA RNASeqV2 RSEM,20/20,80,4,85,31.25,53.75,FALSE,52.5,55,1.25
+PAAD,Basal-like,69 high-purity ductal adenocarcinomas,Sensitivity,Published Moffitt clusters (high-purity samples),Some,TCGA RNASeqV2 RSEM,20/20,28,4,85,68.75,16.25,TRUE,15,17.5,21.428571
+PAAD,Classical,69 high-purity ductal adenocarcinomas,Sensitivity,Published Moffitt clusters (high-purity samples),Some,TCGA RNASeqV2 RSEM,20/20,41,4,90,31.25,58.75,FALSE,57.5,60,0
+PAAD,Basal-like,"76 high-purity tumours, all histologies",Sensitivity,Published Moffitt clusters (high-purity samples),Some,TCGA RNASeqV2 RSEM,20/20,31,4,90,68.75,21.25,FALSE,20,22.5,19.354839
+PAAD,Classical,"76 high-purity tumours, all histologies",Sensitivity,Published Moffitt clusters (high-purity samples),Some,TCGA RNASeqV2 RSEM,20/20,45,4,90,31.25,58.75,FALSE,57.5,60,0
+PAAD,Basal-like,Held-out patients only,Sensitivity,Published Moffitt clusters (all 150 samples),None,TCGA RNASeqV2 RSEM,20/20,19,4,60,68.75,-8.75,TRUE,-10,-7.5,52.631579
+PAAD,Classical,Held-out patients only,Sensitivity,Published Moffitt clusters (all 150 samples),None,TCGA RNASeqV2 RSEM,20/20,24,4,80,31.25,48.75,FALSE,47.5,50,4.166667
+PAAD,Basal-like,Training patients only,Sensitivity,Published Moffitt clusters (all 150 samples),All,TCGA RNASeqV2 RSEM,20/20,43,4,90,68.75,21.25,FALSE,20,22.5,11.627907
+PAAD,Classical,Training patients only,Sensitivity,Published Moffitt clusters (all 150 samples),All,TCGA RNASeqV2 RSEM,20/20,56,4,85,31.25,53.75,FALSE,52.5,55,0
+LUAD,Prox_Inflam,All labelled patients,Main analysis,Published TCGA expression subtypes,Some,TCGA RNASeqV2 RSEM,60/60,78,59,87.5,35,52.5,FALSE,52.5,52.5,0
+LUAD,Prox_Prolif,All labelled patients,Main analysis,Published TCGA expression subtypes,Some,TCGA RNASeqV2 RSEM,60/60,63,59,87.5,17.5,70,FALSE,70,70.625,0
+LUAD,TRU,All labelled patients,Main analysis,Published TCGA expression subtypes,Some,TCGA RNASeqV2 RSEM,60/60,89,59,95,97.5,-2.5,TRUE,-2.5,-2.5,57.303371
+LUAD,Prox_Inflam,Held-out patients only,Sensitivity,Published TCGA expression subtypes,None,TCGA RNASeqV2 RSEM,60/60,24,59,77.5,35,42.5,FALSE,42.5,42.5,0
+LUAD,Prox_Prolif,Held-out patients only,Sensitivity,Published TCGA expression subtypes,None,TCGA RNASeqV2 RSEM,60/60,19,59,75,17.5,57.5,FALSE,57.5,58.125,0
+LUAD,TRU,Held-out patients only,Sensitivity,Published TCGA expression subtypes,None,TCGA RNASeqV2 RSEM,60/60,27,59,95,97.5,-2.5,TRUE,-2.5,-2.5,55.555556
+LUAD,Prox_Inflam,Training patients only,Sensitivity,Published TCGA expression subtypes,All,TCGA RNASeqV2 RSEM,60/60,54,59,90,35,55,FALSE,55,55,0
+LUAD,Prox_Prolif,Training patients only,Sensitivity,Published TCGA expression subtypes,All,TCGA RNASeqV2 RSEM,60/60,44,59,90,17.5,72.5,FALSE,72.5,73.125,0
+LUAD,TRU,Training patients only,Sensitivity,Published TCGA expression subtypes,All,TCGA RNASeqV2 RSEM,60/60,62,59,95,97.5,-2.5,TRUE,-2.5,-2.5,58.064516
+PRAD,mRNA1,All labelled patients,Main analysis,Published TCGA mRNA clusters,Some,TCGA RNASeqV2 RSEM,59/60,112,52,89.736842,42.105263,47.631579,FALSE,47.631579,47.631579,0.892857
+PRAD,mRNA2,All labelled patients,Main analysis,Published TCGA mRNA clusters,Some,TCGA RNASeqV2 RSEM,59/60,105,52,94.736842,13.157895,81.578947,FALSE,81.578947,81.578947,0
+PRAD,mRNA3,All labelled patients,Main analysis,Published TCGA mRNA clusters,Some,TCGA RNASeqV2 RSEM,59/60,116,52,95,97.5,-2.5,TRUE,-2.5,-2.5,63.793103
+PRAD,mRNA1,Held-out patients only,Sensitivity,Published TCGA mRNA clusters,None,TCGA RNASeqV2 RSEM,59/60,34,52,84.802632,42.105263,42.697368,FALSE,42.697368,42.697368,0
+PRAD,mRNA2,Held-out patients only,Sensitivity,Published TCGA mRNA clusters,None,TCGA RNASeqV2 RSEM,59/60,32,52,91.052632,13.157895,77.894737,FALSE,77.894737,77.894737,0
+PRAD,mRNA3,Held-out patients only,Sensitivity,Published TCGA mRNA clusters,None,TCGA RNASeqV2 RSEM,59/60,35,52,90,97.5,-7.5,TRUE,-7.5,-7.5,71.428571
+PRAD,mRNA1,Training patients only,Sensitivity,Published TCGA mRNA clusters,All,TCGA RNASeqV2 RSEM,59/60,78,52,92.105263,42.105263,50,FALSE,50,50,1.282051
+PRAD,mRNA2,Training patients only,Sensitivity,Published TCGA mRNA clusters,All,TCGA RNASeqV2 RSEM,59/60,73,52,94.868421,13.157895,81.710526,FALSE,81.710526,81.710526,0
+PRAD,mRNA3,Training patients only,Sensitivity,Published TCGA mRNA clusters,All,TCGA RNASeqV2 RSEM,59/60,81,52,95,97.5,-2.5,TRUE,-2.5,-2.5,60.493827

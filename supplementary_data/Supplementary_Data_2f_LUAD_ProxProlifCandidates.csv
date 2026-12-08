@@ -1,0 +1,61 @@
+units,cohort,model,site,model_type,n,score,pooled_normal_median,patient_median,passes,rank,eligible,n_passing,p_pass_random_six,minimum_passing_score
+Count_proxy_all,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,3,55,30,75,TRUE,1,10,1,0.6,55
+Count_proxy_all,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,8,53.75,30,75,FALSE,2,10,1,0.6,55
+Count_proxy_all,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,9,47.5,30,75,FALSE,3,10,1,0.6,55
+Count_proxy_all,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,10,47.5,30,75,FALSE,3,10,1,0.6,55
+Count_proxy_all,GSE164758,Kras,Primary lung tumor,GEMM,9,45,30,75,FALSE,5,10,1,0.6,55
+Count_proxy_all,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,15,43.75,30,75,FALSE,6,10,1,0.6,55
+Count_proxy_all,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,9,42.5,30,75,FALSE,7,10,1,0.6,55
+Count_proxy_all,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,10,42.5,30,75,FALSE,7,10,1,0.6,55
+Count_proxy_all,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,9,40,30,75,FALSE,9,10,1,0.6,55
+Count_proxy_all,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,10,40,30,75,FALSE,9,10,1,0.6,55
+Count_proxy_coding,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,8,58.75,30,75,TRUE,1,10,2,0.866666666666667,55
+Count_proxy_coding,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,3,55,30,75,TRUE,2,10,2,0.866666666666667,55
+Count_proxy_coding,GSE164758,Kras,Primary lung tumor,GEMM,9,50,30,75,FALSE,3,10,2,0.866666666666667,55
+Count_proxy_coding,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,9,47.5,30,75,FALSE,4,10,2,0.866666666666667,55
+Count_proxy_coding,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,15,45,30,75,FALSE,5,10,2,0.866666666666667,55
+Count_proxy_coding,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,10,42.5,30,75,FALSE,6,10,2,0.866666666666667,55
+Count_proxy_coding,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,10,42.5,30,75,FALSE,6,10,2,0.866666666666667,55
+Count_proxy_coding,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,9,40,30,75,FALSE,8,10,2,0.866666666666667,55
+Count_proxy_coding,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,9,40,30,75,FALSE,8,10,2,0.866666666666667,55
+Count_proxy_coding,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,10,40,30,75,FALSE,8,10,2,0.866666666666667,55
+Count_proxy_source,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,8,58.75,30,75,TRUE,1,10,2,0.866666666666667,55
+Count_proxy_source,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,3,55,30,75,TRUE,2,10,2,0.866666666666667,55
+Count_proxy_source,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,9,47.5,30,75,FALSE,3,10,2,0.866666666666667,55
+Count_proxy_source,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,10,47.5,30,75,FALSE,3,10,2,0.866666666666667,55
+Count_proxy_source,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,15,45,30,75,FALSE,5,10,2,0.866666666666667,55
+Count_proxy_source,GSE164758,Kras,Primary lung tumor,GEMM,9,45,30,75,FALSE,6,10,2,0.866666666666667,55
+Count_proxy_source,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,9,42.5,30,75,FALSE,7,10,2,0.866666666666667,55
+Count_proxy_source,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,10,42.5,30,75,FALSE,8,10,2,0.866666666666667,55
+Count_proxy_source,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,9,40,30,75,FALSE,9,10,2,0.866666666666667,55
+Count_proxy_source,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,10,40,30,75,FALSE,9,10,2,0.866666666666667,55
+Deposited,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,8,60,30,75,TRUE,1,10,2,0.866666666666667,55
+Deposited,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,3,55,30,75,TRUE,2,10,2,0.866666666666667,55
+Deposited,GSE164758,Kras,Primary lung tumor,GEMM,9,50,30,75,FALSE,3,10,2,0.866666666666667,55
+Deposited,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,9,50,30,75,FALSE,3,10,2,0.866666666666667,55
+Deposited,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,10,50,30,75,FALSE,3,10,2,0.866666666666667,55
+Deposited,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,9,45,30,75,FALSE,6,10,2,0.866666666666667,55
+Deposited,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,15,45,30,75,FALSE,6,10,2,0.866666666666667,55
+Deposited,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,10,42.5,30,75,FALSE,8,10,2,0.866666666666667,55
+Deposited,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,9,40,30,75,FALSE,9,10,2,0.866666666666667,55
+Deposited,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,10,40,30,75,FALSE,9,10,2,0.866666666666667,55
+Length_all,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,8,60,35,75,TRUE,1,10,1,0.6,55
+Length_all,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,3,52.5,35,75,FALSE,2,10,1,0.6,55
+Length_all,GSE164758,Kras,Primary lung tumor,GEMM,9,50,35,75,FALSE,3,10,1,0.6,55
+Length_all,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,9,50,35,75,FALSE,3,10,1,0.6,55
+Length_all,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,10,50,35,75,FALSE,3,10,1,0.6,55
+Length_all,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,9,45,35,75,FALSE,6,10,1,0.6,55
+Length_all,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,15,45,35,75,FALSE,6,10,1,0.6,55
+Length_all,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,10,45,35,75,FALSE,6,10,1,0.6,55
+Length_all,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,9,45,35,75,FALSE,6,10,1,0.6,55
+Length_all,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,10,42.5,35,75,FALSE,10,10,1,0.6,55
+Length_coding,GSE164758,Kras;Trp53,Primary lung tumor,GEMM,8,60,33.75,75,TRUE,1,10,1,0.6,55
+Length_coding,GSE164758,Kras,Primary lung tumor,GEMM,9,50,33.75,75,FALSE,2,10,1,0.6,55
+Length_coding,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,GEMM,3,50,33.75,75,FALSE,2,10,1,0.6,55
+Length_coding,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,GEMM,9,50,33.75,75,FALSE,2,10,1,0.6,55
+Length_coding,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,GEMM,10,50,33.75,75,FALSE,2,10,1,0.6,55
+Length_coding,GSE164758,Kras;Lkb1,Primary lung tumor,GEMM,9,45,33.75,75,FALSE,6,10,1,0.6,55
+Length_coding,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,GEMM,15,45,33.75,75,FALSE,6,10,1,0.6,55
+Length_coding,GSE193895,Kras;Lkb1,Primary lung tumor,GEMM,10,45,33.75,75,FALSE,6,10,1,0.6,55
+Length_coding,GSE193895,Kras;Keap1,Primary lung tumor,GEMM,10,42.5,33.75,75,FALSE,9,10,1,0.6,55
+Length_coding,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,GEMM,9,42.5,33.75,75,FALSE,9,10,1,0.6,55

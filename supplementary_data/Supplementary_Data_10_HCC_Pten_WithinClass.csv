@@ -1,0 +1,10 @@
+stratum,scope,n,rho,p,method
+All genetic liver groups,Pooled,44,-0.358417,0.016895,Spearman
+No Ctnnb1 activation,Genotype class,23,-0.598813,0.002536,Spearman
+Ctnnb1 + Pten,Genotype class,7,-0.392857,0.383317,Spearman
+"Ctnnb1, no Pten",Genotype class,14,0.286787,0.320172,Spearman
+All Ctnnb1-positive,Pooled over Pten,21,-0.532739,0.012903,Spearman
+GSE273806 Ctnnb1-positive,Pooled over Pten,17,-0.699655,0.00177,Spearman
+"GSE273806 Ctnnb1-positive, Pten-deleted",Genotype class within one study,7,-0.392857,0.383317,Spearman
+"GSE273806 Ctnnb1-positive, Pten-intact",Genotype class within one study,10,-0.164719,0.649296,Spearman
+"GSE273806 Ctnnb1-positive, adjusted for Pten",Adjusted,17,-0.299856,0.259176,Partial rank correlation

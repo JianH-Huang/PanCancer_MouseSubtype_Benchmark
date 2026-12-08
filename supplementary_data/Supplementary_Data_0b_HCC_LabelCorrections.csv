@@ -1,0 +1,55 @@
+sample,GSM,cohort,field,original_value,value_used,basis,in_HCC_tumour_set
+GSM4078684,GSM4078684,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078685,GSM4078685,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078686,GSM4078686,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078687,GSM4078687,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078688,GSM4078688,GSE137407,Diet,ALIOS,NC,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078684,GSM4078684,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078685,GSM4078685,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078686,GSM4078686,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078687,GSM4078687,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078688,GSM4078688,GSE137407,Model,NAFLD_TOX,TOX,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078684,GSM4078684,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078685,GSM4078685,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078686,GSM4078686,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078687,GSM4078687,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSM4078688,GSM4078688,GSE137407,condition,DEN_ALIOS,DEN,GEO: tumours were induced with DEN in mice on control diet,TRUE
+GSK.rep1,GSM4672368,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN",FALSE
+GSK.rep2,GSM4672369,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN",FALSE
+GSK.rep3,GSM4672370,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN",FALSE
+vehicle.rep1,GSM4672365,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN",TRUE
+vehicle.rep2,GSM4672366,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN",TRUE
+vehicle.rep3,GSM4672367,GSE154514,Model,GEMM_TOX,GEMM,"GEO: the mice received vehicle, not DEN",TRUE
+GSK.rep1,GSM4672368,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN",FALSE
+GSK.rep2,GSM4672369,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN",FALSE
+GSK.rep3,GSM4672370,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN",FALSE
+vehicle.rep1,GSM4672365,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN",TRUE
+vehicle.rep2,GSM4672366,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN",TRUE
+vehicle.rep3,GSM4672367,GSE154514,Toxin,DEN,None,"GEO: the mice received vehicle, not DEN",TRUE
+NA.CTRL.7.10,GSM5504148,GSE181515,Model,GEMM_TOX,GEMM,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4",TRUE
+NA.CTRL.7.15,GSM5504149,GSE181515,Model,GEMM_TOX,GEMM,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4",TRUE
+NA.CTRL.7.3,GSM5504150,GSE181515,Model,GEMM_TOX,GEMM,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4",TRUE
+NA.CTRL.7.10,GSM5504148,GSE181515,Toxin,DEN/CCL4,None,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4",TRUE
+NA.CTRL.7.15,GSM5504149,GSE181515,Toxin,DEN/CCL4,None,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4",TRUE
+NA.CTRL.7.3,GSM5504150,GSE181515,Toxin,DEN/CCL4,None,"GEO: tumours were induced by hydrodynamic injection, without DEN or CCl4",TRUE
+DP113,GSM8437357,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)",TRUE
+DP114,GSM8437358,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)",TRUE
+DP115,GSM8437359,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)",TRUE
+DP116,GSM8437360,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)",TRUE
+DP117,GSM8437361,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)",TRUE
+DP118,GSM8437362,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)",TRUE
+DP119,GSM8437363,GSE273806,GENOMTYPE,Ctnnb1_MYC_Cdkn2a,Ctnnb1_MYC_Cdkn1a,"GEO: p21 knockout (Cdkn1a), not p16 knockout (Cdkn2a)",TRUE
+DP19,GSM8437264,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHET,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP20,GSM8437265,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHET,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP21,GSM8437266,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHET,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP22,GSM8437267,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHET,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP23,GSM8437268,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHET,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP24,GSM8437269,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHET,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP25,GSM8437270,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHET,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP26,GSM8437271,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHOM,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP27,GSM8437272,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHOM,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP28,GSM8437273,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHOM,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP29,GSM8437274,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHOM,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP30,GSM8437275,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHOM,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP31,GSM8437276,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHOM,GEO: p53fl HET and p53fl HOM are separate groups,TRUE
+DP32,GSM8437277,GSE273806,model group,Ctnnb1_MYC_p53,Ctnnb1_MYC_p53flHOM,GEO: p53fl HET and p53fl HOM are separate groups,TRUE

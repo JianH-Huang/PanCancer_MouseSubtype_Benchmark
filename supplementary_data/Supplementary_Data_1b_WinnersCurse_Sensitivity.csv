@@ -1,0 +1,21 @@
+cancer,subtype,pool_definition,K_eligible_groups,n_groups_passing_20_20_fixed_ref,obs_pool_max_score,k6_median_max_score,k6_exact_prob_pass_20_20,k6_exact_prob_reach_q25,note
+HCC,iC1,Core primary/orthotopic tumours (n>=3),54,12,75,67.5,0.7969,0.3847,Exact hypergeometric from K=54 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+HCC,iC2,Core primary/orthotopic tumours (n>=3),54,0,65,60,0,0.8931,Exact hypergeometric from K=54 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+HCC,iC3,Core primary/orthotopic tumours (n>=3),54,0,65,61.25,0,0.9571,Exact hypergeometric from K=54 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+CRC,CMS1,Core primary/orthotopic tumours (n>=3),5,0,60,,,,Only 5 eligible primary/orthotopic groups (n>=3); K=6 not applicable
+CRC,CMS2,Core primary/orthotopic tumours (n>=3),5,0,51.67,,,,Only 5 eligible primary/orthotopic groups (n>=3); K=6 not applicable
+CRC,CMS3,Core primary/orthotopic tumours (n>=3),5,0,56.67,,,,Only 5 eligible primary/orthotopic groups (n>=3); K=6 not applicable
+CRC,CMS4,Core primary/orthotopic tumours (n>=3),5,2,75.83,,,,Only 5 eligible primary/orthotopic groups (n>=3); K=6 not applicable
+BRCA,Basal,Core primary/orthotopic tumours (n>=3),12,10,90,90,1,0,Exact hypergeometric from K=12 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+BRCA,Her2,Core primary/orthotopic tumours (n>=3),12,0,70.42,68.33,0,0,Exact hypergeometric from K=12 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+BRCA,LumA,Core primary/orthotopic tumours (n>=3),12,0,27.5,27.5,0,0,Exact hypergeometric from K=12 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+BRCA,LumB,Core primary/orthotopic tumours (n>=3),12,0,43.33,43.33,0,0,Exact hypergeometric from K=12 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+PAAD,Basal-like,Core primary + orthotopic pancreatic tumours (4 spontaneous + 2 orthotopic),6,0,48.75,48.75,0,1,Core pool has 6 groups (4 spontaneous primary + 2 GSE274179 orthotopic); K=6 equals full core pool (external PDAC GSE164180/GSE271004 evaluated separately in SD13)
+PAAD,Classical,Core primary + orthotopic pancreatic tumours (4 spontaneous + 2 orthotopic),6,0,65,65,0,1,Core pool has 6 groups (4 spontaneous primary + 2 GSE274179 orthotopic); K=6 equals full core pool (external PDAC GSE164180/GSE271004 evaluated separately in SD13)
+LUAD,Prox_Inflam,Core primary/orthotopic tumours (n>=3),10,0,56.25,56.25,0,0,Exact hypergeometric from K=10 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+LUAD,Prox_Prolif,Core primary/orthotopic tumours (n>=3),10,2,60,60,0.8667,0,Exact hypergeometric from K=10 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+LUAD,TRU,Core primary/orthotopic tumours (n>=3),10,0,66.25,66.25,0,0,Exact hypergeometric from K=10 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+PRAD,mRNA1,Confirmed primary prostate tumours (excl. GSE289099 unconfirmed),11,0,60.62,60.62,0,0,Exact hypergeometric from K=11 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+PRAD,mRNA2,Confirmed primary prostate tumours (excl. GSE289099 unconfirmed),11,1,75,75,0.5455,0.5455,Exact hypergeometric from K=11 eligible primary/orthotopic groups (n>=3; fixed primary ref)
+PRAD,mRNA2 (sensitivity incl. GSE289099),All 13 non-normal/non-PIN/non-metastatic groups incl. 2 GSE289099 unconfirmed arms,13,1,75,75,0.4615,0.4615,Sensitivity check incl. 2 GSE289099 unconfirmed arms: exact 6/13 = 46.2%
+PRAD,mRNA3,Confirmed primary prostate tumours (excl. GSE289099 unconfirmed),11,0,72.5,72.5,0,0.8182,Exact hypergeometric from K=11 eligible primary/orthotopic groups (n>=3; fixed primary ref)

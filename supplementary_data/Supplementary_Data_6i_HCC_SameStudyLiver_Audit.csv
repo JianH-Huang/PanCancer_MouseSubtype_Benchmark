@@ -1,0 +1,19 @@
+cohort,candidate_groups,tumour_profiles,fig6_status,groups_in_fig6a,matched_reference,liver_recorded_in,note,tumour_sample_status,tumour_sample_description
+GSE130668,1,3,Reference in the original compilation,1,"HBsAg-positive, 12 months (n=3)",Sample sheet,,Tumour stated,GEO: liver tumour tissue
+GSE137407,1,5,Reference in the original compilation,1,"Control-diet liver, 48 weeks (n=12)",Sample sheet,,Tumour stated,GEO: tissue type tumour
+GSE189529,1,4,Reference in the original compilation,1,Untreated normal liver (n=3),Sample sheet,,Tumour stated,GEO: HCC
+GSE208279,3,9,Reference in the original compilation,3,Normal liver (CCl4 exposure not stated) (n=3),Sample sheet,,Tumour stated,GEO sample title: liver tumor
+GSE220575,1,5,Reference in the original compilation,1,Western-diet non-tumour liver (n=7),Sample sheet,,Tumour stated,GEO sample title: HCC; the study design lists tumour samples
+GSE243976,1,9,Reference in the original compilation,1,DIO-NASH non-tumour parenchyma (n=9),Sample sheet,,Tumour stated,GEO: liver tumour
+GSE261316,4,12,Reference in the original compilation,4,Wild-type FVB liver (n=3),Sample sheet,,Tumour stated,GEO: liver. The abstract of the source article (PMC11582745) calls the samples HCC specimens
+This study,6,24,Reference in the original compilation,6,Wild-type liver (n=4); Alb-Cre liver (n=5),Sample sheet,AKT-only livers are not used as a matched reference,Laboratory record,Recorded as tumours by the laboratory (Table S14b)
+GSE205130,1,6,Reference added later,1,FVB/N liver (n=2),Count matrix only,MYC-off samples are HCC tissue and were not used as a reference,Tumour stated,GEO: hepatocellular carcinoma
+GSE215098,1,14,Reference added later,1,Paired peritumour liver (n=14),Sample sheet,Peritumour tissue from the same mice,Tumour stated,GEO: HCC tumour tissue
+GSE215753,1,3,Reference added later,1,Untreated healthy liver (n=3),Count matrix only,"The GEO sample records give C57BL/6, but the GEO series and source article (PMC10277895) give FVB/N",Tumour stated,GEO sample records: liver. The source article says that RNA came from the induced HCCs
+GSE242953,2,10,Reference added later,2,Untreated healthy liver (n=5),Count matrix only,,Tumour stated,GEO: tumoral liver
+GSE276089,1,13,Reference added later,1,"Non-tumour liver, same AAV-Cre dose (n=3)",Count matrix only,Three more livers received a high AAV-Cre dose and are used only in a sensitivity analysis,Tumour stated,GEO: liver tumour
+GSE67790,1,3,Reference added later,1,"Untreated wild-type liver, 8.5 months (n=3)",Count matrix only,,Not confirmed,"GEO: liver extract from DEN-treated mice. Tumour dissection is not reported, and we could not read the full source article"
+GSE154514,1,3,No same-study liver,0,None,None,"GEO lists only tumours, treated with vehicle or inhibitor",Tumour stated,GEO: liver tumour
+GSE181515,2,6,No same-study liver,0,None,None,The bulk control samples are tumours; the single-cell profiles were not used,Tumour stated,GEO: hepatocellular carcinoma
+GSE273806,25,181,No same-study liver,0,None,None,All 187 GEO profiles come from HCC models,Tumour stated,"GEO: liver, with HCC given as the disease; the source article describes tumours"
+GSE277664,1,3,No same-study liver,0,None,None,The wild-type and knockout samples are both tumours,Tumour stated,GEO: liver tumour

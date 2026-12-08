@@ -1,0 +1,52 @@
+family,setting,estimate,informative
+Panel length,10 pairs per contrast,12.848361,TRUE
+Panel length,20 pairs per contrast,20.881148,FALSE
+Panel length,30 pairs per contrast,19.221311,TRUE
+Training refit,"Refit 01, 80% stratified training",13.985656,TRUE
+Training refit,"Refit 02, 80% stratified training",20.491803,TRUE
+Training refit,"Refit 03, 80% stratified training",25.010246,TRUE
+Training refit,"Refit 04, 80% stratified training",20.840164,TRUE
+Training refit,"Refit 05, 80% stratified training",14.764344,TRUE
+Training refit,"Refit 06, 80% stratified training",19.354508,TRUE
+Training refit,"Refit 07, 80% stratified training",24.754098,TRUE
+Training refit,"Refit 08, 80% stratified training",14.477459,TRUE
+Training refit,"Refit 09, 80% stratified training",29.272541,TRUE
+Training refit,"Refit 10, 80% stratified training",13.29918,TRUE
+Training refit,"Refit 11, 80% stratified training",13.709016,TRUE
+Training refit,"Refit 12, 80% stratified training",23.985656,TRUE
+Training refit,"Refit 13, 80% stratified training",20.133197,TRUE
+Training refit,"Refit 14, 80% stratified training",11.639344,TRUE
+Training refit,"Refit 15, 80% stratified training",23.97541,TRUE
+Training refit,"Refit 16, 80% stratified training",20.163934,TRUE
+Training refit,"Refit 17, 80% stratified training",14.108607,TRUE
+Training refit,"Refit 18, 80% stratified training",11.454918,TRUE
+Training refit,"Refit 19, 80% stratified training",16.342213,TRUE
+Training refit,"Refit 20, 80% stratified training",21.034836,TRUE
+Training refit,"Refit 21, 80% stratified training",11.434426,TRUE
+Training refit,"Refit 22, 80% stratified training",13.012295,TRUE
+Training refit,"Refit 23, 80% stratified training",25.983607,TRUE
+Training refit,"Refit 24, 80% stratified training",11.577869,TRUE
+Input unit,Input unit: Counts,20.881148,FALSE
+Input unit,Input unit: Spliced-length proxy,18.821721,TRUE
+Input unit,Input unit: Union-exon proxy,19.211066,TRUE
+Drop one genotype,Ctnnb1_Notch1,18.75,TRUE
+Drop one genotype,Ctnnb1_MYC_p53R172H_Cdkn2a_Pten,19.039179,TRUE
+Drop one genotype,Ctnnb1_Cdkn2a_Pten,20.625,TRUE
+Drop one genotype,Ctnnb1_MYC_Notch1,20.66311,TRUE
+Drop one genotype,Ctnnb1_p53R172H_Pten,20.729167,TRUE
+Drop one genotype,Ctnnb1_MYC_p53R172H_Cdkn2a,20.777439,TRUE
+Drop one genotype,Ctnnb1_p53R172H_Cdkn2a_Pten,20.833333,TRUE
+Drop one genotype,MYC_p53R172H_Pten,20.881148,FALSE
+Drop one genotype,MYC_Cdkn2a_Pten,20.881148,FALSE
+Drop one genotype,MYC_KRASG12D,20.881148,FALSE
+Drop one genotype,Axin1_MYC,20.881148,FALSE
+Drop one genotype,Ctnnb1_MYC,20.891768,TRUE
+Drop one genotype,Ctnnb1_MYC_p53flHET,20.891768,TRUE
+Drop one genotype,Ctnnb1_MYC_p53flHOM,20.891768,TRUE
+Drop one genotype,Ctnnb1_MYC_p53_Cdkn2a,20.891768,TRUE
+Drop one genotype,Ctnnb1_p53_Cdkn2a_Pten,20.9375,TRUE
+Drop one genotype,Ctnnb1_MYC_Cdkn1a,21.120427,TRUE
+Drop one genotype,Ctnnb1_MYC_Cdkn2a,21.120427,TRUE
+Drop one genotype,Ctnnb1_MYC_p53R172H,21.120427,TRUE
+Drop one genotype,Ctnnb1_MYC_p53_Cdkn2a_Pten,21.557836,TRUE
+Drop one genotype,Ctnnb1_MYC_Cdkn2a_Pten,23.656716,TRUE

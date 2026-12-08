@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "A pan-cancer dual-reference framework and interactive atlas for matching mouse tumour models to human molecular subtypes across six cancers"
+message: "If you use these locked gene-order panels, scoring software, or interactive atlas, please cite the accompanying manuscript."
+type: software
+version: "1.0.0"
+date-released: "2026-12-05"
+repository-code: "https://github.com/JianH-Huang/PanCancer_MouseSubtype_Benchmark"
+url: "https://github.com/JianH-Huang/PanCancer_MouseSubtype_Benchmark"
+license: MIT
+keywords:
+  - cross-species transcriptomics
+  - mouse tumour models
+  - molecular subtypes
+  - gene-order scoring
+  - normal-tissue calibration
+  - translational oncology
+authors:
+  - family-names: "Huang"
+    given-names: "Jianhang"
+    affiliation: "Shanghai Institute of Infectious Disease and Biosecurity, Liver Cancer Institute, Zhongshan Hospital, Fudan University"
+  - family-names: "Wang"
+    given-names: "Jie"
+    affiliation: "Liver Cancer Institute, Zhongshan Hospital, Fudan University"
+  - family-names: "Gong"
+    given-names: "Ruijie"
+    affiliation: "Liver Cancer Institute, Zhongshan Hospital, Fudan University"
+  - family-names: "Fan"
+    given-names: "Jia"
+    affiliation: "Shanghai Institute of Infectious Disease and Biosecurity, Liver Cancer Institute, Zhongshan Hospital, Fudan University"
+    email: "fan.jia@zs-hospital.sh.cn"
+  - family-names: "Cai"
+    given-names: "Jiabin"
+    affiliation: "Liver Cancer Institute, Zhongshan Hospital, Fudan University"
+    email: "cai.jiabin@zs-hospital.sh.cn"

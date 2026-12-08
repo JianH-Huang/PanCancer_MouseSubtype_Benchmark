@@ -1,0 +1,21 @@
+treatment,feature,n_models,covariates,unadj_rho,unadj_p,partial_r,partial_p
+anti-PD1 + anti-CTLA4,base_CD8_Cytotoxic,12,unt_surv + base_CellCycle,-0.032,0.922,0.067,0.836
+anti-PD1 + anti-CTLA4,base_IFNg_AntigenPres,12,unt_surv + base_CellCycle,0.411,0.184,0.258,0.417
+anti-PD1 + anti-CTLA4,base_CellCycle_Prolif,12,unt_surv,0.408,0.188,0.55,0.0638
+anti-PD1 + anti-CTLA4,base_Basal,12,unt_surv + base_CellCycle,-0.31,0.327,-0.354,0.259
+anti-PD1 + anti-CTLA4,base_LumA,12,unt_surv + base_CellCycle,-0.245,0.443,0.055,0.866
+Carboplatin + Paclitaxel,base_CD8_Cytotoxic,16,unt_surv + base_CellCycle,-0.756,0.000699,-0.737,0.00112
+Carboplatin + Paclitaxel,base_IFNg_AntigenPres,16,unt_surv + base_CellCycle,-0.514,0.0417,-0.515,0.0412
+Carboplatin + Paclitaxel,base_CellCycle_Prolif,16,unt_surv,-0.162,0.548,-0.049,0.857
+Carboplatin + Paclitaxel,base_Basal,16,unt_surv + base_CellCycle,-0.016,0.952,0.165,0.54
+Carboplatin + Paclitaxel,base_LumA,16,unt_surv + base_CellCycle,0.593,0.0154,0.654,0.006
+Trametinib,base_CD8_Cytotoxic,16,unt_surv + base_CellCycle,-0.314,0.237,-0.283,0.289
+Trametinib,base_IFNg_AntigenPres,16,unt_surv + base_CellCycle,0.205,0.447,0.345,0.191
+Trametinib,base_CellCycle_Prolif,16,unt_surv,-0.409,0.115,-0.352,0.182
+Trametinib,base_Basal,16,unt_surv + base_CellCycle,-0.4,0.125,-0.249,0.352
+Trametinib,base_LumA,16,unt_surv + base_CellCycle,0.226,0.399,-0.192,0.477
+Erlotinib,base_CD8_Cytotoxic,16,unt_surv + base_CellCycle,-0.404,0.121,-0.361,0.17
+Erlotinib,base_IFNg_AntigenPres,16,unt_surv + base_CellCycle,-0.078,0.775,-0.013,0.961
+Erlotinib,base_CellCycle_Prolif,16,unt_surv,-0.257,0.336,-0.175,0.516
+Erlotinib,base_Basal,16,unt_surv + base_CellCycle,-0.018,0.947,0.177,0.512
+Erlotinib,base_LumA,16,unt_surv + base_CellCycle,0.319,0.228,0.118,0.662

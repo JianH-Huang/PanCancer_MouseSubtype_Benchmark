@@ -1,0 +1,123 @@
+mouse_units,analysis,human_units,omitted_patient,patient_n,patient_median,patient_q25,normal_median,threshold,eligible_groups,qualifying_groups,p_random_six,top_model,egfr_on_passes
+Count_proxy_all,Fixed patient reference,Deposited,,19,75,66.25,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Fixed patient reference,Deposited,,19,75,66.25,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Fixed patient reference,Deposited,,19,75,66.25,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Fixed patient reference,Deposited,,19,75,66.25,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Fixed patient reference,Deposited,,19,75,66.25,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Fixed patient reference,Deposited,,19,75,66.25,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-05-4390,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-05-4390,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-05-4390,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-05-4390,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-05-4390,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-05-4390,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-05-4396,18,76.25,65.625,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-05-4396,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-05-4396,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-05-4396,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-05-4396,18,76.25,65.625,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-05-4396,18,76.25,65.625,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-05-4418,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-05-4418,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-05-4418,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-05-4418,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-05-4418,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-05-4418,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-05-4420,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-05-4420,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-05-4420,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-05-4420,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-05-4420,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-05-4420,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-44-7670,18,76.25,65.625,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-44-7670,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-44-7670,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-44-7670,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-44-7670,18,76.25,65.625,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-44-7670,18,76.25,65.625,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-44-7671,18,76.25,66.25,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-44-7671,18,76.25,66.25,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-44-7671,18,76.25,66.25,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-44-7671,18,76.25,66.25,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-44-7671,18,76.25,66.25,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-44-7671,18,76.25,66.25,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-49-4494,18,76.25,68.125,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-49-4494,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-49-4494,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-49-4494,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-49-4494,18,76.25,68.125,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-49-4494,18,76.25,68.125,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-49-4514,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-49-4514,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-49-4514,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-49-4514,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-49-4514,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-49-4514,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-49-6742,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-49-6742,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-49-6742,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-49-6742,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-49-6742,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-49-6742,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-50-5931,18,76.25,65.625,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-50-5931,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-50-5931,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-50-5931,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-50-5931,18,76.25,65.625,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-50-5931,18,76.25,65.625,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-73-4659,18,76.25,65.625,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-73-4659,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-73-4659,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-73-4659,18,76.25,65.625,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-73-4659,18,76.25,65.625,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-73-4659,18,76.25,65.625,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-73-4675,18,76.25,68.125,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-73-4675,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-73-4675,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-73-4675,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-73-4675,18,76.25,68.125,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-73-4675,18,76.25,68.125,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-75-6211,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-75-6211,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-75-6211,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-75-6211,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-75-6211,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-75-6211,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-78-7149,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-78-7149,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-78-7149,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-78-7149,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-78-7149,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-78-7149,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-78-7154,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-78-7154,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-78-7154,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-78-7154,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-78-7154,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-78-7154,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-78-7160,18,76.25,68.125,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-78-7160,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-78-7160,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-78-7160,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-78-7160,18,76.25,68.125,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-78-7160,18,76.25,68.125,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-78-7167,18,76.25,68.125,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-78-7167,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-78-7167,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-78-7167,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-78-7167,18,76.25,68.125,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-78-7167,18,76.25,68.125,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-86-7713,18,75,65.625,30,55,10,1,0.6,EGFR_L858R;Rb1;Trp53 (EGFR_ON),TRUE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-86-7713,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-86-7713,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Deposited,Leave one patient out,Deposited,TCGA-86-7713,18,75,65.625,30,55,10,2,0.866666666666667,Kras;Trp53,TRUE
+Length_all,Leave one patient out,Deposited,TCGA-86-7713,18,75,65.625,35,55,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-86-7713,18,75,65.625,33.75,55,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_all,Leave one patient out,Deposited,TCGA-91-6828,18,76.25,68.125,30,56.25,10,0,0,EGFR_L858R;Rb1;Trp53 (EGFR_ON),FALSE
+Count_proxy_coding,Leave one patient out,Deposited,TCGA-91-6828,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Count_proxy_source,Leave one patient out,Deposited,TCGA-91-6828,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Deposited,Leave one patient out,Deposited,TCGA-91-6828,18,76.25,68.125,30,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Leave one patient out,Deposited,TCGA-91-6828,18,76.25,68.125,35,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Leave one patient out,Deposited,TCGA-91-6828,18,76.25,68.125,33.75,56.25,10,1,0.6,Kras;Trp53,FALSE
+Length_all,Both species length-normalised,Length_all,,19,77.5,73.75,35,57.5,10,1,0.6,Kras;Trp53,FALSE
+Length_coding,Both species length-normalised,Length_coding,,19,75,66.25,33.75,55,10,1,0.6,Kras;Trp53,FALSE

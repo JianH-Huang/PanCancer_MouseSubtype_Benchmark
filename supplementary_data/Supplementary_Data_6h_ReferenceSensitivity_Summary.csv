@@ -1,0 +1,25 @@
+subtype,reference,group_set,n_groups,n_studies,spearman_score_vs_gain,discordant_pairs,total_pairs,groups_reaching_patient_q25,below_reference,equal_reference,above_reference,within_one_gene_pair,meeting_both_criteria
+iC1,matched,All 25 groups with same-study liver,25,14,0.792,51,300,0,1,2,22,3,3
+iC2,matched,All 25 groups with same-study liver,25,14,0.777,43,300,14,23,1,1,5,0
+iC3,matched,All 25 groups with same-study liver,25,14,0.581,69,300,1,12,3,10,16,0
+iC1,matched,19 groups from public studies,19,13,0.763,30,171,0,1,2,16,3,2
+iC2,matched,19 groups from public studies,19,13,0.737,31,171,11,17,1,1,5,0
+iC3,matched,19 groups from public studies,19,13,0.532,44,171,1,9,2,8,13,0
+iC1,matched,"24 groups, without GSE67790",24,13,0.781,48,276,0,1,1,22,2,3
+iC2,matched,"24 groups, without GSE67790",24,13,0.765,41,276,13,23,1,0,4,0
+iC3,matched,"24 groups, without GSE67790",24,13,0.588,63,276,1,11,3,10,16,0
+iC1,matched,"All 25 groups, high-dose liver for GSE276089",25,14,0.763,55,300,0,1,2,22,3,3
+iC2,matched,"All 25 groups, high-dose liver for GSE276089",25,14,0.701,53,300,14,22,1,2,5,0
+iC3,matched,"All 25 groups, high-dose liver for GSE276089",25,14,0.583,70,300,1,13,3,9,15,0
+iC1,compiled,18 groups with a compiled reference,18,8,0.887,12,153,0,0,1,17,2,2
+iC2,compiled,18 groups with a compiled reference,18,8,0.86,14,153,13,18,0,0,5,0
+iC3,compiled,18 groups with a compiled reference,18,8,0.627,31,153,0,10,3,5,13,0
+iC1,matched,18 groups with a compiled reference,18,8,0.792,24,153,0,1,1,16,2,1
+iC2,matched,18 groups with a compiled reference,18,8,0.793,21,153,13,17,1,0,3,0
+iC3,matched,18 groups with a compiled reference,18,8,0.618,32,153,0,8,3,7,13,0
+iC1,compiled,"12 of those groups, from public studies",12,7,0.824,7,66,0,0,1,11,1,1
+iC2,compiled,"12 of those groups, from public studies",12,7,0.775,9,66,10,12,0,0,3,0
+iC3,compiled,"12 of those groups, from public studies",12,7,0.61,15,66,0,7,2,3,9,0
+iC1,matched,"12 of those groups, from public studies",12,7,0.761,10,66,0,1,1,10,2,0
+iC2,matched,"12 of those groups, from public studies",12,7,0.698,14,66,10,11,1,0,3,0
+iC3,matched,"12 of those groups, from public studies",12,7,0.612,13,66,0,5,2,5,10,0

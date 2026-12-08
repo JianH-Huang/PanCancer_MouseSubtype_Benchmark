@@ -1,0 +1,9 @@
+analysis,rho,nominal_p,adjusted_metric
+"Carbo+Taxol base CD8 vs deltaOS (n=16, full 144 BH)",-0.756,0.000699,0.0472
+"Carbo+Taxol base CD8 vs log2FC (n=16, full 144 BH)",-0.742,0.00101,0.0472
+"Carbo+Taxol base CD8 vs deltaOS (n=15, excl. E0771, full 144 BH)",-0.704,0.00341,0.0734
+"5,000-perm correlation-preserving empirical FDR (108 corr. tests, p<=7.0e-4)",,0.000699,0.1022
+"5,000-perm correlation-preserving FWER (108 corr. tests, p<=7.0e-4)",,0.000699,0.0702
+"Carbo+Taxol base CD8 vs deltaOS (n=16, combined 180-test BH)",-0.756,0.000699,0.0495
+"Trametinib paired delta CellCycle vs deltaOS (n=16, combined 180-test BH)",-0.673,0.00427,0.0854
+"Trametinib paired delta LumA vs deltaOS (n=16, combined 180-test BH)",0.728,0.00138,0.0495

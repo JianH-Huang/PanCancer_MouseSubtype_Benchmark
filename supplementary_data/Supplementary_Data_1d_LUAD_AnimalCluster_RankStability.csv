@@ -1,0 +1,31 @@
+subtype,cohort,model,site,boot_strict_top1_pct_cluster,boot_tied_or_top1_pct_cluster,boot_strict_top1_pct_groups_separate,boot_tied_or_top1_pct_groups_separate
+Prox_Inflam,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,69.9,69.9,69.9,69.9
+Prox_Inflam,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,22.5,28.8,22.5,28.8
+Prox_Inflam,GSE193895,Kras;Lkb1,Primary lung tumor,0.8,6,0.8,6
+Prox_Inflam,GSE164758,Kras;Lkb1,Primary lung tumor,0.2,2.3,0.2,2.3
+Prox_Inflam,GSE164758,Kras;Trp53,Primary lung tumor,0,0,0,0
+Prox_Inflam,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,0,0,0,0
+Prox_Inflam,GSE193895,Kras;Keap1,Primary lung tumor,0,0,0,0
+Prox_Inflam,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,0.1,0.1,0.1,0.1
+Prox_Inflam,GSE164758,Kras,Primary lung tumor,0,0,0,0
+Prox_Inflam,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,0,0,0,0
+Prox_Prolif,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,26.4,26.6,26.4,26.6
+Prox_Prolif,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,0,0,0,0
+Prox_Prolif,GSE193895,Kras;Lkb1,Primary lung tumor,0,0,0,0
+Prox_Prolif,GSE164758,Kras;Lkb1,Primary lung tumor,0,0,0,0
+Prox_Prolif,GSE164758,Kras;Trp53,Primary lung tumor,73.2,73.4,73.3,73.5
+Prox_Prolif,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,0,0,0,0
+Prox_Prolif,GSE193895,Kras;Keap1,Primary lung tumor,0,0,0,0
+Prox_Prolif,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,0.1,0.2,0.1,0.2
+Prox_Prolif,GSE164758,Kras,Primary lung tumor,0,0,0,0
+Prox_Prolif,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,0,0,0,0
+TRU,GSE293599,EGFR_L858R;Rb1;Trp53 (EGFR_ON),Primary lung tumor,0,0,0,0
+TRU,GSE164758,Kras;Lkb1;Trp53,Primary lung tumor,0,0,0,0
+TRU,GSE193895,Kras;Lkb1,Primary lung tumor,6.3,9.7,6.4,9.6
+TRU,GSE164758,Kras;Lkb1,Primary lung tumor,0,0,0,0
+TRU,GSE164758,Kras;Trp53,Primary lung tumor,0,0,0,0
+TRU,GSE193895,Kras;Keap1;Lkb1,Primary lung tumor,19.7,47.5,20.5,45.3
+TRU,GSE193895,Kras;Keap1,Primary lung tumor,0,21.2,0,18.1
+TRU,GSE84447,Kras;Trp53 (TMet),Primary lung tumor,0.1,1.9,0.1,2.7
+TRU,GSE164758,Kras,Primary lung tumor,7,24.8,7.4,22.9
+TRU,GSE84447,Kras;Trp53 (TnonMet),Primary lung tumor,29.9,64.7,33,63

@@ -1,0 +1,9 @@
+rpkm_col_index,library_name,gsm_accession,geo_title,experimental_arm,verified_erg_rpkm_NM_133659
+6,1-105-1,GSM8783713,"Transgenic mice, DOX_On_replicate 1",Long-term ERG induction (DOX_On),0.1343
+7,1-105-2,GSM8783714,"Transgenic mice, DOX_On_replicate 2",Long-term ERG induction (DOX_On),1.0425
+8,1-105-3,GSM8783715,"Transgenic mice, DOX_On_replicate 3",Long-term ERG induction (DOX_On),0.0452
+9,1-105-4,GSM8783716,"Transgenic mice, DOX_On_replicate 4",Long-term ERG induction (DOX_On),0.7753
+10,1-105-5,GSM8783709,"Transgenic mice, DOX_Off_replicate 1",Long-term ERG induction + short-term withdrawal (DOX_Off),0
+11,1-105-6,GSM8783710,"Transgenic mice, DOX_Off_replicate 2",Long-term ERG induction + short-term withdrawal (DOX_Off),0.0492
+12,1-105-7,GSM8783711,"Transgenic mice, DOX_Off_replicate 3",Long-term ERG induction + short-term withdrawal (DOX_Off),0
+13,1-105-8,GSM8783712,"Transgenic mice, DOX_Off_replicate 4",Long-term ERG induction + short-term withdrawal (DOX_Off),0

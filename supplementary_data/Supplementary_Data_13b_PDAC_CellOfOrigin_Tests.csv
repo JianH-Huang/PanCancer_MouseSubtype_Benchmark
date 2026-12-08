@@ -1,0 +1,7 @@
+unit,cohort,n_acinar,n_ductal,classical_acinar,classical_ductal,difference,acinar_basal_like_first,ductal_basal_like_first,ductal_tied,labellings,exact_p
+Deposited counts,GSE164180,4,3,65,50,15,0,1,2,35,0.057143
+Deposited counts,GSE271004,4,5,42.5,25,17.5,3,4,0,126,0.190476
+Deposited counts,"Both, stratified by cohort",8,8,,,,,,,4410,0.012018
+Spliced-length proxy,GSE164180,4,3,70,45,25,0,2,1,35,0.057143
+Spliced-length proxy,GSE271004,4,5,47.5,30,17.5,2,4,1,126,0.206349
+Spliced-length proxy,"Both, stratified by cohort",8,8,,,,,,,4410,0.012925

@@ -1,0 +1,7 @@
+test,statistic,observed,labellings,n_as_extreme,p_two_sided,interpretation
+"Pten, stratified by MYC",MYC-adjusted coefficient,20.881148,1100,1,0.000909091,"Descriptive: AAV-Cre dose differed between genotypes, so they were not exchangeable"
+"Pten, not stratified by MYC",MYC-adjusted coefficient,20.881148,19448,1,5.14192e-05,"Descriptive: AAV-Cre dose differed between genotypes, so they were not exchangeable"
+"Pten, MYC-positive genotypes only",Difference in means,18.75,220,1,0.004545,"Descriptive: AAV-Cre dose differed between genotypes, so they were not exchangeable"
+"Ctnnb1 x Pten, stratified by Ctnnb1 and MYC",MYC-adjusted coefficient,19.006148,6600,12,0.001818,"Descriptive: AAV-Cre dose differed between genotypes, so they were not exchangeable"
+"Ctnnb1 x Pten, stratified by Ctnnb1 only",MYC-adjusted coefficient,19.006148,116688,16,0.000137118,"Descriptive: AAV-Cre dose differed between genotypes, so they were not exchangeable"
+"Ctnnb1 x Pten, unrestricted (20,000 draws)",MYC-adjusted coefficient,19.006148,20000,,0.19534,"Descriptive: AAV-Cre dose differed between genotypes, so they were not exchangeable"

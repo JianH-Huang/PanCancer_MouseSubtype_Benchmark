@@ -1,0 +1,37 @@
+GSM,geo_accession,age,strain,condition,sample,type,GENOMTYPE,label,Diet,Toxin,Model
+A_1,This study,12weeks,C57BL/6,AKT,A_1,Normal,AKT,A,NC,,GEMM
+A_2,This study,12weeks,C57BL/6,AKT,A_2,Normal,AKT,A,NC,,GEMM
+A_3,This study,12weeks,C57BL/6,AKT,A_3,Normal,AKT,A,NC,,GEMM
+E_1,This study,4 months,C57BL/6,BRAF,E_1,Tumor,AKT_BRAF,A,NC,,GEMM
+E_2,This study,4 months,C57BL/6,BRAF,E_2,Tumor,AKT_BRAF,A,NC,,GEMM
+E_3,This study,4 months,C57BL/6,BRAF,E_3,Tumor,AKT_BRAF,A,NC,,GEMM
+C_1,This study,4 months,C57BL/6,EGFR,C_1,Tumor,AKT_EGFR,A,NC,,GEMM
+C_2,This study,4 months,C57BL/6,EGFR,C_2,Tumor,AKT_EGFR,A,NC,,GEMM
+C_3,This study,4 months,C57BL/6,EGFR,C_3,Tumor,AKT_EGFR,A,NC,,GEMM
+D_1,This study,4 months,C57BL/6,KRAS,D_1,Tumor,AKT_KRAS,A,NC,,GEMM
+D_2,This study,4 months,C57BL/6,KRAS,D_2,Tumor,AKT_KRAS,A,NC,,GEMM
+D_3,This study,4 months,C57BL/6,KRAS,D_3,Tumor,AKT_KRAS,A,NC,,GEMM
+AM1,This study,,C57BL/6,MYC,AM1,Tumor,AKT_MYC,,NC,,GEMM
+AM2,This study,,C57BL/6,MYC,AM2,Tumor,AKT_MYC,,NC,,GEMM
+AM3,This study,,C57BL/6,MYC,AM3,Tumor,AKT_MYC,,NC,,GEMM
+AM4,This study,,C57BL/6,MYC,AM4,Tumor,AKT_MYC,,NC,,GEMM
+AM5,This study,,C57BL/6,MYC,AM5,Tumor,AKT_MYC,,NC,,GEMM
+AM6,This study,,C57BL/6,MYC,AM6,Tumor,AKT_MYC,,NC,,GEMM
+AM7,This study,,C57BL/6,MYC,AM7,Tumor,AKT_MYC,,NC,,GEMM
+F_1,This study,4 months,C57BL/6,YAP,F_1,Tumor,AKT_YAP,A,NC,,GEMM
+F_2,This study,4 months,C57BL/6,YAP,F_2,Tumor,AKT_YAP,A,NC,,GEMM
+F_3,This study,4 months,C57BL/6,YAP,F_3,Tumor,AKT_YAP,A,NC,,GEMM
+Alb1,This study,,C57BL/6,Alb,Alb1,Normal,Alb-cre,,NC,,GEMM
+Alb2,This study,,C57BL/6,Alb,Alb2,Normal,Alb-cre,,NC,,GEMM
+Alb3,This study,,C57BL/6,Alb,Alb3,Normal,Alb-cre,,NC,,GEMM
+Alb4,This study,,C57BL/6,Alb,Alb4,Normal,Alb-cre,,NC,,GEMM
+Alb5,This study,,C57BL/6,Alb,Alb5,Normal,Alb-cre,,NC,,GEMM
+Myc1,This study,,C57BL/6,MYC,Myc1,Tumor,MYC_Alb,,NC,,GEMM
+Myc2,This study,,C57BL/6,MYC,Myc2,Tumor,MYC_Alb,,NC,,GEMM
+Myc3,This study,,C57BL/6,MYC,Myc3,Tumor,MYC_Alb,,NC,,GEMM
+Myc4,This study,,C57BL/6,MYC,Myc4,Tumor,MYC_Alb,,NC,,GEMM
+Myc5,This study,,C57BL/6,MYC,Myc5,Tumor,MYC_Alb,,NC,,GEMM
+P1,This study,,C57BL/6,,P1,Normal,WT,,NC,,Normal
+P2,This study,,C57BL/6,,P2,Normal,WT,,NC,,Normal
+P3,This study,,C57BL/6,,P3,Normal,WT,,NC,,Normal
+P4,This study,,C57BL/6,,P4,Normal,WT,,NC,,Normal
